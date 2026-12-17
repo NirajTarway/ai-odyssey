@@ -4,10 +4,10 @@
 
 | Notebook | Open |
 |---|---|
-| Lesson walkthrough | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/lesson.ipynb) |
-| Interactive playground | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/interactive.ipynb) |
-| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/exercises.ipynb) |
-| Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/solutions.ipynb) |
+| Lesson walkthrough | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/lesson.ipynb) |
+| Interactive playground | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/interactive.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/exercises.ipynb) |
+| Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/01-math/01-statistics/04-skewness/solutions.ipynb) |
 
 ## At a glance
 
