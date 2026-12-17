@@ -1,6 +1,6 @@
 # Kurtosis
 
-*M01 Statistics & Probability · Part 1: Math · Lesson 5 of 21*
+*M01 Statistics & Probability · Part 1: Math · Lesson 5 of 29*
 
 | Notebook | Open |
 |---|---|

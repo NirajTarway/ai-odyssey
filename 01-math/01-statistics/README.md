@@ -6,7 +6,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Types of data and measurement scales](01-types-of-data/) | not started |
+| 01 | [Types of data and measurement scales](01-types-of-data/) | done (awaiting review) |
 | 02 | [Mean, median, mode](02-mean-median-mode/) | not started |
 | 03 | [Range, variance, standard deviation, IQR](03-spread-variance-std-iqr/) | not started |
 | 04 | [Skewness](04-skewness/) | done (pilot, reviewed) |

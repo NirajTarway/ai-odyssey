@@ -6,10 +6,12 @@ Datasets keep their **original licences**, which are not covered by this reposit
 
 | Dataset | How it loads | Used in | Licence |
 |---|---|---|---|
-| Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-04 | to verify (Gapminder Foundation) |
-| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-04, M01-05 | to verify |
+| Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-01, M01-04 | to verify (Gapminder Foundation). Known error: North Korea carries South Korea's codes (KOR / 410) |
+| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-04, M01-05 | to verify |
+| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01 | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
+| Wind (direction, strength, frequency) | `plotly.express.data.wind()` (bundled, offline) | M01-01 challenge | to verify |
 | California Housing | `sklearn.datasets.fetch_california_housing` (downloads once) | M01-04 challenge | to verify |
-| Tips, Penguins, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
+| Tips, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
 | Titanic | `seaborn.load_dataset` | M04, M07, M08 | to verify |
 | California Housing, Wine, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
 | Ames Housing | `sklearn.datasets.fetch_openml` | M05, M06, M08 | to verify |

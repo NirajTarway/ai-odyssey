@@ -1,6 +1,6 @@
 # Skewness
 
-*M01 Statistics & Probability · Part 1: Math · Lesson 4 of 21*
+*M01 Statistics & Probability · Part 1: Math · Lesson 4 of 29*
 
 | Notebook | Open |
 |---|---|
