@@ -8,7 +8,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 |---|---|---|
 | 01 | [Types of data and measurement scales](01-types-of-data/) | done (awaiting review) |
 | 02 | [Mean, median, mode](02-mean-median-mode/) | done (awaiting review) |
-| 03 | [Range, variance, standard deviation, IQR](03-spread-variance-std-iqr/) | not started |
+| 03 | [Range, variance, standard deviation, IQR](03-spread-variance-std-iqr/) | done (awaiting review) |
 | 04 | [Skewness](04-skewness/) | done (pilot, reviewed) |
 | 05 | [Kurtosis](05-kurtosis/) | done (pilot, reviewed) |
 | 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | not started |
