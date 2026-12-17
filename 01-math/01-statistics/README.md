@@ -14,7 +14,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | done (awaiting review) |
 | 07 | [Covariance and correlation](07-covariance-correlation/) | done (awaiting review) |
 | 08 | [Correlation vs causation: confounding and Simpson's paradox](08-correlation-vs-causation/) | done (awaiting review) |
-| 09 | [Probability basics, sets and counting](09-probability-basics-sets-counting/) | not started |
+| 09 | [Probability basics: sample spaces, rules and counting](09-probability-basics-sets-counting/) | done (awaiting review) |
 | 10 | [Conditional probability, the law of total probability and Bayes' theorem](10-conditional-probability-bayes/) | not started |
 | 11 | [Random variables, expectation, variance](11-random-variables-expectation-variance/) | not started |
 | 12 | [Joint, marginal and conditional distributions](12-joint-marginal-conditional/) | not started |
