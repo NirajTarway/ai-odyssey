@@ -1,0 +1,24 @@
+# Datasets
+
+Datasets used in AI Odyssey. Each notebook loads its own data, from a library or a public URL. Nothing is stored in this repository.
+
+Datasets keep their **original licences**, which are not covered by this repository's MIT or CC BY 4.0 licences. Check each dataset's licence on its source page before reusing it, and record it in the table below when a lesson starts using it.
+
+| Dataset | How it loads | Used in | Licence |
+|---|---|---|---|
+| Tips, Penguins, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
+| Titanic | `seaborn.load_dataset` | M04, M07, M08 | to verify |
+| California Housing, Wine, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
+| Ames Housing | `sklearn.datasets.fetch_openml` | M05, M06, M08 | to verify |
+| Stock returns | `yfinance` (with fallback sample) | M01 (kurtosis), M10 | to verify |
+| Adult Census | `fetch_openml` / UCI | M01, M08, M10 | to verify |
+| SMS Spam Collection | UCI | M06, M08 | to verify |
+| Online Retail | UCI | M09 | to verify |
+| Bike Sharing | UCI | M06, M10, M20 | to verify |
+| MovieLens 100k | GroupLens | M10 | to verify |
+| COMPAS | ProPublica | M10 | to verify |
+| MNIST, Fashion-MNIST, CIFAR-10 | `torchvision.datasets` | M11–M14 | to verify |
+| IMDB reviews | Hugging Face `datasets` | M13, M15 | to verify |
+| Tiny Shakespeare | public URL | M13 | to verify |
+| GloVe vectors | public URL / `gensim` | M13 | to verify |
+| Gymnasium environments | `gymnasium` | M17 | to verify |

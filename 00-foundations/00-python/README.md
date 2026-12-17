@@ -1,0 +1,16 @@
+# M00 Python for Data Science
+
+*Part 0: Foundations*
+
+Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
+
+| # | Lesson | Status |
+|---|---|---|
+| 01 | [Setting up your environment](01-setup/) | not started |
+| 02 | [Python basics](02-python-basics/) | not started |
+| 03 | [Functions, modules, errors and files](03-functions-modules-errors-files/) | not started |
+| 04 | [NumPy essentials](04-numpy-essentials/) | not started |
+| 05 | [pandas essentials](05-pandas-essentials/) | not started |
+| 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | not started |
+| 07 | [Git and GitHub for learners](07-git-github/) | not started |
+| 08 | [Self-check quiz](08-self-check-quiz/) | not started |

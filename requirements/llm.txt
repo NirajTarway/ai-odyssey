@@ -1,0 +1,23 @@
+# Part 5: LLMs & AI (includes Parts 0-4)
+-r dl.txt
+transformers
+datasets
+tokenizers
+peft
+trl
+evaluate
+sentence-transformers
+chromadb
+faiss-cpu
+rank-bm25
+pypdf
+ollama
+mcp
+pydantic
+gymnasium
+stable-baselines3
+nltk
+gensim
+# Optional, only for the hosted-API sections:
+# anthropic
+# openai

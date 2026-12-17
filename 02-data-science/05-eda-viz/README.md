@@ -1,0 +1,17 @@
+# M05 EDA & Visualization
+
+*Part 2: Data Science*
+
+Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
+
+| # | Lesson | Status |
+|---|---|---|
+| 01 | [An EDA checklist and workflow](01-eda-checklist-workflow/) | not started |
+| 02 | [Univariate analysis](02-univariate-analysis/) | not started |
+| 03 | [Bivariate and multivariate analysis](03-bivariate-multivariate-analysis/) | not started |
+| 04 | [Choosing the right chart](04-choosing-right-chart/) | not started |
+| 05 | [Visualization best practices](05-visualization-best-practices/) | not started |
+| 06 | [Interactive visualization with Plotly](06-interactive-visualization-plotly/) | not started |
+| 07 | [3D visualization: when it helps and when it hurts](07-3d-visualization/) | not started |
+| 08 | [Storytelling with data](08-storytelling-data/) | not started |
+| 09 | [Full EDA case study](09-full-eda-case-study/) | not started |

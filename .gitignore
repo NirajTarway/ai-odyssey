@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+
+# Data and model files downloaded or produced by notebooks
+data/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+mlruns/
+runs/
+chroma/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

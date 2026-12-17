@@ -1,0 +1,5 @@
+# Part 4: Deep Learning (includes Parts 0-3)
+-r base.txt
+torch
+torchvision
+tensorboard

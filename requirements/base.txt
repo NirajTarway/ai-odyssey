@@ -1,0 +1,25 @@
+# Parts 0-3: Python, Math, Data Science, Machine Learning
+# Notebooks install their own needs in Colab; these files are for local setups.
+jupyterlab
+ipywidgets
+numpy
+pandas
+scipy
+statsmodels
+sympy
+matplotlib
+seaborn
+plotly
+scikit-learn
+xgboost
+lightgbm
+shap
+optuna
+imbalanced-learn
+umap-learn
+mlxtend
+fairlearn
+duckdb
+requests
+beautifulsoup4
+yfinance
