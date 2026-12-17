@@ -20,7 +20,7 @@
 
 ## Why it matters
 
-In 2007, the **average** income per person across 142 countries was about **$11,700** a year. Does that describe a typical country? No: the **median** country had about **$6,100**, roughly half the average.
+In 2007, the **average** income per person across 142 countries was about **\$11,700** a year. Does that describe a typical country? No: the **median** country had about **\$6,100**, roughly half the average.
 
 The reason is a handful of very rich countries. They stretch the data out to the right, and they drag the mean along with them. That lopsidedness is called **skewness**, and it shows up everywhere: incomes, house prices, city sizes, website visits, insurance claims, the time it takes to fix a bug.
 
