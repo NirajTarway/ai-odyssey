@@ -11,7 +11,7 @@ For Part 4 (Deep Learning) and Part 5 fine-tuning, switch on a free GPU: **Runti
 1. Install **Python 3.11 or newer** from [python.org](https://www.python.org/downloads/).
 2. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/ai-odyssey.git
+   git clone https://github.com/NirajTarway/ai-odyssey.git
    cd ai-odyssey
    ```
 3. Create and activate a virtual environment:

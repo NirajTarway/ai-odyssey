@@ -7,13 +7,15 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Dataset | How it loads | Used in | Licence |
 |---|---|---|---|
 | Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-04 | to verify (Gapminder Foundation) |
-| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-04 | to verify |
+| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-04, M01-05 | to verify |
 | California Housing | `sklearn.datasets.fetch_california_housing` (downloads once) | M01-04 challenge | to verify |
 | Tips, Penguins, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
 | Titanic | `seaborn.load_dataset` | M04, M07, M08 | to verify |
 | California Housing, Wine, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
 | Ames Housing | `sklearn.datasets.fetch_openml` | M05, M06, M08 | to verify |
-| Stock returns | `yfinance` (with fallback sample) | M01 (kurtosis), M10 | to verify |
+| S&P 500 daily prices (1990–2025) | `yfinance` (Yahoo Finance), fallback FRED `SP500` CSV, then Plotly's bundled `stocks` | M01-05 | to verify (Yahoo terms; FRED/S&P) |
+| AAPL, GLD, BTC-USD daily prices | `yfinance` | M01-05 challenge | to verify |
+| Stock returns | `yfinance` (with fallback sample) | M10 | to verify |
 | Adult Census | `fetch_openml` / UCI | M01, M08, M10 | to verify |
 | SMS Spam Collection | UCI | M06, M08 | to verify |
 | Online Retail | UCI | M09 | to verify |
