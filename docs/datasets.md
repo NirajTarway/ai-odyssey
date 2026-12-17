@@ -8,10 +8,11 @@ Datasets keep their **original licences**, which are not covered by this reposit
 |---|---|---|---|
 | Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-01, M01-02, M01-03, M01-04 | to verify (Gapminder Foundation). Known error: North Korea carries South Korea's codes (KOR / 410) |
 | Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-05 | to verify |
-| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06 | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
-| UCI Student Performance (Portuguese secondary schools: math and Portuguese grades 0–20, absences, failures) | zip from the UCI repository via `urllib`, fallback: a simulated copy | M01-06 | CC BY 4.0 (Cortez and Silva, 2008) |
+| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07 | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
+| UCI Student Performance (Portuguese secondary schools: math and Portuguese grades 0–20, absences, failures) | zip from the UCI repository via `urllib`, fallback: a simulated copy | M01-06, M01-07 challenge | CC BY 4.0 (Cortez and Silva, 2008) |
 | Wind (direction, strength, frequency) | `plotly.express.data.wind()` (bundled, offline) | M01-01 challenge | to verify |
-| California Housing | `sklearn.datasets.fetch_california_housing` (downloads once) | M01-04 challenge | to verify |
+| California Housing | `sklearn.datasets.fetch_california_housing` (downloads once), M01-07 fallback: a simulated copy | M01-04 challenge, M01-07 | to verify (StatLib; Pace and Barry, 1997) |
+| Anscombe's quartet | `seaborn.load_dataset("anscombe")`, fallback: the 44 values typed into the notebook | M01-07 | published data (Anscombe, 1973) |
 | Tips, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
 | Titanic | `seaborn.load_dataset` | M04, M07, M08 | to verify |
 | California Housing, Wine, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
