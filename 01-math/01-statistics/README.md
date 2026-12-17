@@ -10,7 +10,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 02 | [Mean, median, mode](02-mean-median-mode/) | not started |
 | 03 | [Range, variance, standard deviation, IQR](03-spread-variance-std-iqr/) | not started |
 | 04 | [Skewness](04-skewness/) | done (pilot, reviewed) |
-| 05 | [Kurtosis](05-kurtosis/) | draft, in review (pilot) |
+| 05 | [Kurtosis](05-kurtosis/) | done (pilot, reviewed) |
 | 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | not started |
 | 07 | [Covariance and correlation](07-covariance-correlation/) | not started |
 | 08 | [Probability basics, sets and counting](08-probability-basics-sets-counting/) | not started |
