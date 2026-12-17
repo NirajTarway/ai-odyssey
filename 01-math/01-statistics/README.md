@@ -13,17 +13,25 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 05 | [Kurtosis](05-kurtosis/) | done (pilot, reviewed) |
 | 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | not started |
 | 07 | [Covariance and correlation](07-covariance-correlation/) | not started |
-| 08 | [Probability basics, sets and counting](08-probability-basics-sets-counting/) | not started |
-| 09 | [Conditional probability and Bayes' theorem](09-conditional-probability-bayes-theorem/) | not started |
-| 10 | [Random variables, expectation, variance](10-random-variables-expectation-variance/) | not started |
-| 11 | [Bernoulli, Binomial, Poisson](11-bernoulli-binomial-poisson/) | not started |
-| 12 | [Uniform, Normal, Exponential](12-uniform-normal-exponential/) | not started |
-| 13 | [Law of Large Numbers and Central Limit Theorem](13-lln-and-clt/) | not started |
-| 14 | [Entropy, cross-entropy, KL divergence (optional)](14-entropy-cross-entropy-kl/) | not started |
-| 15 | [Sampling and sampling distributions](15-sampling-sampling-distributions/) | not started |
-| 16 | [Confidence intervals](16-confidence-intervals/) | not started |
-| 17 | [Hypothesis testing fundamentals](17-hypothesis-testing-fundamentals/) | not started |
-| 18 | [t-tests, chi-square, ANOVA](18-t-tests-chi-square-anova/) | not started |
-| 19 | [Bootstrapping and permutation tests](19-bootstrapping-permutation-tests/) | not started |
-| 20 | [A/B testing case study](20-ab-testing-case-study/) | not started |
-| 21 | [Intro to Bayesian inference (optional)](21-intro-bayesian-inference/) | not started |
+| 08 | [Correlation vs causation: confounding and Simpson's paradox](08-correlation-vs-causation/) | not started |
+| 09 | [Probability basics, sets and counting](09-probability-basics-sets-counting/) | not started |
+| 10 | [Conditional probability, the law of total probability and Bayes' theorem](10-conditional-probability-bayes/) | not started |
+| 11 | [Random variables, expectation, variance](11-random-variables-expectation-variance/) | not started |
+| 12 | [Joint, marginal and conditional distributions](12-joint-marginal-conditional/) | not started |
+| 13 | [Bernoulli, Binomial, Geometric, Poisson](13-discrete-distributions/) | not started |
+| 14 | [Uniform, Normal, Exponential, multivariate normal](14-continuous-distributions/) | not started |
+| 15 | [More distributions: categorical, multinomial, beta, gamma, log-normal, power laws](15-more-distributions/) | not started |
+| 16 | [Law of Large Numbers and Central Limit Theorem](16-lln-and-clt/) | not started |
+| 17 | [Monte Carlo simulation](17-monte-carlo-simulation/) | not started |
+| 18 | [Markov chains](18-markov-chains/) | not started |
+| 19 | [Entropy, cross-entropy, KL divergence (optional)](19-entropy-cross-entropy-kl/) | not started |
+| 20 | [Sampling and sampling distributions](20-sampling-sampling-distributions/) | not started |
+| 21 | [Estimation: bias, variance and maximum likelihood](21-estimation-mle/) | not started |
+| 22 | [Confidence intervals](22-confidence-intervals/) | not started |
+| 23 | [Hypothesis testing fundamentals](23-hypothesis-testing-fundamentals/) | not started |
+| 24 | [t-tests, chi-square, ANOVA](24-t-tests-chi-square-anova/) | not started |
+| 25 | [Non-parametric tests: Mann-Whitney, Wilcoxon, Kruskal-Wallis](25-non-parametric-tests/) | not started |
+| 26 | [Multiple comparisons: Bonferroni, false discovery rate and p-hacking](26-multiple-comparisons/) | not started |
+| 27 | [Bootstrapping and permutation tests](27-bootstrapping-permutation-tests/) | not started |
+| 28 | [A/B testing case study](28-ab-testing-case-study/) | not started |
+| 29 | [Intro to Bayesian inference (optional)](29-intro-bayesian-inference/) | not started |

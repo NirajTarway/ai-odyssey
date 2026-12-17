@@ -100,7 +100,7 @@ Kurtosis estimates are **even noisier than skewness**: one extreme value can cha
 - **Finance and risk:** heavy tails mean crashes and booms are far more likely than a normal model says. Risk models that assume normality underestimate danger.
 - **Outlier detection:** a large kurtosis is a red flag that a few extreme values are present. Find out whether they are real or errors ([M04-05](../../../02-data-science/04-data-wrangling/05-detecting-handling-outliers/)).
 - **Statistics and machine learning:** many methods assume roughly normal tails. Heavy tails make averages unstable and can dominate squared-error losses (more in [M07](../../../03-machine-learning/07-ml-foundations/)).
-- **Aggregating helps:** adding up many independent-ish values brings the tails back toward normal. Daily stock returns have excess kurtosis of about 11, weekly about 6, monthly about 1. This is the [Central Limit Theorem](../13-lln-and-clt/) at work.
+- **Aggregating helps:** adding up many independent-ish values brings the tails back toward normal. Daily stock returns have excess kurtosis of about 11, weekly about 6, monthly about 1. This is the [Central Limit Theorem](../16-lln-and-clt/) at work.
 
 <details>
 <summary><strong>Optional deep dive: the fourth moment, the small-sample correction, and why "peakedness" is wrong</strong></summary>
