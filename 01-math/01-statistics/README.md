@@ -11,7 +11,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 03 | [Range, variance, standard deviation, IQR](03-spread-variance-std-iqr/) | done (awaiting review) |
 | 04 | [Skewness](04-skewness/) | done (pilot, reviewed) |
 | 05 | [Kurtosis](05-kurtosis/) | done (pilot, reviewed) |
-| 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | not started |
+| 06 | [Percentiles, quantiles, box plots, z-scores](06-percentiles-box-plots-z-scores/) | done (awaiting review) |
 | 07 | [Covariance and correlation](07-covariance-correlation/) | not started |
 | 08 | [Correlation vs causation: confounding and Simpson's paradox](08-correlation-vs-causation/) | not started |
 | 09 | [Probability basics, sets and counting](09-probability-basics-sets-counting/) | not started |
