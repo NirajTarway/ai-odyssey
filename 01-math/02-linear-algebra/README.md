@@ -10,7 +10,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 02 | [Dot product, norms, angles, cosine similarity](02-dot-product-norms-angles/) | done (awaiting review) |
 | 03 | [Matrices and matrix multiplication](03-matrices-matrix-multiplication/) | done (awaiting review) |
 | 04 | [Matrices as transformations](04-matrices-transformations/) | done (awaiting review) |
-| 05 | [Determinant, inverse, rank](05-determinant-inverse-rank/) | not started |
+| 05 | [Determinant, inverse, rank](05-determinant-inverse-rank/) | done (awaiting review) |
 | 06 | [Solving linear systems and least squares](06-linear-systems-least-squares/) | not started |
 | 07 | [Eigenvalues and eigenvectors](07-eigenvalues-eigenvectors/) | not started |
 | 08 | [SVD and the connection to PCA](08-svd-and-pca/) | not started |
