@@ -30,7 +30,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 22 | [Confidence intervals](22-confidence-intervals/) | done (awaiting review) |
 | 23 | [Hypothesis testing fundamentals](23-hypothesis-testing-fundamentals/) | done (awaiting review) |
 | 24 | [t-tests, chi-square, ANOVA](24-t-tests-chi-square-anova/) | done (awaiting review) |
-| 25 | [Non-parametric tests: Mann-Whitney, Wilcoxon, Kruskal-Wallis](25-non-parametric-tests/) | not started |
+| 25 | [Non-parametric tests: Mann-Whitney, Wilcoxon, Kruskal-Wallis](25-non-parametric-tests/) | done (awaiting review) |
 | 26 | [Multiple comparisons: Bonferroni, false discovery rate and p-hacking](26-multiple-comparisons/) | not started |
 | 27 | [Bootstrapping and permutation tests](27-bootstrapping-permutation-tests/) | not started |
 | 28 | [A/B testing case study](28-ab-testing-case-study/) | not started |
