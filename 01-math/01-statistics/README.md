@@ -28,7 +28,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 20 | [Sampling and sampling distributions](20-sampling-sampling-distributions/) | done (awaiting review) |
 | 21 | [Estimation: bias, variance and maximum likelihood](21-estimation-mle/) | done (awaiting review) |
 | 22 | [Confidence intervals](22-confidence-intervals/) | done (awaiting review) |
-| 23 | [Hypothesis testing fundamentals](23-hypothesis-testing-fundamentals/) | not started |
+| 23 | [Hypothesis testing fundamentals](23-hypothesis-testing-fundamentals/) | done (awaiting review) |
 | 24 | [t-tests, chi-square, ANOVA](24-t-tests-chi-square-anova/) | not started |
 | 25 | [Non-parametric tests: Mann-Whitney, Wilcoxon, Kruskal-Wallis](25-non-parametric-tests/) | not started |
 | 26 | [Multiple comparisons: Bonferroni, false discovery rate and p-hacking](26-multiple-comparisons/) | not started |
