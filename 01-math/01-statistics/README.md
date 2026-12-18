@@ -26,7 +26,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 18 | [Markov chains](18-markov-chains/) | done (awaiting review) |
 | 19 | [Entropy, cross-entropy, KL divergence (optional)](19-entropy-cross-entropy-kl/) | done (awaiting review) |
 | 20 | [Sampling and sampling distributions](20-sampling-sampling-distributions/) | done (awaiting review) |
-| 21 | [Estimation: bias, variance and maximum likelihood](21-estimation-mle/) | not started |
+| 21 | [Estimation: bias, variance and maximum likelihood](21-estimation-mle/) | done (awaiting review) |
 | 22 | [Confidence intervals](22-confidence-intervals/) | not started |
 | 23 | [Hypothesis testing fundamentals](23-hypothesis-testing-fundamentals/) | not started |
 | 24 | [t-tests, chi-square, ANOVA](24-t-tests-chi-square-anova/) | not started |
