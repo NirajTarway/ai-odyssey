@@ -7,7 +7,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Dataset | How it loads | Used in | Licence |
 |---|---|---|---|
 | Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-08 | to verify (Gapminder Foundation). Known error: North Korea carries South Korea's codes (KOR / 410) |
-| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-05 | to verify |
+| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-05, M01-11 | to verify |
 | UC Berkeley graduate admissions 1973 (six largest departments) | typed into the notebook (24 published numbers) | M01-08 | published data (Bickel, Hammel and O'Connell, 1975; also R's `UCBAdmissions`) |
 | Kidney-stone treatments | typed into the notebook (8 published numbers) | M01-08 | published data (Charig and others, 1986, BMJ) |
 | Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07, M01-08 | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
