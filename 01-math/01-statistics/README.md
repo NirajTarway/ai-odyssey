@@ -21,7 +21,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 13 | [Bernoulli, Binomial, Geometric, Poisson](13-discrete-distributions/) | done (awaiting review) |
 | 14 | [Uniform, Normal, Exponential, multivariate normal](14-continuous-distributions/) | done (awaiting review) |
 | 15 | [More distributions: categorical, multinomial, beta, gamma, log-normal, power laws](15-more-distributions/) | done (awaiting review) |
-| 16 | [Law of Large Numbers and Central Limit Theorem](16-lln-and-clt/) | not started |
+| 16 | [Law of Large Numbers and Central Limit Theorem](16-lln-and-clt/) | done (awaiting review) |
 | 17 | [Monte Carlo simulation](17-monte-carlo-simulation/) | not started |
 | 18 | [Markov chains](18-markov-chains/) | not started |
 | 19 | [Entropy, cross-entropy, KL divergence (optional)](19-entropy-cross-entropy-kl/) | not started |
