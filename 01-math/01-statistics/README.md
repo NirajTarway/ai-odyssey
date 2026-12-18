@@ -19,7 +19,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 11 | [Random variables, expectation and variance](11-random-variables-expectation-variance/) | done (awaiting review) |
 | 12 | [Joint, marginal and conditional distributions](12-joint-marginal-conditional/) | done (awaiting review) |
 | 13 | [Bernoulli, Binomial, Geometric, Poisson](13-discrete-distributions/) | done (awaiting review) |
-| 14 | [Uniform, Normal, Exponential, multivariate normal](14-continuous-distributions/) | not started |
+| 14 | [Uniform, Normal, Exponential, multivariate normal](14-continuous-distributions/) | done (awaiting review) |
 | 15 | [More distributions: categorical, multinomial, beta, gamma, log-normal, power laws](15-more-distributions/) | not started |
 | 16 | [Law of Large Numbers and Central Limit Theorem](16-lln-and-clt/) | not started |
 | 17 | [Monte Carlo simulation](17-monte-carlo-simulation/) | not started |
