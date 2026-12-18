@@ -23,6 +23,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | US births by day (2000-2014, 57 million births; share of births on each day of the year) | CSV from FiveThirtyEight's `data` GitHub repository via `pandas.read_csv`, fallback: simulated odds with a late-summer peak and holiday dips | M01-17 (lesson, playground) | CC BY 4.0 (FiveThirtyEight; source: Social Security Administration) |
 | S&P 500 total return index, monthly (1990-2025) | `yfinance` (`^SP500TR`), fallback FRED `SP500` (price index), then simulated returns | M01-17 (lesson, playground, exercise 4) | to verify (Yahoo terms; FRED/S&P) |
 | Seattle daily weather (2012-2015, 1,461 days: precipitation, temperatures, wind) | CSV from the `vega-datasets` GitHub repository via `pandas.read_csv`, fallback: a simulated seasonal wet/dry chain | M01-18 (lesson, playground, exercises 2 and 3); M01-19 (forecast scoring, exercise 2) | vega-datasets is BSD-3-licensed; the underlying NOAA records are public domain |
+| UCI Adult (1994 US Census extract, 32,561 adults: age, sex, relationship, education, hours worked, capital gains, income over 50K) | `adult.data` from the UCI Machine Learning Repository via `pandas.read_csv`, fallback: a simulated population with similar columns and relationships | M01-20 (the population for the lesson, playground, exercises and challenge) | CC BY 4.0 (B. Becker and R. Kohavi, 1996, UCI) |
 | Wind (direction, strength, frequency) | `plotly.express.data.wind()` (bundled, offline) | M01-01 challenge | to verify |
 | California Housing | `sklearn.datasets.fetch_california_housing` (downloads once), M01-07 fallback: a simulated copy | M01-04 challenge, M01-07 | to verify (StatLib; Pace and Barry, 1997) |
 | Anscombe's quartet | `seaborn.load_dataset("anscombe")`, fallback: the 44 values typed into the notebook | M01-07 | published data (Anscombe, 1973) |
@@ -33,7 +34,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | S&P 500 daily prices (1990–2025) | `yfinance` (Yahoo Finance), fallback FRED `SP500` CSV, then Plotly's bundled `stocks` | M01-05 | to verify (Yahoo terms; FRED/S&P) |
 | AAPL, GLD, BTC-USD daily prices | `yfinance` | M01-05 challenge | to verify |
 | Stock returns | `yfinance` (with fallback sample) | M10 | to verify |
-| Adult Census | `fetch_openml` / UCI | M01, M08, M10 | to verify |
+| Adult Census | `fetch_openml` / UCI | M08, M10 | CC BY 4.0 (B. Becker and R. Kohavi, UCI); used in M01-20 (row above) |
 | SMS Spam Collection | UCI | M06, M08 | to verify |
 | Online Retail | UCI | M09 | to verify |
 | Bike Sharing | UCI | M06, M10, M20 | to verify |
