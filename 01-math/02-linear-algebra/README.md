@@ -6,7 +6,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Vectors](01-vectors/) | not started |
+| 01 | [Vectors](01-vectors/) | done (awaiting review) |
 | 02 | [Dot product, norms, angles, cosine similarity](02-dot-product-norms-angles/) | not started |
 | 03 | [Matrices and matrix multiplication](03-matrices-matrix-multiplication/) | not started |
 | 04 | [Matrices as transformations](04-matrices-transformations/) | not started |

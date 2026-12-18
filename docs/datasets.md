@@ -12,7 +12,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Kidney-stone treatments | typed into the notebook (8 published numbers) | M01-08 | published data (Charig and others, 1986, BMJ) |
 | Sleep data (extra hours of sleep for 10 patients with two drugs) | typed into the notebook (20 published numbers; also R's `sleep`) | M01-25 (Wilcoxon signed-rank, sign test, paired t-test) | published data (Cushny and Peebles, 1905; analysed by "Student", 1908) |
 | Simulated A/B test (an online bookshop's checkout test: 33,634 visitors over 14 days, device, group, purchase, revenue) | generated in the notebook (`load_experiment`, seeded; no download) | M01-28 (lesson, playground, exercises incl. a second test with a planted sample ratio mismatch), M01-29 (playground section 7; the lesson and exercise 3 reuse its counts) | not applicable (simulated) |
-| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07, M01-08, M01-12 challenge, M01-14 (lesson, playground, exercises 2 and 4, challenge), M01-19, M01-21 (mixture challenge), M01-24 (one-sample and two-sample t-tests, ANOVA, Tukey, assumptions) | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
+| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07, M01-08, M01-12 challenge, M01-14 (lesson, playground, exercises 2 and 4, challenge), M01-19, M01-21 (mixture challenge), M01-24 (one-sample and two-sample t-tests, ANOVA, Tukey, assumptions), M02-01 (each penguin as a 4D vector: lesson, playground, exercises) | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
 | UCI Student Performance (Portuguese secondary schools: math and Portuguese grades 0–20, absences, failures) | zip from the UCI repository via `urllib`, fallback: a simulated copy | M01-06, M01-07 challenge, M01-08 | CC BY 4.0 (Cortez and Silva, 2008) |
 | Titanic passengers (survived, class, sex; 891 rows) | `seaborn.load_dataset("titanic")`, fallback: rebuilt from the published counts by class and sex | M01-09, M01-10, M01-12, M01-24 (chi-square tests of class, sex and survival) | to verify (seaborn-data; originally the Kaggle/Encyclopedia Titanica passenger list) |
 | NY Lottery Powerball winning numbers (draws from 7 October 2015 to 31 December 2025) | CSV from the data.ny.gov API (`d6yy-54nr`) via `urllib`, fallback: simulated fair draws | M01-09 challenge | to verify (New York State open-data terms of use) |
@@ -32,7 +32,8 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Anscombe's quartet | `seaborn.load_dataset("anscombe")`, fallback: the 44 values typed into the notebook | M01-07 | published data (Anscombe, 1973) |
 | Tips, Iris, Anscombe | `seaborn.load_dataset` | M00, M01, M05, M09 | to verify |
 | Titanic | `seaborn.load_dataset` | M04, M07, M08 | to verify |
-| California Housing, Wine, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
+| Wine (178 wines, 13 chemical measurements, 3 cultivars) | `sklearn.datasets.load_wine` (bundled with scikit-learn, no download) | M02-01 challenge (wines as 13D vectors) | CC BY 4.0 (UCI Machine Learning Repository; Aeberhard and Forina) |
+| California Housing, Breast cancer, Digits | `sklearn.datasets` | M01, M06, M07, M08 | to verify |
 | Ames Housing | `sklearn.datasets.fetch_openml` | M05, M06, M08 | to verify |
 | S&P 500 daily prices (1990–2025) | `yfinance` (Yahoo Finance), fallback FRED `SP500` CSV, then Plotly's bundled `stocks` | M01-05 | to verify (Yahoo terms; FRED/S&P) |
 | AAPL, GLD, BTC-USD daily prices | `yfinance` | M01-05 challenge | to verify |
