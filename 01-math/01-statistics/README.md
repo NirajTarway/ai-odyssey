@@ -24,7 +24,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 16 | [Law of Large Numbers and Central Limit Theorem](16-lln-and-clt/) | done (awaiting review) |
 | 17 | [Monte Carlo simulation](17-monte-carlo-simulation/) | done (awaiting review) |
 | 18 | [Markov chains](18-markov-chains/) | done (awaiting review) |
-| 19 | [Entropy, cross-entropy, KL divergence (optional)](19-entropy-cross-entropy-kl/) | not started |
+| 19 | [Entropy, cross-entropy, KL divergence (optional)](19-entropy-cross-entropy-kl/) | done (awaiting review) |
 | 20 | [Sampling and sampling distributions](20-sampling-sampling-distributions/) | not started |
 | 21 | [Estimation: bias, variance and maximum likelihood](21-estimation-mle/) | not started |
 | 22 | [Confidence intervals](22-confidence-intervals/) | not started |
