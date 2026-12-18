@@ -14,7 +14,7 @@
 | | |
 |---|---|
 | **You will learn to** | • answer probability questions by **simulating** instead of calculating<br>• estimate **π** with random points, and see the error shrink like **1/√n**<br>• put an **error bar** on any simulated answer<br>• simulate the **birthday problem** with real US birthdays, a **coffee-shop queue** and **30 years of savings**<br>• judge **when simulation beats formulas**, and why **rare events** need huge simulations |
-| **Before you start** | [Lesson 9: Probability basics](../09-probability-basics/), [Lesson 13: Discrete distributions](../13-discrete-distributions/) and [Lesson 16: LLN and CLT](../16-lln-and-clt/) (the standard error σ/√n) |
+| **Before you start** | [Lesson 9: Probability basics](../09-probability-basics-sets-counting/), [Lesson 13: Discrete distributions](../13-discrete-distributions/) and [Lesson 16: LLN and CLT](../16-lln-and-clt/) (the standard error σ/√n) |
 | **Time** | about 140 minutes (lesson 55, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The birthday data (0.1 MB) and the S&P 500 returns download in seconds, each with an offline fallback |
 
