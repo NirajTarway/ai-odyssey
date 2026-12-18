@@ -7,12 +7,12 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Dataset | How it loads | Used in | Licence |
 |---|---|---|---|
 | Gapminder (life expectancy, population, GDP per person, 1952–2007) | `plotly.express.data.gapminder()` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-08 | to verify (Gapminder Foundation). Known error: North Korea carries South Korea's codes (KOR / 410) |
-| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-05, M01-11 | to verify |
+| Tips, Iris | `plotly.express.data` (bundled, offline) | M01-01, M01-02, M01-03, M01-04, M01-05, M01-11, M01-12 | to verify |
 | UC Berkeley graduate admissions 1973 (six largest departments) | typed into the notebook (24 published numbers) | M01-08 | published data (Bickel, Hammel and O'Connell, 1975; also R's `UCBAdmissions`) |
 | Kidney-stone treatments | typed into the notebook (8 published numbers) | M01-08 | published data (Charig and others, 1986, BMJ) |
-| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07, M01-08 | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
+| Palmer Penguins | `seaborn.load_dataset("penguins")`, fallback: the palmerpenguins CSV on GitHub, then a simulated copy | M01-01, M01-03, M01-06, M01-07, M01-08, M01-12 challenge | CC0 (palmerpenguins; Gorman, Williams and Fraser, 2014) |
 | UCI Student Performance (Portuguese secondary schools: math and Portuguese grades 0–20, absences, failures) | zip from the UCI repository via `urllib`, fallback: a simulated copy | M01-06, M01-07 challenge, M01-08 | CC BY 4.0 (Cortez and Silva, 2008) |
-| Titanic passengers (survived, class, sex; 891 rows) | `seaborn.load_dataset("titanic")`, fallback: rebuilt from the published counts by class and sex | M01-09, M01-10 | to verify (seaborn-data; originally the Kaggle/Encyclopedia Titanica passenger list) |
+| Titanic passengers (survived, class, sex; 891 rows) | `seaborn.load_dataset("titanic")`, fallback: rebuilt from the published counts by class and sex | M01-09, M01-10, M01-12 | to verify (seaborn-data; originally the Kaggle/Encyclopedia Titanica passenger list) |
 | NY Lottery Powerball winning numbers (draws from 7 October 2015 to 31 December 2025) | CSV from the data.ny.gov API (`d6yy-54nr`) via `urllib`, fallback: simulated fair draws | M01-09 challenge | to verify (New York State open-data terms of use) |
 | SMS Spam Collection (5,574 text messages labelled spam or ham) | zip from the UCI repository via `urllib`, fallback: simulated messages from a small vocabulary | M01-10 (lesson, playground, challenge) | CC BY 4.0 (UCI; Almeida, Gómez Hidalgo and Yamakami, 2011) |
 | Wind (direction, strength, frequency) | `plotly.express.data.wind()` (bundled, offline) | M01-01 challenge | to verify |
