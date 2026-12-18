@@ -32,6 +32,6 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 24 | [t-tests, chi-square, ANOVA](24-t-tests-chi-square-anova/) | done (awaiting review) |
 | 25 | [Non-parametric tests: Mann-Whitney, Wilcoxon, Kruskal-Wallis](25-non-parametric-tests/) | done (awaiting review) |
 | 26 | [Multiple comparisons: Bonferroni, false discovery rate and p-hacking](26-multiple-comparisons/) | done (awaiting review) |
-| 27 | [Bootstrapping and permutation tests](27-bootstrapping-permutation-tests/) | not started |
+| 27 | [Bootstrapping and permutation tests](27-bootstrapping-permutation-tests/) | done (awaiting review) |
 | 28 | [A/B testing case study](28-ab-testing-case-study/) | not started |
 | 29 | [Intro to Bayesian inference (optional)](29-intro-bayesian-inference/) | not started |
