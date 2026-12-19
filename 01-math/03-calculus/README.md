@@ -13,5 +13,5 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 05 | [Integrals as area](05-integrals-area/) | done (awaiting review) |
 | 06 | [Minima, maxima and convexity](06-minima-maxima-convexity/) | done (awaiting review) |
 | 07 | [Gradient descent](07-gradient-descent/) | done (awaiting review) |
-| 08 | [Stochastic gradient descent, momentum, Adam](08-sgd-momentum-adam/) | not started |
+| 08 | [Stochastic gradient descent, momentum, Adam](08-sgd-momentum-adam/) | done (awaiting review) |
 | 09 | [Jacobian, Hessian and Taylor approximations (optional)](09-jacobian-hessian-taylor/) | not started |
