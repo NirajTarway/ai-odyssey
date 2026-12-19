@@ -12,6 +12,6 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 04 | [Matrices as transformations](04-matrices-transformations/) | done (awaiting review) |
 | 05 | [Determinant, inverse, rank](05-determinant-inverse-rank/) | done (awaiting review) |
 | 06 | [Solving linear systems and least squares](06-linear-systems-least-squares/) | done (awaiting review) |
-| 07 | [Eigenvalues and eigenvectors](07-eigenvalues-eigenvectors/) | not started |
+| 07 | [Eigenvalues and eigenvectors](07-eigenvalues-eigenvectors/) | done (awaiting review) |
 | 08 | [SVD and the connection to PCA](08-svd-and-pca/) | not started |
 | 09 | [Linear algebra in NumPy: performance and pitfalls](09-linear-algebra-in-numpy/) | not started |
