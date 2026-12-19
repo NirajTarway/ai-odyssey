@@ -7,7 +7,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | # | Lesson | Status |
 |---|---|---|
 | 01 | [Setting up your environment](01-setup/) | done (awaiting review) |
-| 02 | [Python basics](02-python-basics/) | not started |
+| 02 | [Python basics](02-python-basics/) | done (awaiting review) |
 | 03 | [Functions, modules, errors and files](03-functions-modules-errors-files/) | not started |
 | 04 | [NumPy essentials](04-numpy-essentials/) | not started |
 | 05 | [pandas essentials](05-pandas-essentials/) | not started |
