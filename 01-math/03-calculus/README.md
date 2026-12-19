@@ -8,7 +8,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 |---|---|---|
 | 01 | [Functions, limits, continuity (intuition)](01-functions-limits-continuity/) | done (awaiting review) |
 | 02 | [Derivatives as slope and rate of change](02-derivatives/) | done (awaiting review) |
-| 03 | [Differentiation rules and the chain rule](03-differentiation-rules-chain-rule/) | not started |
+| 03 | [Differentiation rules and the chain rule](03-differentiation-rules-chain-rule/) | done (awaiting review) |
 | 04 | [Partial derivatives and gradients](04-partial-derivatives-gradients/) | not started |
 | 05 | [Integrals as area](05-integrals-area/) | not started |
 | 06 | [Minima, maxima and convexity](06-minima-maxima-convexity/) | not started |
