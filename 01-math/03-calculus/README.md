@@ -10,7 +10,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 02 | [Derivatives as slope and rate of change](02-derivatives/) | done (awaiting review) |
 | 03 | [Differentiation rules and the chain rule](03-differentiation-rules-chain-rule/) | done (awaiting review) |
 | 04 | [Partial derivatives and gradients](04-partial-derivatives-gradients/) | done (awaiting review) |
-| 05 | [Integrals as area](05-integrals-area/) | not started |
+| 05 | [Integrals as area](05-integrals-area/) | done (awaiting review) |
 | 06 | [Minima, maxima and convexity](06-minima-maxima-convexity/) | not started |
 | 07 | [Gradient descent](07-gradient-descent/) | not started |
 | 08 | [Stochastic gradient descent, momentum, Adam](08-sgd-momentum-adam/) | not started |
