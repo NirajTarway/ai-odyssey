@@ -11,6 +11,6 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 03 | [Functions, modules, errors and files](03-functions-modules-errors-files/) | done (awaiting review) |
 | 04 | [NumPy essentials](04-numpy-essentials/) | done (awaiting review) |
 | 05 | [pandas essentials](05-pandas-essentials/) | done (awaiting review) |
-| 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | not started |
+| 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | done (awaiting review) |
 | 07 | [Git and GitHub for learners](07-git-github/) | not started |
 | 08 | [Self-check quiz](08-self-check-quiz/) | not started |
