@@ -24,4 +24,5 @@ openpyxl
 pyarrow
 requests
 beautifulsoup4
+lxml
 yfinance
