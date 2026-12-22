@@ -9,7 +9,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 01 | [The data science lifecycle and roles](01-data-science-lifecycle-roles/) | done (awaiting review) |
 | 02 | [Getting data: files, APIs, web scraping](02-getting-data-files-apis-scraping/) | done (awaiting review) |
 | 03 | [SQL for data science](03-sql-data-science/) | done (awaiting review) |
-| 04 | [Handling missing values](04-handling-missing-values/) | not started |
+| 04 | [Handling missing values](04-handling-missing-values/) | done (awaiting review) |
 | 05 | [Detecting and handling outliers](05-detecting-handling-outliers/) | not started |
 | 06 | [Fixing types, duplicates, strings and dates](06-types-duplicates-strings-dates/) | not started |
 | 07 | [Scaling, normalization and transforms](07-scaling-normalization-transforms/) | not started |
