@@ -9,7 +9,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 01 | [Setting up your environment](01-setup/) | done (awaiting review) |
 | 02 | [Python basics](02-python-basics/) | done (awaiting review) |
 | 03 | [Functions, modules, errors and files](03-functions-modules-errors-files/) | done (awaiting review) |
-| 04 | [NumPy essentials](04-numpy-essentials/) | not started |
+| 04 | [NumPy essentials](04-numpy-essentials/) | done (awaiting review) |
 | 05 | [pandas essentials](05-pandas-essentials/) | not started |
 | 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | not started |
 | 07 | [Git and GitHub for learners](07-git-github/) | not started |
