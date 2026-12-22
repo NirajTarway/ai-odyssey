@@ -55,4 +55,6 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Tiny Shakespeare | public URL | M13 | to verify |
 | GloVe vectors | public URL / `gensim` | M13 | to verify |
 | Gymnasium environments | `gymnasium` | M17 | to verify |
+| Open-Meteo historical weather: daily high, low, rain and sunshine for 2024 (London; Mumbai, Sydney, Toronto, Nairobi, Reykjavik in the playground; ERA5-based estimates) | Open-Meteo archive API via `requests`, fallback: a simulated year with the same columns | M04-02 (lesson Section 3, playground, exercise 3) | CC BY 4.0 (Open-Meteo; ERA5 from Copernicus) |
+| Countries by population (UN World Population Prospects, 1 July 2022 and 2023) | scraped from Wikipedia's "List of countries by population (United Nations)" with `requests` and BeautifulSoup (identified User-Agent, robots.txt checked), fallback: a 12-row snapshot in the notebook | M04-02 (lesson Section 4, playground treemap, challenge) | CC BY-SA 4.0 (Wikipedia text and table); figures from the UN |
 | StreamBox customers (simulated churn data) | generated in the notebook (`make_customers`, fixed seed) | M04-01 (CRISP-DM walk-through: churn by contract and tenure, a risk score, hit rate vs coverage, offer value) | none needed (simulated) |

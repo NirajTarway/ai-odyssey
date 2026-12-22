@@ -20,6 +20,8 @@ umap-learn
 mlxtend
 fairlearn
 duckdb
+openpyxl
+pyarrow
 requests
 beautifulsoup4
 yfinance
