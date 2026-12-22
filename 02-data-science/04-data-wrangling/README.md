@@ -10,7 +10,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 02 | [Getting data: files, APIs, web scraping](02-getting-data-files-apis-scraping/) | done (awaiting review) |
 | 03 | [SQL for data science](03-sql-data-science/) | done (awaiting review) |
 | 04 | [Handling missing values](04-handling-missing-values/) | done (awaiting review) |
-| 05 | [Detecting and handling outliers](05-detecting-handling-outliers/) | not started |
+| 05 | [Detecting and handling outliers](05-detecting-handling-outliers/) | done (awaiting review) |
 | 06 | [Fixing types, duplicates, strings and dates](06-types-duplicates-strings-dates/) | not started |
 | 07 | [Scaling, normalization and transforms](07-scaling-normalization-transforms/) | not started |
 | 08 | [Tidy data and reshaping](08-tidy-data-reshaping/) | not started |
