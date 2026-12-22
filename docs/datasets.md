@@ -55,3 +55,4 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Tiny Shakespeare | public URL | M13 | to verify |
 | GloVe vectors | public URL / `gensim` | M13 | to verify |
 | Gymnasium environments | `gymnasium` | M17 | to verify |
+| StreamBox customers (simulated churn data) | generated in the notebook (`make_customers`, fixed seed) | M04-01 (CRISP-DM walk-through: churn by contract and tenure, a risk score, hit rate vs coverage, offer value) | none needed (simulated) |

@@ -6,7 +6,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [The data science lifecycle and roles](01-data-science-lifecycle-roles/) | not started |
+| 01 | [The data science lifecycle and roles](01-data-science-lifecycle-roles/) | done (awaiting review) |
 | 02 | [Getting data: files, APIs, web scraping](02-getting-data-files-apis-scraping/) | not started |
 | 03 | [SQL for data science](03-sql-data-science/) | not started |
 | 04 | [Handling missing values](04-handling-missing-values/) | not started |
