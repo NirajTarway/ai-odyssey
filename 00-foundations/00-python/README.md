@@ -13,4 +13,4 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 05 | [pandas essentials](05-pandas-essentials/) | done (awaiting review) |
 | 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | done (awaiting review) |
 | 07 | [Git and GitHub for learners](07-git-github/) | done (awaiting review; README only) |
-| 08 | [Self-check quiz](08-self-check-quiz/) | not started |
+| 08 | [Self-check quiz](08-self-check-quiz/) | done (awaiting review) |
