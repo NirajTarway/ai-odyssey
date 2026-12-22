@@ -2,7 +2,7 @@
 
 *Part 0: Foundations*
 
-Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
+Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab. Lesson 07 (Git) is the exception: a README to follow in a terminal.
 
 | # | Lesson | Status |
 |---|---|---|
@@ -12,5 +12,5 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 04 | [NumPy essentials](04-numpy-essentials/) | done (awaiting review) |
 | 05 | [pandas essentials](05-pandas-essentials/) | done (awaiting review) |
 | 06 | [Plotting with Matplotlib, Seaborn and Plotly](06-plotting/) | done (awaiting review) |
-| 07 | [Git and GitHub for learners](07-git-github/) | not started |
+| 07 | [Git and GitHub for learners](07-git-github/) | done (awaiting review; README only) |
 | 08 | [Self-check quiz](08-self-check-quiz/) | not started |
