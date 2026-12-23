@@ -13,4 +13,4 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 05 | [Detecting and handling outliers](05-detecting-handling-outliers/) | done (awaiting review) |
 | 06 | [Fixing types, duplicates, strings and dates](06-types-duplicates-strings-dates/) | done (awaiting review) |
 | 07 | [Scaling, normalization and transforms](07-scaling-normalization-transforms/) | done (awaiting review) |
-| 08 | [Tidy data and reshaping](08-tidy-data-reshaping/) | not started |
+| 08 | [Tidy data and reshaping](08-tidy-data-reshaping/) | done (awaiting review) |
