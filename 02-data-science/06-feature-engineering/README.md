@@ -6,7 +6,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Encoding categorical variables](01-encoding-categorical-variables/) | not started |
+| 01 | [Encoding categorical variables](01-encoding-categorical-variables/) | done (awaiting review) |
 | 02 | [Creating new features](02-creating-new-features/) | not started |
 | 03 | [Text features: bag of words and TF-IDF](03-bag-of-words-tf-idf/) | not started |
 | 04 | [Feature scaling revisited and data leakage](04-scaling-and-data-leakage/) | not started |
