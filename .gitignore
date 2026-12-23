@@ -21,6 +21,7 @@ data/
 mlruns/
 runs/
 chroma/
+exports/
 
 # OS / editors
 .DS_Store
