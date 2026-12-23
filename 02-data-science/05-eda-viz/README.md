@@ -6,7 +6,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [An EDA checklist and workflow](01-eda-checklist-workflow/) | not started |
+| 01 | [An EDA checklist and workflow](01-eda-checklist-workflow/) | done (awaiting review) |
 | 02 | [Univariate analysis](02-univariate-analysis/) | not started |
 | 03 | [Bivariate and multivariate analysis](03-bivariate-multivariate-analysis/) | not started |
 | 04 | [Choosing the right chart](04-choosing-right-chart/) | not started |
