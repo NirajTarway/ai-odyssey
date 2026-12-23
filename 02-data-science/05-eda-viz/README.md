@@ -13,5 +13,5 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 05 | [Visualization best practices](05-visualization-best-practices/) | done (awaiting review) |
 | 06 | [Interactive visualization with Plotly](06-interactive-visualization-plotly/) | done (awaiting review) |
 | 07 | [3D visualization: when it helps and when it hurts](07-3d-visualization/) | done (awaiting review) |
-| 08 | [Storytelling with data](08-storytelling-data/) | not started |
+| 08 | [Storytelling with data](08-storytelling-data/) | done (awaiting review) |
 | 09 | [Full EDA case study](09-full-eda-case-study/) | not started |
