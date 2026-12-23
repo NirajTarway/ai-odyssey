@@ -11,6 +11,6 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 03 | [SQL for data science](03-sql-data-science/) | done (awaiting review) |
 | 04 | [Handling missing values](04-handling-missing-values/) | done (awaiting review) |
 | 05 | [Detecting and handling outliers](05-detecting-handling-outliers/) | done (awaiting review) |
-| 06 | [Fixing types, duplicates, strings and dates](06-types-duplicates-strings-dates/) | not started |
+| 06 | [Fixing types, duplicates, strings and dates](06-types-duplicates-strings-dates/) | done (awaiting review) |
 | 07 | [Scaling, normalization and transforms](07-scaling-normalization-transforms/) | not started |
 | 08 | [Tidy data and reshaping](08-tidy-data-reshaping/) | not started |
