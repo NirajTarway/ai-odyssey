@@ -10,5 +10,5 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 02 | [Creating new features](02-creating-new-features/) | done (awaiting review) |
 | 03 | [Text features: bag of words and TF-IDF](03-bag-of-words-tf-idf/) | done (awaiting review) |
 | 04 | [Feature scaling revisited and data leakage](04-scaling-and-data-leakage/) | done (awaiting review) |
-| 05 | [Feature selection](05-feature-selection/) | not started |
+| 05 | [Feature selection](05-feature-selection/) | done (awaiting review) |
 | 06 | [Dimensionality reduction with PCA in practice](06-pca-in-practice/) | not started |
