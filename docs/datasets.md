@@ -18,7 +18,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | UCI Student Performance (Portuguese secondary schools: math and Portuguese grades 0–20, absences, failures) | zip from the UCI repository via `urllib`, fallback: a simulated copy | M01-06, M01-07 challenge, M01-08, Part 1 capstone (reference solution: study time vs the final maths grade) | CC BY 4.0 (Cortez and Silva, 2008) |
 | Titanic passengers (survived, class, sex; 891 rows) | `seaborn.load_dataset("titanic")`, fallback: rebuilt from the published counts by class and sex | M01-09, M01-10, M01-12, M01-24 (chi-square tests of class, sex and survival) | to verify (seaborn-data; originally the Kaggle/Encyclopedia Titanica passenger list) |
 | NY Lottery Powerball winning numbers (draws from 7 October 2015 to 31 December 2025) | CSV from the data.ny.gov API (`d6yy-54nr`) via `urllib`, fallback: simulated fair draws | M01-09 challenge | to verify (New York State open-data terms of use) |
-| SMS Spam Collection (5,574 text messages labelled spam or ham) | zip from the UCI repository via `urllib`, fallback: simulated messages from a small vocabulary | M01-10 (lesson, playground, challenge) | CC BY 4.0 (UCI; Almeida, Gómez Hidalgo and Yamakami, 2011) |
+| SMS Spam Collection (5,574 text messages labelled spam or ham) | zip from the UCI repository via `urllib`, fallback: simulated messages from a small vocabulary | M01-10 (lesson, playground, challenge), M06-03 (tokens, count vectors, sparse matrices, TF-IDF by hand, n-grams and min_df, stop words, spam filters compared by spam caught and false alarms; 403 exact duplicates removed; cached download with a User-Agent; offline, simulated messages from spam and ham templates) | CC BY 4.0 (UCI; Almeida, Gómez Hidalgo and Yamakami, 2011) |
 | Online Shoppers Purchasing Intention (12,330 visits to an online shop; month, visitor type, purchase yes/no) | zip from the UCI repository via `urllib`, fallback: simulated visits with the real monthly purchase rates | M01-13 (lesson, exercise 2), M01-15 (lesson, playground, exercise 2), M01-29 (lesson, playground, exercises 1-2) | CC BY 4.0 (UCI; Sakar, Polat, Katircioglu and Kastro, 2019) |
 | USGS earthquake catalogue (every earthquake of magnitude 6+ worldwide, 2000-2024; 3,729 rows) | CSV from the USGS FDSN event API via `pandas.read_csv`, fallback: simulated main shocks plus aftershocks | M01-13 (lesson, playground, exercise 3, challenge), M01-14 (lesson, playground, exercise 3), M01-15 (lesson, playground, exercises 3 and 4), M01-21 (exercise 2) | public domain (U.S. Geological Survey) |
 | Prussian horse-kick deaths (200 corps-years) | typed into the notebook (5 published counts) | M01-13 | published data (von Bortkiewicz, 1898) |
@@ -51,7 +51,7 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | AAPL, GLD, BTC-USD daily prices | `yfinance` | M01-05 challenge | to verify |
 | Stock returns | `yfinance` (with fallback sample) | M10 | to verify |
 | Adult Census | `fetch_openml` / UCI | M08, M10 | CC BY 4.0 (B. Becker and R. Kohavi, UCI); used in M01-20 (row above) |
-| SMS Spam Collection | UCI | M06, M08 | to verify |
+| SMS Spam Collection | UCI | M06, M08 | CC BY 4.0 (UCI page, DOI 10.24432/C5CC84, checked for M06-03) |
 | Online Retail | UCI | M09 | to verify |
 | Bike Sharing | UCI | M06, M10, M20 | CC BY 4.0 (UCI page, checked for M06-02) |
 | MovieLens 100k | GroupLens | M10 | to verify |
