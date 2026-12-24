@@ -11,4 +11,4 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 03 | [Text features: bag of words and TF-IDF](03-bag-of-words-tf-idf/) | done (awaiting review) |
 | 04 | [Feature scaling revisited and data leakage](04-scaling-and-data-leakage/) | done (awaiting review) |
 | 05 | [Feature selection](05-feature-selection/) | done (awaiting review) |
-| 06 | [Dimensionality reduction with PCA in practice](06-pca-in-practice/) | not started |
+| 06 | [Dimensionality reduction with PCA in practice](06-pca-in-practice/) | done (awaiting review) |
