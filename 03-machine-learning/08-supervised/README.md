@@ -19,7 +19,7 @@ The classic models that learn from labelled examples, each built from scratch fi
 | 05 | [Naive Bayes](05-naive-bayes/) | ready |
 | 06 | [Support Vector Machines](06-support-vector-machines/) | ready |
 | 07 | [Decision trees](07-decision-trees/) | ready |
-| 08 | [Bagging and random forests](08-bagging-random-forests/) | planned |
+| 08 | [Bagging and random forests](08-bagging-random-forests/) | ready |
 | 09 | [Gradient boosting: XGBoost and LightGBM](09-gradient-boosting-xgboost-lightgbm/) | planned |
 | 10 | [Handling imbalanced data](10-handling-imbalanced-data/) | planned |
 

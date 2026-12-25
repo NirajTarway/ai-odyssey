@@ -124,4 +124,5 @@ flowchart TD
 | Logistic regression | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | Straight cuts and kernels | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | A model people can read | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| Random forest | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |

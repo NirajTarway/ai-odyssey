@@ -1,6 +1,6 @@
 # Glossary
 
-137 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+141 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -19,6 +19,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
+| **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
 | **Bayes' theorem** | The rule for updating a probability with evidence: posterior ∝ likelihood × prior. | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **Bernoulli distribution** | One trial with two outcomes, such as a single coin flip. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
@@ -71,6 +72,7 @@
 | **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **epoch** | One pass through all the training data. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
@@ -168,6 +170,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
 | **overfitting** | Learning the noise in the training data, so new data is predicted badly. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
 
@@ -190,6 +193,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **random forest** | Many decision trees, each grown on a bootstrap sample and with a random choice of features at every question, that vote. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **random variable** | A number decided by chance. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
 | **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
