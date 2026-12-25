@@ -1,6 +1,6 @@
 # Glossary
 
-128 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+133 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -96,6 +96,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
+| **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
 ## I
@@ -119,6 +120,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **k-nearest neighbours (kNN)** | Predicts by copying the most similar training rows. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
+| **kernel** | A function that gives the dot product of two points in a lifted space without lifting them; it acts as a measure of similarity. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **KL divergence** | The extra surprise from using the wrong distribution. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **kurtosis** | How heavy the tails are: how prone the data is to extreme values. | [M01-05](../01-math/01-statistics/05-kurtosis/) |
 
@@ -139,6 +141,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **MAE** | Mean absolute error: the average size of the errors. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| **margin** | The width of the empty street between two classes that an SVM makes as large as possible. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **marginal distribution** | The distribution of one variable alone, with the others summed out. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
 | **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
 | **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
@@ -185,6 +188,7 @@
 |---|---|---|
 | **random variable** | A number decided by chance. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
@@ -210,6 +214,7 @@
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 
 ## T
 

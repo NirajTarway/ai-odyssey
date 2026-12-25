@@ -17,7 +17,7 @@ The classic models that learn from labelled examples, each built from scratch fi
 | 03 | [Logistic regression](03-logistic-regression/) | ready |
 | 04 | [k-Nearest Neighbours](04-k-nearest-neighbours/) | ready |
 | 05 | [Naive Bayes](05-naive-bayes/) | ready |
-| 06 | [Support Vector Machines](06-support-vector-machines/) | planned |
+| 06 | [Support Vector Machines](06-support-vector-machines/) | ready |
 | 07 | [Decision trees](07-decision-trees/) | planned |
 | 08 | [Bagging and random forests](08-bagging-random-forests/) | planned |
 | 09 | [Gradient boosting: XGBoost and LightGBM](09-gradient-boosting-xgboost-lightgbm/) | planned |
