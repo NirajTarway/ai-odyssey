@@ -22,6 +22,8 @@ mlruns/
 runs/
 chroma/
 exports/
+titanic_project/
+*.joblib
 
 # OS / editors
 .DS_Store

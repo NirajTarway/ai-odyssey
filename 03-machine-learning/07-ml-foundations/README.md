@@ -14,4 +14,4 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 06 | [Classification metrics](06-classification-metrics/) | done (awaiting review) |
 | 07 | [Cross-validation](07-cross-validation/) | done (awaiting review) |
 | 08 | [Hyperparameter tuning](08-hyperparameter-tuning/) | done (awaiting review) |
-| 09 | [Pipelines and reproducibility](09-pipelines-reproducibility/) | not started |
+| 09 | [Pipelines and reproducibility](09-pipelines-reproducibility/) | done (awaiting review) |
