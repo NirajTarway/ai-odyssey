@@ -1,6 +1,6 @@
 # Glossary
 
-141 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+147 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -44,6 +44,7 @@
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **confidence interval** | A range made by a method that captures the true value in, say, 95% of repeated samples. | [M01-22](../01-math/01-statistics/22-confidence-intervals/) |
+| **conformal prediction** | Using errors on held-out data to decide how wide a prediction range must be to cover, say, 80% of the cases. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **confounder** | A third variable that influences both of the others and distorts the link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **confusion matrix** | The table of right and wrong predictions for each class. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
@@ -69,6 +70,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **early stopping** | Ending the training when the error on held-out data has not improved for a while. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
@@ -93,6 +95,7 @@
 |---|---|---|
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
+| **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 
 ## H
@@ -153,6 +156,7 @@
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **monotonic constraint** | A rule that a prediction may only rise (or only fall) with a feature. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |
 | **multicollinearity** | Features so strongly related that their separate effects can't be told apart. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
 
@@ -179,6 +183,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **p-value** | The probability of data at least this extreme if the null hypothesis were true. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **partial dependence** | How the average prediction changes when one feature is varied and everything else stays the same. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
@@ -216,6 +221,7 @@
 | **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
 | **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **stacking** | Training a small model on the out-of-fold predictions of several others to combine them. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **standard error** | The standard deviation of an estimate across repeated samples. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |

@@ -20,7 +20,7 @@ The classic models that learn from labelled examples, each built from scratch fi
 | 06 | [Support Vector Machines](06-support-vector-machines/) | ready |
 | 07 | [Decision trees](07-decision-trees/) | ready |
 | 08 | [Bagging and random forests](08-bagging-random-forests/) | ready |
-| 09 | [Gradient boosting: XGBoost and LightGBM](09-gradient-boosting-xgboost-lightgbm/) | planned |
+| 09 | [Gradient boosting: XGBoost and LightGBM](09-gradient-boosting-xgboost-lightgbm/) | ready |
 | 10 | [Handling imbalanced data](10-handling-imbalanced-data/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
