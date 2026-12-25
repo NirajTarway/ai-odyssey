@@ -8,7 +8,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 |---|---|---|
 | 01 | [What is machine learning?](01-what-is-ml/) | done (awaiting review) |
 | 02 | [The ML workflow and the scikit-learn API](02-ml-workflow-scikit-learn/) | done (awaiting review) |
-| 03 | [Train, validation and test splits](03-train-validation-test-splits/) | not started |
+| 03 | [Train, validation and test splits](03-train-validation-test-splits/) | done (awaiting review) |
 | 04 | [Overfitting, underfitting and the bias-variance trade-off](04-overfitting-underfitting-bias-variance/) | not started |
 | 05 | [Regression metrics](05-regression-metrics/) | not started |
 | 06 | [Classification metrics](06-classification-metrics/) | not started |
