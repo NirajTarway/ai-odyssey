@@ -1,6 +1,6 @@
 # Glossary
 
-133 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+137 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -59,6 +59,7 @@
 |---|---|---|
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
@@ -88,6 +89,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 
@@ -105,6 +107,7 @@
 |---|---|---|
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
+| **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
 | **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 
@@ -181,6 +184,7 @@
 | **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
+| **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
 ## R
 

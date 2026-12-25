@@ -122,4 +122,6 @@ flowchart TD
 | The workflow and baselines | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
 | Ridge | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | Logistic regression | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| Straight cuts and kernels | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| A model people can read | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
