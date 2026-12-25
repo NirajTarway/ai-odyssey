@@ -9,7 +9,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 01 | [Linear regression](01-linear-regression/) | done (awaiting review) |
 | 02 | [Ridge, Lasso and Elastic Net](02-ridge-lasso-elastic-net/) | done (awaiting review) |
 | 03 | [Logistic regression](03-logistic-regression/) | done (awaiting review) |
-| 04 | [k-Nearest Neighbours](04-k-nearest-neighbours/) | not started |
+| 04 | [k-Nearest Neighbours](04-k-nearest-neighbours/) | done (awaiting review) |
 | 05 | [Naive Bayes](05-naive-bayes/) | not started |
 | 06 | [Support Vector Machines](06-support-vector-machines/) | not started |
 | 07 | [Decision trees](07-decision-trees/) | not started |
