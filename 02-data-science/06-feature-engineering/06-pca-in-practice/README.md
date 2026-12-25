@@ -85,4 +85,4 @@ Each centred row x can be written exactly as a sum over all components: x = s₁
 
 ## Navigation
 
-← Previous: [M06-05 Feature selection](../05-feature-selection/) · ↑ [M06 Feature Engineering](../) · Next module: [M07 ML foundations](../../../03-machine-learning/07-ml-foundations/) →
+← Previous: [M06-05 Feature selection](../05-feature-selection/) · ↑ [M06 Feature Engineering](../) · Next: [Part 2 capstone](../../capstone/) →
