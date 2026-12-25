@@ -11,7 +11,7 @@ Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exerci
 | 03 | [Train, validation and test splits](03-train-validation-test-splits/) | done (awaiting review) |
 | 04 | [Overfitting, underfitting and the bias-variance trade-off](04-overfitting-underfitting-bias-variance/) | done (awaiting review) |
 | 05 | [Regression metrics](05-regression-metrics/) | done (awaiting review) |
-| 06 | [Classification metrics](06-classification-metrics/) | not started |
+| 06 | [Classification metrics](06-classification-metrics/) | done (awaiting review) |
 | 07 | [Cross-validation](07-cross-validation/) | not started |
 | 08 | [Hyperparameter tuning](08-hyperparameter-tuning/) | not started |
 | 09 | [Pipelines and reproducibility](09-pipelines-reproducibility/) | not started |
