@@ -18,6 +18,12 @@
 | **Time** | about 60–75 minutes (lesson 30, playground 15, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU, no downloads needed for the lesson |
 
+## The picture
+
+![Three histograms. Left-skewed: the mean lies left of the median. Symmetric: both agree. Right-skewed: the mean lies right of the median.](images/three-shapes.png)
+
+*Look at the tail, not the peak: the long tail names the skew, and pulls the mean towards it.*
+
 ## Why it matters
 
 In 2007, the **average** income per person across 142 countries was about **\$11,700** a year. Does that describe a typical country? No: the **median** country had about **\$6,100**, roughly half the average.

@@ -18,6 +18,12 @@
 | **Time** | about 120 minutes (lesson 50, playground 30, exercises 40) |
 | **Compute** | any laptop or free Google Colab, no GPU, no downloads: dice are simulated and the tips data is bundled with Plotly |
 
+## The picture
+
+![Line of the running average of die rolls on a log axis: it swings between 2.5 and 6 at first, then settles on 3.5.](images/average-settles.png)
+
+*No single roll gives 3.5, but the average of many does. That's what an expected value is.*
+
 ## Why it matters
 
 Lessons 1-8 described data we already had: its mean, its spread. A **random variable** describes a number we **haven't seen yet**: tomorrow's sales, the next roll, a model's error on a new example. Its expected value and variance are the mean and spread of that future.

@@ -18,6 +18,12 @@
 | **Time** | about 90 minutes (lesson 40, playground 20, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. The student and penguin data download in a second; the notebooks fall back to simulated copies if you're offline |
 
+## The picture
+
+![Annotated box plot of school absences: Q1 at 0, median 4, Q3 at 8, whisker end at 20, and 15 students beyond it drawn as dots.](images/anatomy-of-a-box-plot.png)
+
+*A box plot, part by part: half of the students are inside the box, and the dots deserve a closer look.*
+
 ## Why it matters
 
 You scored **14 out of 20** in a math exam. Good or bad? The number alone can't say: it depends on everyone else. In the data used here (395 students at two Portuguese schools), 75% of students scored lower, and a 14 is 0.78 standard deviations above the average. Those are the two standard ways of turning a raw number into a **position in a group**: the **percentile rank** and the **z-score**.

@@ -18,6 +18,12 @@
 | **Time** | about 130 minutes (lesson 50, playground 35, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Titanic and penguin data download in a second (each with an offline fallback); the iris flowers are bundled with Plotly |
 
+## The picture
+
+![Contour map of petal length and width with two separate clusters, and a histogram of each variable on the edges.](images/joint-and-marginals.png)
+
+*The map shows both variables together (joint); the histograms on the edges show each one alone (marginal).*
+
 ## Why it matters
 
 Real data never comes one variable at a time. A passenger has a class **and** an outcome; a flower has a petal length **and** a width; an image has a million pixels that go together. The joint distribution is the full description of how variables vary **together**, and almost every question in machine learning is a question about it.

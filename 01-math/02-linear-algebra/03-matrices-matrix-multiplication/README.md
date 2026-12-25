@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The restaurant tips data ships with Plotly; the airline passengers in the challenge download in a second (with an offline fallback) |
 
+## The picture
+
+![Heatmap of a 20 × 3 matrix: 20 restaurant bills with total, tip and party size, darker for larger values.](images/a-matrix-is-a-table.png)
+
+*A matrix is a table of numbers: one row per bill, one column per measurement. Every dataset you'll use can be seen this way.*
+
 ## Why it matters
 
 A dataset is a matrix, and almost every model is a matrix product. A linear regression predicts every row at once with X **w**; a neural-network layer multiplies a batch of inputs by a weight matrix; a covariance matrix is Xᵀ X after centring; attention in a transformer multiplies queries by keys. Knowing what a product means, and which shapes fit, is what lets you read (and debug) machine-learning code.

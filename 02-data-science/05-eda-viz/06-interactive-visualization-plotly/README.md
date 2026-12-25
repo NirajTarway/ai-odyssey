@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Gapminder](https://www.gapminder.org/data/): life expectancy, GDP per capita and population for 142 countries, every five years from 1952 to 2007 (1,704 rows, bundled with Plotly, so it works offline) |
 
+## The picture
+
+![Bubble chart of 142 countries in 2007: life expectancy rises with GDP per person on a log scale; bubbles are sized by population and coloured by continent.](images/wealth-and-health.png)
+
+*In the notebook you can hover over every bubble, zoom, switch the axis and highlight a continent.*
+
 ## Why it matters
 
 A static chart shows the one view its author chose. An interactive chart lets readers ask their own questions: which country is that dot, what's in this crowded corner, how did it change over time? For exploring data with many points, groups or years, that's often the fastest way to find what matters. Plotly does this in a few lines, and the result works in a notebook, in Colab, or as one HTML file anyone can open.

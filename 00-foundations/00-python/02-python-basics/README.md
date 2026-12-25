@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | ten students' test scores and study hours, typed in by hand |
 
+## The picture
+
+![Bar chart of ten students' test scores with the class average, 77.5, as a dashed line. Nine bars are green; one, Eli's, is red, below 60.](images/test-scores.png)
+
+*Lists, loops, conditions and a function, put together: the colour of each bar is decided by an `if`.*
+
 ## Why it matters
 
 Every later lesson, from averages to neural networks, is built from the same few pieces: values stored in variables, collections of values, decisions and loops. pandas and NumPy (Lessons 4 and 5) do these things faster and in fewer lines, but they make sense only once you know what they're doing for you.

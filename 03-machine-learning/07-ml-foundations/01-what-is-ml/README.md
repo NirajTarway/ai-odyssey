@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Iris](https://doi.org/10.24432/C56C76) (150 flowers, bundled with scikit-learn), California Housing (20,640 districts, downloaded by scikit-learn) and [Wholesale customers](https://doi.org/10.24432/C5030X) (440 businesses, a small UCI download); offline, simulated stand-ins |
 
+## The picture
+
+![Scatter plot of iris petals with two hand-drawn cuts that separate setosa, versicolor and virginica, with a few flowers on the wrong side.](images/rules-by-hand.png)
+
+*Two rules drawn by eye already sort most of the flowers. Machine learning finds such rules by itself.*
+
 ## Why it matters
 
 Everything in the rest of this course, from decision trees to large language models, is machine learning. The same few ideas appear every time: examples with features and labels, a model with blanks that training fills in, settings you choose yourself, and a test on examples the model hasn't seen. Getting the words and the three kinds of learning straight now makes every later lesson easier.

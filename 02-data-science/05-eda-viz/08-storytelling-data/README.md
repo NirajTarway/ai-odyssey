@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [World Happiness Report](https://worldhappiness.report/) 2026, the data for Figure 2.1: how people in about 140 countries rate their lives from 0 to 10, three-year averages from 2011 to 2025 (CC BY 4.0; a simulated stand-in offline) |
 
+## The picture
+
+![Line chart of how people rate their lives, 2012 to 2025. Central and Eastern Europe, in orange, rises to 6.4; the average of the other countries stays near 5.6.](images/a-chart-that-tells-a-story.png)
+
+*The same data, the same chart type, but now with a message: a title that says it, one colour, and two notes.*
+
 ## Why it matters
 
 An analysis only matters if someone understands it and acts on it. The people who decide (a manager, a client, the public) rarely read notebooks: they read a headline, look at one chart, and maybe a paragraph. Turning an analysis into a clear, honest story is a skill you can learn: find the one finding, show it in one chart, say what it means in plain words, and be honest about what the data can't show.

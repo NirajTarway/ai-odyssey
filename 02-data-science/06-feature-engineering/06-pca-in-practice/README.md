@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Wine](https://doi.org/10.24432/C5PC7J) (178 wines, 13 measurements, 3 cultivars) and [handwritten digits](https://doi.org/10.24432/C50P49) (1,797 images, 8 × 8 pixels), both bundled with scikit-learn (CC BY 4.0) |
 
+## The picture
+
+![Scree plot of the wine data: the first component explains 36% of the variance, the second 19%, and the cumulative line flattens after a few more.](images/scree-plot.png)
+
+*13 measurements, but the first few directions carry most of the information. How many would you keep?*
+
 ## Why it matters
 
 Many data sets have overlapping columns: chemical measurements that move together, pixels that are nearly always blank. PCA replaces them with a few uncorrelated components that keep most of the variance, for pictures, faster models and less noise. Its decisions (scale or not, how many components, what they mean) decide whether it helps or quietly throws away what you need.

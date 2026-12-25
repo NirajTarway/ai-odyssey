@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguins data downloads in a second (with an offline fallback); the digit images ship with scikit-learn; the movie ratings are a small made-up table in the notebook |
 
+## The picture
+
+![Left: all vectors of length 1 form a circle for the L2 norm and a diamond for the L1 norm. Right: the way to (3, 4) is 5 long in a straight line and 7 along the streets.](images/circle-and-diamond.png)
+
+*Two ways to measure length: as the crow flies (5) or along city blocks (7). The diamond comes back when you meet the lasso.*
+
 ## Why it matters
 
 "How similar are these two things?" is one of the most common questions in data science: which customers resemble each other, which documents answer a question, which products to recommend. Once things are vectors, the answer is a dot product, a norm or an angle. Semantic search and retrieval-augmented generation rank texts by the cosine similarity of their embeddings; every linear model and neuron computes a dot product; k-nearest neighbours and k-means run on distances.

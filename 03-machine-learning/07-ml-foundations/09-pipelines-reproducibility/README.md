@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the Titanic passenger list (891 passengers, 15 columns; seaborn's copy), downloaded once into a small project folder `titanic_project/`. Without internet, a simulated stand-in with the same columns, and the notebooks say so |
 
+## The picture
+
+![Bar chart of five accuracies on the Titanic: an honest pipeline gives 0.810; adding the column "alive" gives a perfect 1.000.](images/which-score-to-trust.png)
+
+*Five ways to get a score. The most impressive one is a cheat: the column "alive" is the answer.*
+
 ## Why it matters
 
 A model is more than its last line. Missing values are filled, categories are encoded, numbers are scaled, and every one of those steps learns something from the training data. Done by hand, they are easy to get subtly wrong: fitted on the test data too, forgotten when new data arrives, or applied in a different order. And a result nobody can repeat (not even you, a month later) can't be trusted. Pipelines, seeds and saved records turn a notebook experiment into something you can rerun, hand over and use.

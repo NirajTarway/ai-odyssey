@@ -18,6 +18,12 @@
 | **Time** | about 155 minutes (lesson 60, playground 45, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. California Housing (about 400 KB) is downloaded once by scikit-learn; without internet a clearly labelled simulated stand-in is used |
 
+## The picture
+
+![Three paths in a long, narrow valley. Plain gradient descent zigzags and is still far away after 80 steps; the two momentum paths have reached the area of the minimum.](images/momentum.png)
+
+*A heavy ball in a narrow valley: momentum cancels the zigzag. Plain gradient descent needs 456 steps here, momentum 81.*
+
 ## Why it matters
 
 Lesson 7's gradient descent touches every training example at every step. With millions of examples that's far too slow, so every modern model, from logistic regression at scale to large language models, is trained on small random **mini-batches** instead. The noisy steps that result need care (a decaying learning rate), and real losses have narrow, curved valleys that plain descent crawls along. **Momentum** and **adaptive** methods like **Adam** fix both, and Adam is the default optimiser for neural networks. This lesson builds all of them from a few lines of NumPy.

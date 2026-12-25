@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Gapminder](https://www.gapminder.org/data/): life expectancy, GDP per capita and population for 142 countries, every five years from 1952 to 2007 (1,704 rows, bundled with Plotly, so it works offline) |
 
+## The picture
+
+![Line chart of life expectancy by continent. Africa is orange, with a note that it stalled in the late 1980s; the other continents are grey.](images/one-line-in-colour.png)
+
+*One message, one colour. The title says what to see, and the labels sit next to the lines.*
+
 ## Why it matters
 
 The right chart type is only half the job. The same line chart can be clear or confusing depending on its colours, labels, title and axes, and some design choices actively mislead: a second y axis lets the designer decide where two lines cross, and red against green carries little information for the roughly 8% of men with red-green colour-vision deficiency. Good design makes the finding obvious and honest.

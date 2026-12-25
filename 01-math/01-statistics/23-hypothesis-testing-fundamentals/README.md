@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 60, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The tips data is bundled with Plotly; the census data (4 MB) downloads in seconds, with an offline fallback |
 
+## The picture
+
+![Histogram of 10,000 differences obtained by shuffling the group labels, centred on 0. The observed difference, +0.39, lies well inside; 63% of the shuffles are at least as large.](images/shuffling.png)
+
+*Could chance alone produce the difference you see? Shuffle the labels 10,000 times and look. Here: easily.*
+
 ## Why it matters
 
 Every "is B better than A?" question, from a drug trial to an A/B test to a model comparison, is answered with a hypothesis test. Used well, a test keeps you from chasing noise. Misused (misread p-values, many tests, peeking, tiny effects in huge samples), it produces confident nonsense. This lesson is about both.

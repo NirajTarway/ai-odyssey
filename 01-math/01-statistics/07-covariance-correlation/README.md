@@ -18,6 +18,12 @@
 | **Time** | about 90 minutes (lesson 40, playground 20, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. California Housing downloads once (about 400 KB) through scikit-learn; the notebooks fall back to simulated copies if you're offline |
 
+## The picture
+
+![Eight scatter plots with correlations −1, −0.8, −0.4, 0, 0.2, 0.5, 0.8 and 0.95: the closer to −1 or 1, the tighter the points follow a line.](images/what-r-looks-like.png)
+
+*Train your eye: what each value of the correlation r looks like.*
+
 ## Why it matters
 
 Every lesson so far looked at **one column at a time**. Most interesting questions are about **two**: do richer districts have pricier houses? Do students who miss class get lower grades? Covariance and correlation measure how two columns **move together**.

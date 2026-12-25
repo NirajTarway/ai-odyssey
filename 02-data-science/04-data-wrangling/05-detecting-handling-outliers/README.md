@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [California Housing](https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset) (20,640 block groups, 1990 US census; Pace and Barry, 1997) via scikit-learn, and a small **simulated** salary table with three executives and three planted data-entry errors. Without internet, a simulated stand-in replaces the housing data, and the notebooks say so. |
 
+## The picture
+
+![Scatter plot of income and house value in California: most districts follow a rising trend, and a flat row of points sits at exactly 5, the cap.](images/capped-values.png)
+
+*Some points stand out because they're rare, others because something happened to the data. The flat line at the top is a cap, not real prices.*
+
 ## Why it matters
 
 One wrong value can move an average, flatten a trend or dominate a model; one deleted genuine value can hide the most important case in the data. In California Housing, a few hundred unusual block groups flatten the link between rooms and house value from a slope of 0.26 to 0.07. In the salary table, every statistical rule misses the two errors at the low end. Detecting outliers is statistics; deciding what they are needs context.

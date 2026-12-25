@@ -18,6 +18,12 @@
 | **Time** | about 30-60 minutes (Colab: 10 minutes; a local install takes longer) |
 | **Compute** | any computer with a web browser; a local install needs about 2 GB of disk space |
 
+## The picture
+
+![Scatter plot of 244 restaurant bills: tips rise from about 1 to 10 dollars as bills rise from 3 to 51 dollars, for lunch and dinner.](images/bigger-bills-bigger-tips.png)
+
+*The first chart you'll make: every dot is one restaurant bill. Three lines of code, real data.*
+
 ## Why it matters
 
 Every lesson in this course is a **Jupyter notebook**: a document that mixes explanations, code you can run, and the results (numbers, tables, charts). Getting a working setup once means every later lesson "just runs". You can do the whole course in **Google Colab** in your browser, for free; installing locally is optional, but it's worth learning because it's how real projects work.

@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 55, playground 45, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (example functions plus the tips data bundled with Plotly) |
 
+## The picture
+
+![Three 3D surfaces that are flat at the centre: a bowl, a dome and a saddle.](images/bowl-dome-saddle.png)
+
+*The slope is zero at the centre of all three, but only the bowl is a minimum. A flat spot isn't always the bottom.*
+
 ## Why it matters
 
 Fitting a model means finding the weights where its loss is lowest. Calculus tells us where to look: at points where the slope is zero. But a zero slope can also mean a maximum or a saddle, and a minimum can be only the lowest point nearby, not overall. Whether we can trust the answer depends on the shape of the loss: for **convex** losses (linear and logistic regression, ridge, lasso) any minimum is the best one, while for neural networks the result depends on where training starts. This lesson builds the vocabulary for the optimisers of Lessons 7 and 8.

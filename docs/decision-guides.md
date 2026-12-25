@@ -1,0 +1,125 @@
+# Decision guides
+
+Five one-page maps for the questions that come up in every project. Each box links back to a lesson in the table below it. They are starting points, not laws: look at your data first.
+
+- [Which summary and spread?](#which-summary-and-spread)
+- [Which chart?](#which-chart)
+- [Which statistical test?](#which-statistical-test)
+- [Which metric?](#which-metric)
+- [Which model first?](#which-model-first)
+
+## Which summary and spread?
+
+```mermaid
+flowchart TD
+    A{"What kind of data?"} -->|"names, no order"| M["Mode<br/>+ share of each category"]
+    A -->|"ordered labels"| MED["Median<br/>+ count of each level"]
+    A -->|"numbers"| B{"Long tail or outliers?"}
+    B -->|"no"| C["Mean ± standard deviation"]
+    B -->|"yes"| D{"Does the total matter?<br/>(budget, revenue)"}
+    D -->|"no"| E["Median and IQR"]
+    D -->|"yes"| F["Mean, and show the median too"]
+```
+
+| Lessons | |
+|---|---|
+| Kinds of data | [M01-01](../01-math/01-statistics/01-types-of-data/) |
+| Mean, median, mode | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
+| Standard deviation, IQR | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+| Long tails, outliers | [M01-04](../01-math/01-statistics/04-skewness/), [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
+
+## Which chart?
+
+```mermaid
+flowchart TD
+    Q{"What is the question?"} -->|"compare amounts"| A["Bar or dot chart,<br/>sorted by value"]
+    Q -->|"how are values spread?"| B{"One group or several?"}
+    B -->|"one"| B1["Histogram or ECDF"]
+    B -->|"several"| B2["Box or violin plots,<br/>with the points shown"]
+    Q -->|"are two numbers related?"| C{"Many overlapping points?"}
+    C -->|"no"| C1["Scatter plot"]
+    C -->|"yes"| C2["Hexbin, or transparent points"]
+    Q -->|"change over time?"| D["Line chart"]
+    Q -->|"parts of a whole?"| E{"More than three parts?"}
+    E -->|"no"| E1["Pie, or one stacked bar"]
+    E -->|"yes"| E2["Sorted bars of shares"]
+```
+
+| Lessons | |
+|---|---|
+| Choosing a chart | [M05-04](../02-data-science/05-eda-viz/04-choosing-right-chart/) |
+| Making it clear and honest | [M05-05](../02-data-science/05-eda-viz/05-visualization-best-practices/) |
+| When 3D helps | [M05-07](../02-data-science/05-eda-viz/07-3d-visualization/) |
+
+## Which statistical test?
+
+```mermaid
+flowchart TD
+    A{"What do you compare?"} -->|"averages"| B{"How many groups?"}
+    A -->|"counts of categories"| X{"Expected counts all ≥ 5?"}
+    X -->|"yes"| X1["Chi-square test"]
+    X -->|"no"| X2["Fisher's exact test (2 × 2)<br/>or a permutation test"]
+    B -->|"one group vs a fixed value"| C["One-sample t-test"]
+    B -->|"two"| D{"Same people or things<br/>measured twice?"}
+    B -->|"three or more"| E["ANOVA, then Tukey<br/>(ranks: Kruskal-Wallis)"]
+    D -->|"yes"| D1["Paired t-test<br/>(ranks: Wilcoxon signed-rank)"]
+    D -->|"no"| D2["Welch's t-test<br/>(ranks: Mann-Whitney)"]
+    A -->|"any other statistic"| R["Bootstrap interval or<br/>permutation test"]
+```
+
+Use the rank version for ordinal data, or for small samples with outliers or strong skew. It answers a slightly different question: does one group *tend* to give larger values? Whatever you choose, report the effect size with a confidence interval, and correct for multiple comparisons if you run many tests.
+
+| Lessons | |
+|---|---|
+| t-tests, chi-square, ANOVA | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| Rank tests | [M01-25](../01-math/01-statistics/25-non-parametric-tests/) |
+| Bootstrap and permutation | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
+| Many tests at once | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
+
+## Which metric?
+
+```mermaid
+flowchart TD
+    A{"What do you predict?"} -->|"a number"| B{"Are big errors<br/>especially bad?"}
+    B -->|"yes"| B1["RMSE"]
+    B -->|"no, or outliers"| B2["MAE"]
+    A -->|"a category"| C{"What will you use?"}
+    C -->|"the probability itself"| C1["Log loss"]
+    C -->|"only the ranking"| C2{"Are positives rare?"}
+    C2 -->|"yes"| C3["Average precision<br/>(PR curve)"]
+    C2 -->|"no"| C4["ROC AUC"]
+    C -->|"a yes/no decision"| D{"Which mistake costs more?"}
+    D -->|"false alarms"| D1["Precision"]
+    D -->|"misses"| D2["Recall"]
+    D -->|"both matter"| D3["F1, or the total cost"]
+    D -->|"equal, balanced classes"| D4["Accuracy"]
+```
+
+Always compare with a baseline: the mean or median for numbers, the majority class for categories.
+
+| Lessons | |
+|---|---|
+| Regression metrics | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| Classification metrics | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+
+## Which model first?
+
+```mermaid
+flowchart TD
+    Z["Baseline: DummyClassifier<br/>or DummyRegressor"] --> A{"Do you have labels?"}
+    A -->|"yes, numbers"| B["Ridge regression"]
+    A -->|"yes, categories"| C["Logistic regression"]
+    A -->|"no"| U["Clustering or PCA"]
+    B --> D{"Good enough for<br/>the decision?"}
+    C --> D
+    D -->|"yes"| E["Stop: simple models are<br/>easy to explain and run"]
+    D -->|"no, tabular data"| F["Random forest, then<br/>gradient boosting"]
+    D -->|"no, images, sound or text"| G["A pretrained neural network"]
+```
+
+| Lessons | |
+|---|---|
+| The workflow and baselines | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
+| Ridge | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| Logistic regression | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |

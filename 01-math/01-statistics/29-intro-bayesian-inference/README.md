@@ -20,6 +20,12 @@
 
 This lesson is **optional**: nothing later in the course depends on it, but Bayesian ideas (priors as regularisation, smoothing, Thompson sampling, Bayesian optimisation) appear throughout machine learning.
 
+## The picture
+
+![Three curves for a purchase rate: a wide, flat prior, the likelihood of 3 purchases in 184 visits, and the posterior between them, peaking near 2%.](images/updating-a-belief.png)
+
+*Start with a vague belief, add 3 purchases in 184 visits, and get an updated belief with its uncertainty.*
+
 ## Why it matters
 
 Statistics so far answered "how surprising is this data if nothing is going on?". Decision-makers usually ask something else: "given the data, how likely is it that B is better, and by how much?". Bayesian inference answers that directly, at the price of stating a prior. It also handles small samples gracefully: February's 3 purchases in 184 visits get a sensible interval where the textbook formula goes below zero.

@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [SMS Spam Collection](https://doi.org/10.24432/C5CC84) (UCI): 5,574 text messages labelled spam or ham (CC BY 4.0), downloaded once and cached, with simulated messages offline |
 
+## The picture
+
+![Scatter plot of six spam filters by false alarms and spam caught. TF-IDF on pieces of 2 to 5 characters is best on both: 3 false alarms and 596 caught.](images/spam-filters.png)
+
+*Same messages, same model, six ways to turn text into numbers. The best way isn't based on whole words.*
+
 ## Why it matters
 
 Much of the world's data is text, and models need numbers. The bag of words and TF-IDF are the classic way to make them: fast, easy to inspect, and still a strong baseline for spam filters, search and document sorting. Knowing their limits is also the best way to understand why the language models of Part 5 work differently.

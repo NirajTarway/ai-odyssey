@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Bike Sharing](https://doi.org/10.24432/C5W894) (UCI): every hour of rentals from Capital Bikeshare, Washington D.C., 2011 and 2012, with the weather (17,379 hours; CC BY 4.0), downloaded once and cached, with a simulated stand-in offline |
 
+## The picture
+
+![The 24 hours placed on a circle, coloured by average bike rentals: 8, 17 and 18 o'clock are the busiest, and 23 lies next to 0.](images/hours-on-a-clock.png)
+
+*To a model, hour 23 and hour 0 are far apart. Put on a circle, they're neighbours again.*
+
 ## Why it matters
 
 A model can only use what you give it. The same data, described with better columns, can go from a weak model to a good one with no change to the model at all. Making those columns is where knowing the problem pays off most, and where the most damaging mistake (a feature that contains the answer) is easiest to make.

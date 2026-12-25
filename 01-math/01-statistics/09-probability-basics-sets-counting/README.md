@@ -18,6 +18,12 @@
 | **Time** | about 105 minutes (lesson 45, playground 25, exercises 35) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Titanic data downloads in a second, and the Powerball draws come from New York State's open-data portal; both have offline fallbacks |
 
+## The picture
+
+![Curve of the probability that at least two people share a birthday, by group size. It crosses 50% at 23 people and is close to 100% at 60.](images/birthday-problem.png)
+
+*How many people do you need for a better-than-even chance of a shared birthday? Only 23.*
+
 ## Why it matters
 
 The first eight lessons **described** data we already had. From here on, we reason about what we **haven't** seen yet: the next customer, the next measurement, the next prediction. The language for that is probability.

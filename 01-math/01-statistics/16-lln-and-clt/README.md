@@ -18,6 +18,12 @@
 | **Time** | about 135 minutes (lesson 55, playground 35, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Ames house sales (about 1 MB) download through scikit-learn in seconds, with an offline fallback |
 
+## The picture
+
+![Four histograms of average house prices, for samples of 1, 5, 30 and 100 houses. The first is skewed; the last fits a narrow bell curve.](images/averages-become-normal.png)
+
+*House prices are skewed, but averages of house prices aren't: average enough of anything (with a finite variance) and a bell curve appears.*
+
 ## Why it matters
 
 Almost every number in data science is an **average**: a test-set accuracy, a click rate, a mean error, a mini-batch gradient. These two theorems say how far such an average can be trusted:

@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab. The notebooks install Optuna if it's missing (`%pip install optuna`, a few seconds) |
 | **Data** | breast cancer (569 tumours, 30 measurements; bundled with scikit-learn), the 70/30 split of M07-06 |
 
+## The picture
+
+![Heatmap of the accuracy of 36 combinations of C and gamma: a bright diagonal ridge of good settings, best 0.982, and dark corners at 0.628.](images/grid-search.png)
+
+*36 settings tried. The good ones form a ridge: C and gamma have to be tuned together.*
+
 ## Why it matters
 
 Most models have settings chosen before training, and they can matter more than the choice of model. On this data an SVM with the wrong C and gamma predicts "benign" for every tumour (62.8%); with good ones, it's right about 98% of the time. Searching for good settings is routine, and it's easy to do badly: wasting the budget in hopeless regions, or believing the best score a search reports, which is always a little lucky.

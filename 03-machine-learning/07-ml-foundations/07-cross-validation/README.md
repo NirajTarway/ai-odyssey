@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab (the bike data is about 280 kB, downloaded once) |
 | **Data** | Wine (178 wines, 13 measurements, 3 cultivars; bundled with scikit-learn), with simulated repeated measurements for the group example; daily bike rentals in Washington D.C., 2011-2012 (UCI; a simulated stand-in offline) |
 
+## The picture
+
+![Five rows, one per fold, showing which wines are used for training (blue) and for testing (red): each wine is red exactly once.](images/five-folds.png)
+
+*Every row of the data gets its turn in the test set, exactly once.*
+
 ## Why it matters
 
 On a small dataset, one train/test split gives a score that depends heavily on which rows happened to land in the test set. Choose between models with that score and you partly choose by luck. Cross-validation tests every row once, with a model that never saw it, and averages the results: a steadier score and a measure of its spread. It only tells the truth, though, if the folds mimic how the model will be used: on new patients, on future days, on a mix of classes.

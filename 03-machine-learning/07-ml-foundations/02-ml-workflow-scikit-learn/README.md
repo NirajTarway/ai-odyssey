@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | Palmer Penguins (342 penguins with measurements, 3 species; CC0), loaded from seaborn's copy, then the original CSV, then a simulated stand-in offline; breast cancer (bundled with scikit-learn) for the challenge |
 
+## The picture
+
+![3D scatter plot of 86 test penguins in three species, with a red ring around the single one that the model got wrong.](images/one-mistake.png)
+
+*The whole workflow, from loading to checking: 86 penguins that the model had never seen, and one mistake.*
+
 ## Why it matters
 
 scikit-learn has hundreds of models, and they all work the same way: create, `fit`, `predict`, `score`. Data preparation steps follow the same pattern with `fit` and `transform`, and pipelines chain them together. Once these few methods and the workflow around them are familiar, trying a new model is a one-line change, and the most common beginner mistakes (preparing with test data, forgetting a baseline, judging a model on its own training data) become easy to avoid.

@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | Palmer Penguins: four measurements of 342 penguins of 3 species (Gorman, Williams and Fraser, 2014; CC0) |
 
+## The picture
+
+![Four charts of the same penguins: bars of penguins per species, a histogram of body mass, a scatter plot of flippers against mass, and a line showing the share at or below each mass.](images/four-basic-charts.png)
+
+*Four charts, four questions: how many, how spread out, how related, and how much is below a value.*
+
 ## Why it matters
 
 A table of 342 rows hides its patterns; a chart shows them in a second. Every data project starts by plotting the data, and every later lesson explains its results with charts. Python has three plotting libraries you'll meet everywhere: Matplotlib (full control), Seaborn (statistical charts from a DataFrame) and Plotly (interactive charts).

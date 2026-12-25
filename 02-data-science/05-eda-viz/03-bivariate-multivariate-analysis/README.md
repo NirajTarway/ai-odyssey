@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the [Ames Housing data](https://jse.amstat.org/v19n3/decock.pdf) (2,930 house sales, 14 columns, via scikit-learn's OpenML downloader) and [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) (342 measured penguins). Without internet, simulated stand-ins replace both, and the notebooks say so. |
 
+## The picture
+
+![Pair plot of four penguin measurements coloured by species: several of the pairs separate the three species clearly.](images/every-pair.png)
+
+*Four measurements, every pair at once. Which two would you choose to tell the species apart?*
+
 ## Why it matters
 
 Most questions about data are about relationships: do bigger houses cost more, which neighbourhoods are expensive, which species live where? Looking at two or more variables at once answers them, and is also where the most tempting wrong conclusions come from. In Ames, houses without central air sell for 68,000 dollars less, but they're mostly old houses; newer houses sell for more, but they're also better built. A third variable can create, shrink or even reverse a relationship.

@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Gapminder](https://www.gapminder.org/data/) (142 countries, 1952 to 2007 every five years: life expectancy, population, GDP per person), bundled with Plotly, so no download is needed. The lesson reshapes it into the awkward layouts real downloads come in. |
 
+## The picture
+
+![Heatmap of life expectancy by continent and year from 1952 to 2007: Africa rises from 38.8 to 54.6, Oceania from 69.2 to 81.1.](images/wide-table.png)
+
+*The same numbers can be stored long (one row per value) or wide (one column per year). This wide table is ready to be drawn.*
+
 ## Why it matters
 
 Statistics offices and spreadsheets publish **wide** tables: one column per year, readable at a glance. pandas, Plotly and seaborn want **tidy** ones: one column per variable. The animated Gapminder chart is one `px.scatter` call on a tidy table, and a loop of hand-built frames on a wide one. Reshaping is the bridge, and it's a few lines once you know the moves.

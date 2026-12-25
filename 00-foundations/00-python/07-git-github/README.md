@@ -14,6 +14,18 @@ This lesson has no notebooks: Git runs in a **terminal**, not in Python. Read it
 | **Compute** | any computer with Git installed. Using only Colab? Read Parts 1-2, then jump to [Colab and GitHub](#7-colab-and-github). |
 | **Data** | none |
 
+## The picture
+
+```mermaid
+flowchart LR
+    W["Working folder<br>your files"] -- "git add" --> S["Staging area<br>changes chosen for the next save"]
+    S -- "git commit" --> L["Local repository<br>every saved version"]
+    L -- "git push" --> G["GitHub<br>copy online"]
+    G -- "git pull" --> W
+```
+
+*Git in one picture: choose changes, save them with a note, and copy them online. The rest of this lesson walks along these four arrows.*
+
 ## Why it matters
 
 Without version control, projects end up as `analysis_final_v3_REALLY_final.ipynb`. **Git** keeps every saved version of every file in one folder, with who changed what, when and why. You can go back to any earlier state, try an idea without risking the working version, and combine work from several people. **GitHub** keeps a copy online: a backup, a portfolio and the place where most data science and AI code is shared, this tutorial included.

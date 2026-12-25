@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 55, playground 45, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (the iris data is bundled with Plotly) |
 
+## The picture
+
+![The area under x² from 0 to 2 approximated by four rectangles: 1.750 with left edges, 2.625 with midpoints, 3.750 with right edges. The true area is 2.667.](images/rectangles-under-a-curve.png)
+
+*An area under a curve, from four rectangles. Where you measure the height matters: the middle is already close.*
+
 ## Why it matters
 
 Derivatives turn totals into rates; integrals turn rates back into totals. In data science the most important totals are **probabilities**: for a continuous quantity, a probability is the area under its density, and the CDF, p-values and confidence levels are all areas. Expected values, normalising constants, information measures like cross-entropy, and the AUC used to compare classifiers are integrals too. Most of these areas have no formula, so knowing how numerical integration works, and how accurate it is, matters in practice.

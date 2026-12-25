@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab; the download needs internet (a built-in copy is used without it) |
 | **Data** | daily weather for London, January 2024: highest and lowest temperature and rainfall, from [Open-Meteo](https://open-meteo.com/)'s historical archive (model-based ERA5 estimates; CC BY 4.0) |
 
+## The picture
+
+![London in January 2024: daily high and low temperatures, with a cold snap mid-month, above a bar chart of rain that peaks at 30 mm on day 4.](images/one-month-of-weather.png)
+
+*A month of real weather, read from a file with functions you write yourself.*
+
 ## Why it matters
 
 Data lives in files, and files are imperfect: extra header lines, missing values, a comma where a decimal point should be. To analyse data you need to read it, check it, and keep going when one row is broken, and you need to package that work into functions you can reuse. Every later lesson relies on these skills, even when pandas does the reading for you.

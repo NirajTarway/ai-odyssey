@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 55, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The birthday data (0.1 MB) and the S&P 500 returns download in seconds, each with an offline fallback |
 
+## The picture
+
+![2,000 random points in a square with a quarter circle. The share inside, 0.786, times 4 gives 3.146, close to π.](images/pi-from-random-points.png)
+
+*Throw random points at a square, count, multiply by 4: an estimate of π without any geometry.*
+
 ## Why it matters
 
 Most real questions have no neat formula: "how long will customers wait?", "will my savings last?", "which strategy wins more often?". **Monte Carlo simulation** answers them the same way every time: simulate the random process many times, check what happened, average. Thanks to the law of large numbers the answer converges, and thanks to the CLT it comes with its own error bar. The same idea runs through machine learning: reinforcement learning, Bayesian sampling (MCMC), the bootstrap and stochastic gradient descent.

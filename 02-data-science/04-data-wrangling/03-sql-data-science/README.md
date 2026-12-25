@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Chinook](https://github.com/lerocha/chinook-database) (MIT licence, © Luis Rocha), a sample SQLite database of a digital music shop: 275 artists, 3,503 tracks, 59 customers, 412 invoices (2021-2025). The customers and sales are fictional and generated. The notebooks download it once (about 1 MB); without internet they build a small simulated database with the same main tables, and say so. |
 
+## The picture
+
+![Venn diagram of an SQL join: 24 countries with sales, 8 with targets, and 5 in both, which are listed in the resulting table.](images/inner-join.png)
+
+*Which rows survive a join? An `INNER JOIN` keeps the 5 countries that appear in both tables; 19 + 3 disappear silently.*
+
 ## Why it matters
 
 Most organisations keep their data in databases, and SQL is how you ask them questions. It's one of the most requested skills in data job adverts, it works the same way in SQLite, PostgreSQL, BigQuery or Snowflake, and its core ideas (filter, group, join) are exactly the ones you use in pandas. Sending a query to the database and bringing back only the answer is also how you work with data too big for your computer.

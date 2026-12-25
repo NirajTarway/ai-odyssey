@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The California housing data downloads once (about 400 KB) with an offline fallback; the tips data ships with Plotly |
 
+## The picture
+
+![The letter F after four matrices with determinants 3, 1, −1 and 0. With determinant 0 it collapses onto a line.](images/area-factor.png)
+
+*The determinant tells how much areas grow. Negative: the picture is flipped. Zero: it's flattened, and nothing can undo that.*
+
 ## Why it matters
 
 Linear regression, and much of machine learning, ends up solving equations with a matrix built from the data. Whether those equations have one answer, many answers or no stable answer depends on the matrix's determinant, rank and condition number. A duplicated column, a set of one-hot dummies plus an intercept, or two nearly identical features all make the matrix singular or nearly so, and the model's weights become meaningless. This lesson gives you the tools to notice that, and to fix it.

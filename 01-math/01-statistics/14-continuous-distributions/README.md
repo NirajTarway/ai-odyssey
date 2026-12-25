@@ -18,6 +18,12 @@
 | **Time** | about 135 minutes (lesson 55, playground 35, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguin data (15 KB) and the earthquake catalogue (0.6 MB) download in seconds, each with an offline fallback |
 
+## The picture
+
+![Bell curve with shaded bands: 68.3% of values within 1 standard deviation, 95.4% within 2 and 99.7% within 3.](images/68-95-997.png)
+
+*The rule worth remembering for any normal distribution: 68%, 95%, 99.7%.*
+
 ## Why it matters
 
 Heights, weights, times, prices and sensor readings are **measurements**, not counts: they can take any value in a range. Their distributions are described by a **density**, and three of them cover a large share of practical work.

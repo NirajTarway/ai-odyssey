@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguins data downloads once (about 15 KB), with an offline fallback |
 
+## The picture
+
+![Many arrows before and after multiplication by a matrix. Most turn; the two thick red ones only stretch, or stay as they are, along their own line.](images/arrows-that-keep-their-line.png)
+
+*Multiply by a matrix and nearly every arrow turns. The few that don't are its eigenvectors.*
+
 ## Why it matters
 
 Eigenvectors are the directions in which a matrix acts most simply: it only stretches them. That makes them the natural axes for understanding what a matrix does. Applied to a **covariance matrix**, they are the main directions of the data, the basis of PCA. Applied to a **transition or link matrix**, the eigenvector with eigenvalue 1 is the long-run state of a Markov chain, or Google's PageRank. And the **size of the eigenvalues** decides whether repeated multiplication explodes, vanishes or settles, which matters for training neural networks.

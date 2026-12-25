@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 55, playground 45, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (example functions plus the tips and iris data bundled with Plotly) |
 
+## The picture
+
+![Left: paths of gradient descent on a loss map. Right: the loss per step. Three learning rates settle; the largest, 0.19, makes the loss explode.](images/learning-rates.png)
+
+*The learning rate decides everything: too small is slow, a bit too large bounces from side to side, and larger still explodes.*
+
 ## Why it matters
 
 Almost every model in machine learning, from logistic regression to large language models, is trained by some form of gradient descent: start with guessed weights, compute the gradient of the loss, take a small step downhill, repeat. Linear regression has a formula for its best weights; most models don't, so this loop is how they learn. Its one key setting, the learning rate, decides whether training crawls, races, or blows up, and its speed depends on how the features are scaled. Lesson 8 builds the faster variants (stochastic gradient descent, momentum, Adam) on this foundation.

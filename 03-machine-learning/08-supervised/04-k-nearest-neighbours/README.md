@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the Palmer penguins (342 penguins with measurements, 3 species; Gorman, Williams and Fraser, 2014) via seaborn. Without internet, a simulated stand-in with the same columns, and the notebooks say so |
 
+## The picture
+
+![Three maps of penguin species by bill length and depth: jagged borders for k = 1, smoother ones for k = 7, and very smooth ones for k = 101.](images/choosing-k.png)
+
+*How many neighbours should vote? One follows every odd penguin, 101 miss the detail, 7 does well.*
+
 ## Why it matters
 
 kNN is the simplest learner there is: no training, no weights, just "find the most similar cases and copy their answer". It's a strong non-linear baseline when there are few features on comparable scales, and the same idea of similarity is behind recommendation systems, search by example and the embeddings of Part 5. Its weak points teach the most: the answer depends entirely on how distance is measured, and in many dimensions distance stops meaning much.

@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (synthetic matrices; the challenge's digits ship with scikit-learn). Timings depend on your computer |
 
+## The picture
+
+![Bar chart on a log scale of the time for the same 200 × 200 distances: 621 ms with Python loops, 5.9 ms with broadcasting, 0.5 ms with a matrix product.](images/loops-against-numpy.png)
+
+*The same result three ways. Rewriting the loop as a matrix product made it over 1,000 times faster on the computer that drew this chart.*
+
 ## Why it matters
 
 All of machine learning ends up as array arithmetic, and most bugs in ML code are shape bugs that don't crash: a broadcast that silently builds an n × n table, a `*` that should have been `@`, a slice that changes the caller's data. Speed matters too: the same distance computation can take seconds in Python loops and a millisecond as one matrix product. And because computers round, two formulas that are equal on paper can give a perfect answer and garbage. This lesson collects the habits that keep NumPy code fast and correct.

@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 50, playground 45, exercises 55) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (Plotly's bundled Gapminder and tips data; a simulated GPS track in exercise 4) |
 
+## The picture
+
+![The curve y = x² with secant lines through (1, 1) for steps of 2, 1, 0.5 and 0.1. Their slopes, 4, 3, 2.5 and 2.1, approach the tangent's slope, 2.](images/secants-to-tangent.png)
+
+*How steep is a curve at one point? Join it to a second point, then slide that point closer.*
+
 ## Why it matters
 
 Every model in this course learns by following slopes. The derivative answers one question: if I nudge this input a little, how much does the output change, and in which direction? For a population it's the growth rate; for a moving car, its speed; for a model's loss, the direction that makes the model better. This lesson builds the idea from data and pictures, and gives you a numerical derivative you can apply to any function, including ones with no formula at all.

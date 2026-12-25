@@ -18,6 +18,12 @@
 | **Time** | about 130 minutes (lesson 45, playground 40, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (example functions; the challenge uses Plotly's bundled iris data). SymPy is optional |
 
+## The picture
+
+![The curve y = x² around (1, 1) in four windows, from ±1 down to ±0.001: it looks straighter each time.](images/zooming-in.png)
+
+*Zoom in far enough and a smooth curve looks like a straight line. All of calculus builds on that.*
+
 ## Why it matters
 
 Training a model means nudging its parameters to make a loss smaller, and the nudges come from **slopes**. Slopes only exist where a function is smooth: no jumps, no corners. This lesson builds the intuition for that: what a function is, what it means to look at it "up close", and what goes wrong at holes, jumps and corners. It also explains something that puzzles many beginners: why classifiers are trained on log loss rather than on the accuracy we actually care about.

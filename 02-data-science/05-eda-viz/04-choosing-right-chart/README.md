@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Gapminder](https://www.gapminder.org/data/): life expectancy, GDP per capita and population for 142 countries, every five years from 1952 to 2007 (1,704 rows, bundled with Plotly, so it works offline) |
 
+## The picture
+
+![The populations of five countries as a pie and as bars. In the pie the slices look equal; the bars show that Vietnam is the largest and Turkey the smallest.](images/pie-or-bars.png)
+
+*Which country is the largest? Try the pie first, then the bars.*
+
 ## Why it matters
 
 A chart is an answer to a question. The same numbers drawn as a pie, a bar chart or a line can make a pattern obvious or hide it completely, and a badly chosen chart misleads even when every number in it is correct. In this lesson, a bar chart that starts at 45 makes Nigeria's life expectancy look like a twentieth of Japan's, and 142 coloured lines hide a 19-year collapse in Zimbabwe that a single highlighted line makes obvious.

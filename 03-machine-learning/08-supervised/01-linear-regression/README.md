@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | California Housing (20,640 districts, 1990 census; downloaded by scikit-learn). Without internet, a simulated stand-in with the same columns, and the notebooks say so |
 
+## The picture
+
+![Contour map of the error of every straight line by intercept and slope: one long valley with a star at the best line.](images/loss-of-every-line.png)
+
+*Every point on this map is a line through the data. Linear regression is the search for the star.*
+
 ## Why it matters
 
 Linear regression is the first model to try for predicting a number and the baseline every other model is compared with. It's fast, hard to overfit when there are many more rows than features, and its coefficients say how the prediction changes with each feature. It also shows, in the simplest setting, how training works: a loss, and a way of finding its minimum.

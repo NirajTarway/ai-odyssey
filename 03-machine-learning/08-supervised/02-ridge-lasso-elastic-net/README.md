@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the [Ames Housing data](https://www.openml.org/d/43926) (De Cock, 2011): 2,930 houses sold in Ames, Iowa, 2006 to 2010; its 34 number columns predict the log sale price, with only **150 training houses**. Without internet, a simulated stand-in with the same columns, and the notebooks say so |
 
+## The picture
+
+![Two diagrams of coefficients. The ridge's circular budget is touched away from the axes; the lasso's diamond is touched at a corner, where one coefficient is exactly 0.](images/why-lasso-gives-zeros.png)
+
+*Why does the lasso drop features when ridge doesn't? A diamond has corners, and the solution likes to sit on one.*
+
 ## Why it matters
 
 Real data often has many features, some nearly duplicates of each other, and not enough rows to pin down every coefficient. Least squares then fits the noise: coefficients swing wildly and test scores depend on luck. A penalty on the size of the coefficients trades a little bias for a big drop in variance. Ridge, Lasso and Elastic Net are the standard ways to do this, they're a line of scikit-learn each, and the same idea (weight decay, L1 and L2 penalties) runs through logistic regression, neural networks and boosting.

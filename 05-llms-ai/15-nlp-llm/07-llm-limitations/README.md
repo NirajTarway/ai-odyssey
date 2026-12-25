@@ -2,4 +2,4 @@
 
 *M15 NLP & LLM Basics · Part 5: LLMs & AI*
 
-> **Status: not started.** This lesson will be generated from its prompt (`Docs/prompts/05-llms-ai/15-nlp-llm/prompts.md`, topic 07) in the planning workspace.
+> 🚧 **Coming soon.** This lesson is planned but not written yet. The [module page](../) shows what is ready, and the [learning map](../../../docs/learning-map.md) lists other free resources to use in the meantime.

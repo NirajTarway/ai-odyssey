@@ -18,6 +18,12 @@
 | **Time** | about 75–90 minutes (lesson 35, playground 25, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. The stock data downloads automatically, and there's an offline fallback |
 
+## The picture
+
+![Three curves with the same mean and spread, on a normal and on a logarithmic axis. They look alike on the first; on the second, the heavy-tailed curve lies far above the others at the edges.](images/tails-on-a-log-axis.png)
+
+*Same centre, same spread. The difference is in how often extreme values turn up, and only the log axis shows it.*
+
 ## Why it matters
 
 Between 1990 and 2025, the US stock market (the S&P 500 index) moved on average about 1.1% a day: its standard deviation. If daily moves followed a normal bell curve, a move of more than **4 standard deviations** should happen about **once every 60 years**.

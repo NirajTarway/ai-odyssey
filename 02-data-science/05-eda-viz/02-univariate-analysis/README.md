@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the [Ames Housing data](https://jse.amstat.org/v19n3/decock.pdf) (De Cock, 2011): every house sold in Ames, Iowa, from 2006 to 2010, 2,930 sales, via scikit-learn's OpenML downloader (about 1 MB, cached after the first run). Without internet, a simulated stand-in replaces it, and the notebooks say so. |
 
+## The picture
+
+![Histogram of the years in which houses were built, with three density curves: a jagged one, the default, and one so smooth that it hides the peaks.](images/histogram-and-density.png)
+
+*The same data with three levels of smoothing. Too little shows noise, too much hides the peaks, and the smoother curves even show houses that aren't built yet.*
+
 ## Why it matters
 
 Before asking how variables relate, look at each one on its own: its centre, spread, shape, gaps and oddities. It's also where charts most easily mislead. The same column of build years looks like a smooth ramp with 5 bins, three building waves with 20, and a row of spikes at round years with 140. A box plot of it shows none of these.

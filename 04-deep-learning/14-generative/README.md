@@ -2,11 +2,17 @@
 
 *Part 4: Deep Learning*
 
-Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
+Networks that create: autoencoders, GANs and diffusion models.
+
+**Before you start:** M12.
+
+## Lessons
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Autoencoders](01-autoencoders/) | not started |
-| 02 | [Variational autoencoders](02-variational-autoencoders/) | not started |
-| 03 | [Generative adversarial networks](03-generative-adversarial-networks/) | not started |
-| 04 | [Diffusion models (intuition and demo)](04-diffusion-models/) | not started |
+| 01 | [Autoencoders](01-autoencoders/) | planned |
+| 02 | [Variational autoencoders](02-variational-autoencoders/) | planned |
+| 03 | [Generative adversarial networks](03-generative-adversarial-networks/) | planned |
+| 04 | [Diffusion models (intuition and demo)](04-diffusion-models/) | planned |
+
+Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

@@ -18,6 +18,12 @@
 | **Time** | about 100 minutes (lesson 45, playground 25, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. Gapminder is bundled with Plotly and the two classic tables are typed in; the student data downloads in a second, with an offline fallback |
 
+## The picture
+
+![Scatter plot of test scores and school grades. Among all applicants there is no pattern; among the admitted, above a diagonal line, higher scores go with lower grades.](images/selection-creates-correlation.png)
+
+*Among all applicants, grades and scores are unrelated. Look only at those admitted, and a negative link appears from nowhere.*
+
 ## Why it matters
 
 "People who do X are more likely to have Y" is one of the most common sentences in news, business reports and research. Often it's quietly read as "doing X causes Y", and decisions follow: change X, get Y. When the correlation has another cause, those decisions fail, or backfire.

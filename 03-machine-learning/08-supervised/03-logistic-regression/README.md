@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the Titanic passenger list (891 passengers; seaborn's copy), with a simulated stand-in offline, and the notebooks say so; the Iris flowers (150 flowers, 3 species; Fisher, 1936), bundled with scikit-learn |
 
+## The picture
+
+![Map of the predicted chance of survival on the Titanic by age and fare: straight bands from red to blue, with the 50% line in the middle.](images/straight-boundaries.png)
+
+*Logistic regression turns two numbers into a probability. The colours change smoothly, but every boundary is a straight line.*
+
 ## Why it matters
 
 Many questions have a yes-or-no answer: will this passenger survive, is this email spam, will this customer leave? Logistic regression is the first model to try. It predicts a probability, its weights read as changes in the odds, it trains in a fraction of a second, and it's the baseline every other classifier is measured against. It's also one neuron of a neural network: a weighted sum followed by a sigmoid, trained by gradient descent on the cross-entropy. Everything here returns in Part 4.

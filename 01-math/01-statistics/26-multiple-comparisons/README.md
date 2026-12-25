@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The tips data is bundled with Plotly; the census data downloads in seconds, with an offline fallback |
 
+## The picture
+
+![Bar chart of 20 p-values, one per jelly-bean colour. Only green falls below the line at 0.05, although no colour has an effect.](images/twenty-jelly-beans.png)
+
+*Test 20 colours of jelly beans that do nothing, and one will probably look "significant" anyway.*
+
 ## Why it matters
 
 Test 20 things on pure noise and, at α = 0.05, the chance that at least one looks "significant" is 64%. Genomics screens test 20,000 genes, dashboards track dozens of metrics, and every feature or hyperparameter you try is another comparison. Without a correction, many "discoveries" are noise; with the wrong correction, real effects are thrown away.

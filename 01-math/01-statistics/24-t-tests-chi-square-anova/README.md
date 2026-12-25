@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 60, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The gapminder data is bundled with Plotly; penguins and Titanic download in seconds, with offline fallbacks |
 
+## The picture
+
+![Decision chart: two groups lead to a two-sample or paired t-test, one mean against a fixed value to a one-sample t-test, three or more groups to ANOVA, two categorical variables to a chi-square test.](images/which-test.png)
+
+*Which test do you need? Start from your question, not from a formula.*
+
 ## Why it matters
 
 These are the workhorse tests of science and industry: comparing means, comparing groups, relating categories. Choosing the wrong one, especially ignoring a paired design or running many t-tests instead of one ANOVA, can turn a clear result into nothing or noise into a "discovery". And they are all special cases of regression, the foundation of machine learning.

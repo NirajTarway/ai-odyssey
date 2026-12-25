@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The photo ships with Matplotlib (with a drawn fallback); the penguins download in a second (with an offline fallback) |
 
+## The picture
+
+![The letter F after six matrix transformations: scaling, rotating by 30°, reflecting, shearing, projecting onto a line, and rotating by 90°.](images/six-moves.png)
+
+*Four numbers move a whole picture. Can you predict what each matrix does to the F?*
+
 ## Why it matters
 
 Every matrix is a way of moving space: stretching, turning, tilting or flattening it. Seeing matrices this way explains what a neural-network layer does to its inputs (it warps them), how images are augmented for training (rotations, shears, zooms and flips), what standardising and PCA do to a dataset (scale, rotate, project), and why some matrices can't be undone (they flatten space). It's also the picture behind the next four lessons: determinants, inverses, eigenvectors and the SVD.

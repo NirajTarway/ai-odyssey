@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the restaurant **tips** (244 meals; from seaborn's data repository, with Plotly's bundled copy as a fallback) and the **Palmer Penguins** (344 birds; Gorman, Williams and Fraser, 2014; CC0) |
 
+## The picture
+
+![Bar chart of the average tip percentage by day: Thursday 16.1, Friday 17.0, Saturday 15.3, Sunday 16.7.](images/average-tip-by-day.png)
+
+*A question ("which day tips best?") answered with one `groupby`. Look at the axis: the days hardly differ.*
+
 ## Why it matters
 
 Most data arrives as a table: rows of records, columns of measurements, mixing numbers and text. pandas is Python's table tool. It reads a file in one line and lets you select, filter, sort and summarise by column name instead of position. Nearly every later lesson loads its data with pandas, and scikit-learn accepts DataFrames directly.

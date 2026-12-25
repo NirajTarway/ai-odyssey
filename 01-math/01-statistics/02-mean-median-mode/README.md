@@ -18,6 +18,12 @@
 | **Time** | about 80–90 minutes (lesson 35, playground 20, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. All data (tips, Gapminder, iris) is bundled with Plotly, so everything works offline |
 
+## The picture
+
+![Two dot plots of salaries. With 9 employees, the mean is 51 and the median 48 thousand dollars. With one billionaire added, the mean jumps to about 10 million while the median moves to 50 thousand.](images/one-billionaire.png)
+
+*One extreme value drags the mean to 10 million dollars. The median barely notices.*
+
 ## Why it matters
 
 Nine people work at a small company, earning between \$38k and \$70k. Their average salary is about \$51k. Then a billionaire, earning \$100 million this year, joins the group. Now the **average** salary is about **\$10 million**, and 9 of the 10 people earn less than 1% of it. The **median**, meanwhile, moved from \$48k to \$50k.

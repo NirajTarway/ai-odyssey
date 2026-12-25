@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 55, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The census data (4 MB) downloads in seconds, with an offline fallback |
 
+## The picture
+
+![Histogram of 2,000 survey estimates of the share earning over 50K, each from 250 people. They form a bell shape around the true share.](images/sampling-distribution.png)
+
+*Run the same survey 2,000 times and each one gives a slightly different answer. The width of this histogram is the standard error.*
+
 ## Why it matters
 
 Almost everything in statistics and machine learning is learned from a sample: a poll, a clinical trial, a training set, a test set. A sample can mislead you in two ways: by **chance** (the standard error, which shrinks as the sample grows) and by **bias** (a sample that isn't representative, which doesn't shrink at all). This lesson uses a whole census of 32,561 adults as the population, so every sample can be checked against the truth. The standard error and the t, chi-square and F distributions it introduces are the foundation of the confidence intervals and tests in the next lessons.

@@ -18,6 +18,12 @@
 | **Time** | about 145 minutes (lesson 55, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Ames house sales (1 MB) download in seconds via scikit-learn, with an offline fallback |
 
+## The picture
+
+![Two histograms of 10,000 bootstrap results for house prices: the means form a smooth bell shape, the medians a jagged one. The middle 95% is shaded.](images/bootstrap.png)
+
+*No formula for the uncertainty of a median? Resample your data 10,000 times and look at the spread.*
+
 ## Why it matters
 
 Formulas for standard errors exist only for a few statistics, and they lean on assumptions. Resampling needs only a computer: the same few lines give an interval for a median, a percentile, a correlation or a model's AUC, and a test for any difference you can compute. Random forests, out-of-bag error, model-score intervals and permutation importance are all built on these two ideas.

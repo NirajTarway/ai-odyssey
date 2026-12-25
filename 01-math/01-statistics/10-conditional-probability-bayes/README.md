@@ -18,6 +18,12 @@
 | **Time** | about 120 minutes (lesson 50, playground 30, exercises 40) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Titanic and SMS spam data download in a second, each with an offline fallback |
 
+## The picture
+
+![Grid of 10,000 people for a disease that 1% have. 90 sick people test positive, in red, next to 891 healthy people who also test positive, in blue.](images/positive-test.png)
+
+*You test positive for a rare disease. Of the 981 people with a positive test, only the 90 in red are ill: 9.2%.*
+
 ## Why it matters
 
 Almost every useful probability is a conditional one: the chance of rain **given** today's weather map, of default **given** a credit history, of spam **given** the words in a message. And the most common mistake with them is turning them around.

@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 60, playground 35, exercises 55) |
 | **Compute** | any laptop or free Google Colab, no GPU. Wikipedia page views, earthquakes, the census and the penguins download in seconds, each with an offline fallback; the tips data is bundled with Plotly |
 
+## The picture
+
+![Left: the number of heads predicted by p = 0.70, with the observed 7 highlighted. Right: the likelihood curve, highest at p = 0.7.](images/likelihood-of-7-heads.png)
+
+*You see 7 heads in 10 flips. Which p makes that least surprising? The peak of the curve is the maximum likelihood estimate.*
+
 ## Why it matters
 
 Training a machine learning model is estimation: the weights are parameters, the training data are a sample, and the training algorithm is an estimator. Almost every loss function is a **negative log-likelihood**: log loss for classifiers, squared error for regression, the next-token loss of language models. This lesson shows where those losses come from, why minimising them gives sensible answers, and why an estimator with a little bias (a regularised model) can beat an unbiased one.

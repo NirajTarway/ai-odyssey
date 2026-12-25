@@ -2,14 +2,20 @@
 
 *Part 5: LLMs & AI*
 
-Each lesson folder has `README.md`, `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
+Getting reliable work out of a language model: good prompts, and answers grounded in your own documents.
+
+**Before you start:** M15.
+
+## Lessons
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Prompt engineering basics](01-prompt-engineering-basics/) | not started |
-| 02 | [Advanced prompting techniques](02-advanced-prompting-techniques/) | not started |
-| 03 | [Embeddings and semantic search](03-embeddings-semantic-search/) | not started |
-| 04 | [Vector databases](04-vector-databases/) | not started |
-| 05 | [Building a RAG pipeline](05-rag-pipeline/) | not started |
-| 06 | [Advanced RAG](06-advanced-rag/) | not started |
-| 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | not started |
+| 01 | [Prompt engineering basics](01-prompt-engineering-basics/) | planned |
+| 02 | [Advanced prompting techniques](02-advanced-prompting-techniques/) | planned |
+| 03 | [Embeddings and semantic search](03-embeddings-semantic-search/) | planned |
+| 04 | [Vector databases](04-vector-databases/) | planned |
+| 05 | [Building a RAG pipeline](05-rag-pipeline/) | planned |
+| 06 | [Advanced RAG](06-advanced-rag/) | planned |
+| 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | planned |
+
+Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

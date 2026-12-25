@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The tips data ships with Plotly; the challenge's airline passenger data downloads once (a few KB) with an offline fallback |
 
+## The picture
+
+![Two straight lines, x1 + 2·x2 = 5 and 3·x1 − x2 = 1, crossing at the solution (1, 2).](images/two-equations.png)
+
+*Two equations are two lines, and the solution is where they cross. With noisy data they don't, and least squares finds the best compromise.*
+
 ## Why it matters
 
 Linear regression, the first model of almost every data science course, is least squares. So is the last layer of many neural networks when it's trained with squared error. Data always gives you more rows (equations) than weights (unknowns), and noisy rows never agree exactly, so "solve A **x** = **b**" becomes "find the **x** that comes closest". This lesson shows what "closest" means, why the answer is a projection, and how NumPy computes it reliably.

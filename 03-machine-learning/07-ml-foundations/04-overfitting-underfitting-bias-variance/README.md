@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | simulated points around a sine curve (so that the truth is known); California Housing (20,640 districts, via scikit-learn; a simulated stand-in offline) |
 
+## The picture
+
+![Three fits to the same 20 points: a straight line that is too simple, a smooth curve that is about right, and a wild curve through nearly every point.](images/under-and-overfitting.png)
+
+*Too simple, about right, too flexible. The wild curve has the lowest training error and by far the worst validation error.*
+
 ## Why it matters
 
 Every model is a compromise between missing the pattern and memorising the noise. The training error can't tell the two apart: it always rewards more flexibility. Knowing how to read validation and learning curves tells you which failure you have, and therefore what to do next: collecting more data helps an overfitting model and does nothing for an underfitting one; a bigger model helps an underfitting model and makes an overfitting one worse. Choosing wrongly wastes weeks.

@@ -18,6 +18,12 @@
 | **Time** | about 145 minutes (lesson 60, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Shakespeare text (1 MB), the earthquake catalogue (0.6 MB) and the shop data (1 MB) download in seconds, each with an offline fallback; Gapminder comes with Plotly |
 
+## The picture
+
+![Two log-log charts. Shakespeare's word counts fall along a straight line with slope −1.07 against rank; earthquakes become 10 times rarer with each step in magnitude.](images/power-laws.png)
+
+*Shakespeare's words and the world's earthquakes follow the same kind of law: a straight line on a log-log chart.*
+
 ## Why it matters
 
 The normal, binomial, Poisson and exponential cover a lot, but real data science keeps meeting four other shapes:

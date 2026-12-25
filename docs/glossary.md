@@ -1,0 +1,248 @@
+# Glossary
+
+128 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
+
+## A
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **accuracy** | The share of predictions that are right. Misleading when one class is much more common. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
+| **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+
+## B
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
+| **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
+| **Bayes' theorem** | The rule for updating a probability with evidence: posterior ∝ likelihood × prior. | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
+| **Bernoulli distribution** | One trial with two outcomes, such as a single coin flip. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
+| **beta distribution** | A distribution over values between 0 and 1, often used for an unknown probability. | [M01-15](../01-math/01-statistics/15-more-distributions/) |
+| **bias (of an estimator)** | How far an estimate is from the truth on average over many samples. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **bias-variance trade-off** | Simple models miss patterns (bias); flexible ones chase noise (variance). Good models balance the two. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
+| **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
+| **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
+
+## C
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **calibration** | Adjusting a model so that its probabilities match real frequencies: of the cases it calls 70% likely, about 70% happen. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **categorical data** | Data that says which group something belongs to. | [M01-01](../01-math/01-statistics/01-types-of-data/) |
+| **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
+| **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
+| **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
+| **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
+| **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
+| **confidence interval** | A range made by a method that captures the true value in, say, 95% of repeated samples. | [M01-22](../01-math/01-statistics/22-confidence-intervals/) |
+| **confounder** | A third variable that influences both of the others and distorts the link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
+| **confusion matrix** | The table of right and wrong predictions for each class. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
+| **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
+| **cosine similarity** | How closely two vectors point the same way, whatever their lengths. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
+| **covariance** | How two variables move together, in the product of their units. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
+| **cross-entropy** | The average surprise when you expect one distribution and get another. The usual loss for classifiers. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
+| **cross-validation** | Training and testing on several different splits, then averaging the scores. | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
+| **curse of dimensionality** | With many features, data becomes sparse and every point is far from every other. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
+
+## D
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
+| **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
+| **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
+
+## E
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
+| **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
+| **epoch** | One pass through all the training data. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
+| **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **expected value** | The long-run average of a random variable. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
+| **exponential distribution** | The waiting time between events that happen at a constant random rate. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
+
+## F
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **F1 score** | The harmonic mean of precision and recall. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
+| **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+
+## G
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
+| **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
+
+## H
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
+| **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
+
+## I
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
+| **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
+| **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+
+## J
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **Jacobian** | The matrix of first derivatives of a function with several outputs. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
+| **joint distribution** | The probabilities of every combination of two or more variables. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
+
+## K
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **k-nearest neighbours (kNN)** | Predicts by copying the most similar training rows. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
+| **KL divergence** | The extra surprise from using the wrong distribution. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
+| **kurtosis** | How heavy the tails are: how prone the data is to extreme values. | [M01-05](../01-math/01-statistics/05-kurtosis/) |
+
+## L
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
+| **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
+| **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
+| **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+
+## M
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **MAE** | Mean absolute error: the average size of the errors. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| **marginal distribution** | The distribution of one variable alone, with the others summed out. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
+| **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
+| **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
+| **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
+| **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |
+| **multicollinearity** | Features so strongly related that their separate effects can't be told apart. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
+
+## N
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
+| **normal distribution** | The symmetric bell curve, set by a mean and a standard deviation. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
+| **null hypothesis (H₀)** | The "nothing is going on" claim that a test tries to reject. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+
+## O
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
+| **overfitting** | Learning the noise in the training data, so new data is predicted badly. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+
+## P
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **p-value** | The probability of data at least this extreme if the null hypothesis were true. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
+| **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
+| **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
+| **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
+| **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
+
+## R
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **random variable** | A number decided by chance. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
+| **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| **ridge** | Linear regression with a penalty that shrinks every coefficient. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **RMSE** | Root mean squared error: like MAE, but big errors count for more. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| **ROC AUC** | The probability that a random positive is scored above a random negative. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **R²** | How much better a model is than always predicting the mean. 1 is perfect; it can be negative. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+
+## S
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
+| **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
+| **singular value decomposition (SVD)** | Writing any matrix as a rotation, a stretch and another rotation. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
+| **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
+| **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+| **standard error** | The standard deviation of an estimate across repeated samples. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
+| **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |
+| **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
+| **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
+| **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+
+## T
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **t-test** | A test for a difference between means when the spread is estimated from the data. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
+| **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
+| **type I and type II errors** | A false alarm, and a missed real effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+
+## U
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **underfitting** | A model too simple to capture the pattern, even in its training data. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **unsupervised learning** | Finding structure in data that has no labels. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+
+## V
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+| **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
+
+## W
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
+
+## Z
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **z-score** | How many standard deviations a value is from the mean. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |

@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | a **simulated** customer table for "StreamBox", a made-up streaming service: 3,000 customers, their contract, plan, tenure, viewing hours, support calls and whether they cancelled. The values are invented with a fixed seed, so everyone gets the same table and it can be shared freely. |
 
+## The picture
+
+![Circular diagram of the six CRISP-DM stages: business understanding, data understanding, data preparation, modelling, evaluation and deployment, with an arrow from evaluation back to the start.](images/crisp-dm.png)
+
+*A data project is a loop, not a line, and the modelling is one stage of six.*
+
 ## Why it matters
 
 Data projects rarely fail because of the maths. They fail because they answer the wrong question, use data that doesn't fit it, or produce a result nobody uses. A **lifecycle** is a shared checklist of the stages every project goes through, so that none is skipped, and a common language for a team. This module (M04) is about the stages where most of a project's time goes: getting, cleaning and shaping data.

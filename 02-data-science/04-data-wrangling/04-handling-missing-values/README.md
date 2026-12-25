@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the *Titanic* passenger list (891 passengers, 15 columns) as packaged with seaborn. Without internet, the notebooks use a simulated stand-in with the same columns and similar gaps, and say so. |
 
+## The picture
+
+![Five histograms of passengers' ages. Filling the gaps with the mean or the median adds one huge spike; filling by group or with neighbours spreads the new values out.](images/filling-the-gaps.png)
+
+*177 missing ages, filled in five ways. The red bars are invented ages, so choose the method with care.*
+
 ## Why it matters
 
 Almost every real dataset has gaps, and most models can't use a row with one. The quick fixes are tempting: drop the incomplete rows, or fill in the average. But dropping can change who is in your data, and filling with one number shrinks the spread and weakens every relationship. On the Titanic data, dropping every incomplete row keeps only 182 of 891 passengers, mostly from first class: a different population.

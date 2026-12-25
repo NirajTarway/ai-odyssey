@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The photo ships with Matplotlib and the wine data with scikit-learn; the penguins data downloads once (about 15 KB), with an offline fallback |
 
+## The picture
+
+![A portrait rebuilt from 1, 5, 20, 50 and all 512 SVD layers. With 20 layers, 7% of the numbers, the face is clearly recognisable.](images/photo-in-layers.png)
+
+*A photo rebuilt from its most important layers: 7% of the numbers already give a recognisable face (Grace Hopper, computer pioneer).*
+
 ## Why it matters
 
 The SVD is the Swiss army knife of linear algebra. It works for every matrix, it ranks a matrix's directions by importance, and it gives the best possible approximation with fewer numbers. That one idea powers **PCA** (compressing and visualising data with many features), **recommender systems** (a few taste factors per user and per item), **image compression and denoising**, the **least-squares solver** inside NumPy, and low-rank tricks for fine-tuning large neural networks.

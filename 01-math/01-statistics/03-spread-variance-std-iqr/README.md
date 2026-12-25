@@ -18,6 +18,12 @@
 | **Time** | about 90 minutes (lesson 40, playground 20, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguins data downloads in a second; the notebooks fall back to a simulated copy if you're offline |
 
+## The picture
+
+![Dot plot of waiting times on two bus routes. Both average 10 minutes, but route A stays between 8 and 12 minutes while route B ranges from 1 to 19.](images/same-average-different-spread.png)
+
+*Both routes make you wait 10 minutes on average. Which one would you take to a job interview?*
+
 ## Why it matters
 
 Two bus routes both have an average wait of 10 minutes. On Route A you always wait 8 to 12 minutes; on Route B anywhere from 1 to 19. For a job interview you'd take Route A every time, yet the averages can't tell them apart.

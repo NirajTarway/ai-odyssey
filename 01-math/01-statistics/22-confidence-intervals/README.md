@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 55, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The tips data is bundled with Plotly; the census data (4 MB) downloads in seconds, with an offline fallback |
 
+## The picture
+
+![100 confidence intervals drawn as horizontal lines around the true mean of 38.58. 92 contain it; 8, in red, miss it.](images/100-intervals.png)
+
+*What "95% confidence" means: the method catches the truth about 95 times in 100. You never know whether yours is a red one.*
+
 ## Why it matters
 
 An estimate without an interval hides how much it could be off. Confidence intervals put error bars on every number a sample gives you: a mean, a share, a difference between two groups, a model's accuracy on a test set. They're also the bridge to hypothesis testing (Lesson 23): an interval for a difference that excludes 0 is a "significant" difference.

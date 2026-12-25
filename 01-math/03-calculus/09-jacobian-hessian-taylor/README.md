@@ -20,6 +20,12 @@
 
 This lesson is **optional**: nothing later depends on it, but it explains *why* the optimisers of Lessons 7 and 8 behave as they do.
 
+## The picture
+
+![The curve eˣ with its best straight line and its best parabola at x = 0. The parabola follows it for longer.](images/line-then-parabola.png)
+
+*A derivative gives the best straight line. The second derivative adds the bend, and the approximation holds for longer.*
+
 ## Why it matters
 
 Every optimiser works with a simplified model of the loss near the current weights. Gradient descent uses the tangent (a first-order Taylor approximation) and needs a step size; Newton's method uses the best-fitting bowl (second order) and needs none, which makes it dramatically faster when it applies: logistic regression in 7 steps instead of 1,000. The Hessian's eigenvalues explain learning-rate limits and slow valleys, and the Jacobian is what backpropagation multiplies through a network. Knowing why Newton's method is too expensive for neural networks explains the shape of modern deep-learning optimisers.

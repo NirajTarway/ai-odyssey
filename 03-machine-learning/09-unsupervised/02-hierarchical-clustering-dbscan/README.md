@@ -2,4 +2,4 @@
 
 *M09 Unsupervised Learning · Part 3: Machine Learning*
 
-> **Status: not started.** This lesson will be generated from its prompt (`Docs/prompts/03-machine-learning/09-unsupervised/prompts.md`, topic 02) in the planning workspace.
+> 🚧 **Coming soon.** This lesson is planned but not written yet. The [module page](../) shows what is ready, and the [learning map](../../../docs/learning-map.md) lists other free resources to use in the meantime.

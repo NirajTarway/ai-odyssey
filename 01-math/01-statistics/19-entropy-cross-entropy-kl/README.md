@@ -18,6 +18,12 @@
 | **Time** | about 135 minutes (lesson 50, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. Shakespeare (1.1 MB), Seattle weather (50 KB) and the penguins data download in seconds, each with an offline fallback |
 
+## The picture
+
+![Two bars for a fair coin next to a curve of entropy against the chance of heads: the curve peaks at 1 bit at 0.5 and falls to 0 at both ends.](images/entropy-of-a-coin.png)
+
+*How uncertain is a coin? Most when it's fair (1 bit), not at all when it always lands the same way.*
+
 ## Why it matters
 
 Every classifier and every language model you will train later is trained by minimising **cross-entropy**: the average surprise of the right answers under the model's probabilities. Entropy says how unpredictable data is, which is the limit of compression; KL divergence measures how far a model is from the truth and appears in variational autoencoders and in fine-tuning language models; information gain is how decision trees choose their questions. This optional lesson gives you the intuition before those lessons need it.

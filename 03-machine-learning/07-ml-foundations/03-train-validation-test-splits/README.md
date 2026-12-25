@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | Titanic passengers (891 rows, from seaborn's copy; a simulated stand-in offline); daily bike rentals in Washington D.C., 2011-2012 (UCI, CC BY 4.0; a simulated stand-in offline) |
 
+## The picture
+
+![Histogram of the test accuracy of one model over 200 random splits: it ranges from 0.72 to 0.87 with a mean of 0.793.](images/200-splits.png)
+
+*Same model, same data, 200 different random splits. A single test score is one roll of the dice.*
+
 ## Why it matters
 
 A score is only meaningful if the model hadn't seen the data it was scored on, and if that data looks like what the model will meet in real use. Get the split wrong and every number afterwards is too optimistic: the model memorises its training rows, the "best" of many models is partly the luckiest, and a forecast tested on days surrounded by training days looks far better than it will be on next month. Splitting well is cheap; finding out in production that the test score was an illusion is not.

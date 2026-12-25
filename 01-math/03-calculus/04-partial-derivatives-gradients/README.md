@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 55, playground 45, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (the tips data is bundled with Plotly) |
 
+## The picture
+
+![Contour map of a bowl-shaped function with red arrows pointing outwards across the contours, longer where it is steeper, and the lowest point at the centre.](images/gradient-arrows.png)
+
+*At every point the gradient is an arrow pointing straight uphill. To reach the lowest point, walk the other way.*
+
 ## Why it matters
 
 A model's loss depends on many weights at once: two for a straight line, billions for a large language model. To improve the model, you need to know how the loss changes when each weight moves, and which combined move lowers it fastest. The **gradient** answers both: it lists one slope per weight, and as an arrow it points in the direction of steepest increase, so its negative is the steepest way down. Every training algorithm in this course, from gradient descent (Lesson 7) and Adam (Lesson 8) to backpropagation in neural networks (M11), is built on it.

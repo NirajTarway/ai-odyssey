@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab; internet for the API and scraping sections |
 | **Data** | real daily weather for London (and other cities) in 2024 from the free [Open-Meteo](https://open-meteo.com/) archive API (CC BY 4.0), and the table of countries by population from [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)) (CC BY-SA 4.0; figures from the UN *World Population Prospects*). Small example files (a station export, a bike-station JSON, a shop workbook) are created by the notebooks. Without internet, the notebooks use simulated weather and a saved snapshot of a few table rows, and say so. |
 
+## The picture
+
+![Bar chart of London's rain by month in 2024, coloured by the average daily high. September is the wettest month, with about 170 mm.](images/weather-from-an-api.png)
+
+*A year of weather, straight from a free web API: no file to download, no account.*
+
 ## Why it matters
 
 Every analysis starts with getting data into a table, and real data arrives in many shapes: an export with semicolons and decimal commas, a workbook with a sheet per month, JSON from a web service, Parquet from a warehouse, or a table on a web page. The right reader with the right options turns hours of copy-pasting into one line, and checking what you read stops silent errors (a `-999` read as a temperature) before they reach your results.

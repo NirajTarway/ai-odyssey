@@ -18,6 +18,12 @@
 | **Time** | about 150 minutes (lesson 60, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The experiment is simulated in the notebook, so everything works offline |
 
+## The picture
+
+![Two line charts over 14 days of an A/B test: the measured lift swings from 2.1 down to 0.4 and back to 0.9, and the p-value crosses 0.05 several times.](images/peeking.png)
+
+*Look every day and you can stop on whichever day suits you: the p-value crosses 0.05 again and again.*
+
 ## Why it matters
 
 A/B tests decide which product changes, prices and machine learning models reach users. They are simple to run and easy to get wrong: tests stopped at the first good-looking p-value, broken traffic splits, too little data for the effect being chased, and "it only works on mobile" stories. This lesson walks through one experiment from plan to decision, applying the tools of Lessons 23-27.

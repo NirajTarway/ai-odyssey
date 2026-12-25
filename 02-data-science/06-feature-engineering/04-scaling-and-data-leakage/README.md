@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the Titanic passenger list (via seaborn); the [German credit data](https://doi.org/10.24432/C5NC77) (1,000 loans, via OpenML, CC BY 4.0) with one **made-up** leaky column; the [Bike Sharing](https://doi.org/10.24432/C5W894) hours from M06-02 (CC BY 4.0). Each has a simulated stand-in offline |
 
+## The picture
+
+![Bar chart of accuracy with a single column: "collection letters" reaches 0.911, every other column is close to 0.70, the score of always answering "good".](images/too-good-to-be-true.png)
+
+*One column (made up for this lesson) is suspiciously good. Banks send collection letters only after a customer falls behind: that's a leak, not a clue.*
+
 ## Why it matters
 
 A model is only useful on data it hasn't seen. When information from the test rows, from the future, or from the answer itself slips into training, the score is too good to be true and the model disappoints in real use. Leakage is one of the most common reasons a model that looked great fails, and it's easy to cause without noticing.

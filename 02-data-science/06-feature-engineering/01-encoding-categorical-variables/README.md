@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Ames Housing](https://www.openml.org/d/43926): every house sold in Ames, Iowa, 2006 to 2010 (2,930 sales; De Cock, 2011), via OpenML, with a simulated stand-in offline |
 
+## The picture
+
+![Bar chart of R²: 0.758 with one-hot neighbourhoods, 0.527 with neighbourhoods as arbitrary numbers and 0.523 without them.](images/neighbourhood-encodings.png)
+
+*The same column, encoded in two ways. Turned into arbitrary numbers, the neighbourhood is worth next to nothing.*
+
 ## Why it matters
 
 Models do arithmetic, so every input must be a number. Many of the most useful columns aren't: a neighbourhood, a kitchen rated "Good", a house style. How you turn categories into numbers can make a column useless, flip its meaning, or quietly leak the answer into your model, and none of these mistakes raises an error.

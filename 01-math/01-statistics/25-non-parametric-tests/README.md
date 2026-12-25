@@ -18,6 +18,12 @@
 | **Time** | about 145 minutes (lesson 55, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The tips data is bundled with Plotly and the sleep data is typed in; the census data (exercise 4) downloads in seconds, with an offline fallback |
 
+## The picture
+
+![Restaurant bills on Thursday and Sunday, with one extra Thursday bill of 400 dollars. The title gives the p-values of both tests.](images/one-outlier.png)
+
+*One wrong value can hide a real difference from a t-test. A test based on ranks hardly reacts.*
+
 ## Why it matters
 
 Real data are often skewed, heavy-tailed or full of outliers: incomes, response times, purchase amounts, error sizes. A t-test on such data can be swung by a single value. Rank tests keep their promises with little loss of power, and they are everywhere in machine learning: every ROC AUC is a rank statistic.

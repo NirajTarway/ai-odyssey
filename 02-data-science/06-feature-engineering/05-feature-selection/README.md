@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [Breast Cancer Wisconsin (Diagnostic)](https://doi.org/10.24432/C5DW2B) (569 tumours, 30 measurements; bundled with scikit-learn, CC BY 4.0) and the 34 number columns of Ames Housing (via OpenML; a simulated stand-in offline) |
 
+## The picture
+
+![Line chart of accuracy as noise columns are added: 5 nearest neighbours falls from about 0.97 to 0.85, logistic regression from about 0.98 to 0.94.](images/noise-columns.png)
+
+*More columns aren't always better: add 1,000 columns of noise and watch both models get worse.*
+
 ## Why it matters
 
 Every column costs something: collecting it, cleaning it, explaining it, and one more chance for the model to fit noise. Feature selection keeps the columns that earn their place. Done carelessly (with all the rows, or by reading importances at face value), it produces optimistic scores and confident stories about columns that don't deserve them.

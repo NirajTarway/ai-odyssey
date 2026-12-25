@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab (the fraud data is about 66 MB, downloaded once) |
 | **Data** | breast cancer (569 tumours, bundled with scikit-learn); credit-card fraud (284,807 transactions, 492 frauds, via OpenML; a simulated stand-in offline) |
 
+## The picture
+
+![Curve of the total cost of fraud against the decision threshold: the lowest cost is at 0.014, far below the default of 0.5.](images/choosing-a-threshold.png)
+
+*Nobody says the threshold must be 0.5. When missing a fraud is expensive, 0.014 costs 29% less.*
+
 ## Why it matters
 
 A classifier makes two kinds of mistakes: **false alarms** and **misses**. They rarely cost the same. Missing a cancer is far worse than ordering a second test, and a fraud team can only review so many alerts. A single number like accuracy hides which mistakes a model makes, and on imbalanced data it can look perfect for a model that catches nothing. Choosing the right metric and the right threshold is what turns a model's probabilities into good decisions.

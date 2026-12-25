@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | the Titanic passenger list (891 passengers; seaborn's copy of the [Kaggle training set](https://www.kaggle.com/c/titanic)) and [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) (344 penguins). Without internet, simulated stand-ins replace both, and the notebooks say so. The optional profiling report needs `ydata-profiling`, which isn't installed by default. |
 
+## The picture
+
+![Heatmap of Titanic survival rates: 97%, 92% and 50% for women in first, second and third class, and 37%, 16% and 14% for men.](images/survival-by-class-and-sex.png)
+
+*Six numbers from a first look at the data, and most of the story is already there.*
+
 ## Why it matters
 
 Exploratory data analysis is the first look at data, before any model or report. In the Titanic data it finds 107 "duplicate" rows that are really different passengers, a column (`alive`) that is the target in disguise, and a port whose higher survival is mostly about class. None of these shows up in a summary table or an automated report; all of them would mislead a model or a conclusion.

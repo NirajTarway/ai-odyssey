@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 50, playground 40, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU and no downloads (no data in the lesson; the challenge uses Plotly's bundled iris data). SymPy is optional |
 
+## The picture
+
+![The S-shaped sigmoid curve and its slope, which peaks at 0.25 at x = 0 and is almost 0 beyond ±5.](images/sigmoid-and-slope.png)
+
+*The sigmoid is never steeper than 0.25. Multiply many such slopes, as the chain rule does in a deep network, and almost nothing is left.*
+
 ## Why it matters
 
 Numerical derivatives are approximate and slow: two loss evaluations per weight. Neural networks have millions of weights, so they rely instead on the rules of this lesson, applied automatically. One rule above all: the **chain rule**. A network is a long chain of simple steps, and backpropagation is nothing more than the chain rule applied along that chain, from the loss back to every weight. Understanding it also explains practical facts, such as why sigmoid networks stop learning when they get deep, and why classifiers are trained with log loss.

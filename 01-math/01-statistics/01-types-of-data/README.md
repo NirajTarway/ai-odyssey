@@ -18,6 +18,12 @@
 | **Time** | about 60–75 minutes (lesson 30, playground 15, exercises 30) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguins data downloads in a second; the notebooks fall back to a simulated copy if you're offline |
 
+## The picture
+
+![Sunburst diagram: all data splits into categorical (nominal and ordinal) and numerical (discrete and continuous), each with examples such as island, star rating, number of children and bill length.](images/four-kinds-of-data.png)
+
+*Every column belongs to one of four kinds, and the kind decides which averages, charts and models make sense.*
+
 ## Why it matters
 
 Look at this table of penguins:

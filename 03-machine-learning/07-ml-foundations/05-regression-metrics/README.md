@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | California Housing (20,640 districts, via scikit-learn; a simulated stand-in offline) |
 
+## The picture
+
+![Two error curves for predicting one constant number: the MAE is lowest at the median, the MSE at the mean.](images/mean-or-median.png)
+
+*The metric you choose decides what "best" means: MAE rewards the median, MSE the mean.*
+
 ## Why it matters
 
 A model is only as good as the number you use to judge it, and different numbers can crown different winners. RMSE is dominated by a few large misses; MAE treats every dollar of error the same; R² compares the model with predicting the average; MAPE counts errors in percent, and blows up on small values. The metric you choose decides which model you ship, so it should match what a mistake actually costs in your problem. You should choose it before you compare the models.

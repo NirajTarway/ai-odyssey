@@ -14,9 +14,10 @@ How every lesson in AI Odyssey is written. These rules come from the master prom
 3. **From scratch, then library:** implement the core idea in NumPy first where it makes sense, then show the library version (pandas, SciPy, scikit-learn, PyTorch) and check they agree.
 4. **Real data:** every lesson uses at least one real dataset, and interprets results in plain language.
 5. **Visualize:** at least one static plot (Matplotlib/Seaborn) and one interactive plot (Plotly + ipywidgets). Add a rotatable 3D view whenever it adds insight.
-6. **Common mistakes:** every lesson has a section on them.
-7. **Free:** runs on a normal laptop or free Colab. Paid APIs only as clearly marked optional extras. Deep learning uses PyTorch.
-8. **Order:** never use a concept before it has been taught. Link back to the lesson that introduced it.
+6. **One key picture:** every README has a section "The picture": the one figure from the notebook that carries the idea, with alt text that describes it and a caption that says what to see. Processes and decisions are drawn as Mermaid diagrams.
+7. **Common mistakes:** every lesson has a section on them.
+8. **Free:** runs on a normal laptop or free Colab. Paid APIs only as clearly marked optional extras. Deep learning uses PyTorch.
+9. **Order:** never use a concept before it has been taught. Link back to the lesson that introduced it.
 
 ## Self-contained notebooks
 
@@ -32,6 +33,7 @@ Every notebook (lesson, interactive, exercises, solutions) runs on its own, loca
 | # | Section | File |
 |---|---|---|
 | 0 | Header: objectives, prerequisites, estimated time, compute needed | README + lesson |
+| 0b | The picture | README |
 | 1 | Why it matters | README |
 | 2 | Intuition | README + lesson |
 | 3 | Definition and formula | README |

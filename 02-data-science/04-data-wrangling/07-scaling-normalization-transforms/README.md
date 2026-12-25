@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | [California Housing](https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset) (20,640 block groups, 1990 US census; Pace and Barry, 1997) via scikit-learn. Without internet, a simulated stand-in replaces it, and the notebooks say so. |
 
+## The picture
+
+![Five histograms of the same column: raw with skewness 4.94, log −1.04, Box-Cox 0.11, Yeo-Johnson 0.11 and quantile −0.05.](images/five-shapes.png)
+
+*One badly skewed column, five versions. Which one a model should see depends on the model.*
+
 ## Why it matters
 
 Population runs into the tens of thousands; median income is a number between 0.5 and 15. Measure the distance between two districts and population takes 99.99% of it. A k-nearest-neighbours model built on those distances explains 15% of the variation in house values; after one line of scaling, about 70%. Other models (trees) don't care at all. Knowing which is which, and which scaler to use, is everyday data preparation.

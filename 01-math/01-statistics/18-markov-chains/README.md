@@ -18,6 +18,12 @@
 | **Time** | about 140 minutes (lesson 55, playground 35, exercises 50) |
 | **Compute** | any laptop or free Google Colab, no GPU. The Seattle weather data (50 KB) and the Shakespeare text (1.1 MB) download in seconds, each with an offline fallback |
 
+## The picture
+
+![Three strips of wet and dry days over a year. The real year and the simulated Markov chain have long wet and dry spells; independent coin flips switch far more often.](images/weather-with-memory.png)
+
+*Real weather comes in spells. A Markov chain, which remembers only yesterday, reproduces them; coin flips don't.*
+
 ## Why it matters
 
 Many random processes have a short memory: tomorrow's weather depends mostly on today's, the next letter of a word on the last few letters, a web surfer's next page on the current page. A **Markov chain** models exactly that, with one table of probabilities. It's the foundation of **reinforcement learning** (Markov decision processes), the simplest **language model** (predict the next character from the last few), Google's **PageRank**, and **Markov chain Monte Carlo**, the workhorse of Bayesian statistics.

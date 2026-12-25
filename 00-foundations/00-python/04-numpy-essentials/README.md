@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab |
 | **Data** | Palmer Penguins: bill length and depth, flipper length and body mass of 342 penguins of 3 species (Gorman, Williams and Fraser, 2014; CC0), as NumPy arrays |
 
+## The picture
+
+![Scatter plot of penguin flipper length and body mass, coloured by species. Only Gentoo penguins lie above a dashed line at 5,000 g.](images/boolean-masks.png)
+
+*One condition, such as `mass > 5000`, picks rows out of a whole array at once: no loop needed.*
+
 ## Why it matters
 
 Python lists handle numbers one at a time. NumPy handles whole arrays at once, in fast compiled code: shorter programs, and often a hundred times faster. pandas tables, scikit-learn models and PyTorch tensors are all built on the same array ideas, so the shapes, masks, axes and broadcasting rules you learn here come back in every later lesson.

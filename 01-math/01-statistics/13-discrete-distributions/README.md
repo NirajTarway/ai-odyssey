@@ -18,6 +18,12 @@
 | **Time** | about 130 minutes (lesson 50, playground 35, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU. The shop data (1 MB) and the earthquake catalogue (0.6 MB) download in seconds, each with an offline fallback |
 
+## The picture
+
+![Bar chart of buyers per group of 20 website visits, peaking at 3, with the binomial distribution as red dots lying close to every bar.](images/binomial-meets-data.png)
+
+*Real shop visits, in groups of 20. One formula with a single estimated number describes them well.*
+
 ## Why it matters
 
 Most data in business and science is **counts**: purchases, clicks, defects, calls, goals, earthquakes, correct predictions. Four named distributions describe most of them, and each comes with ready-made answers: its mean, its spread, and the chance of any outcome.

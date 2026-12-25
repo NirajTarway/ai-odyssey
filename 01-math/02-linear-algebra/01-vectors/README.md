@@ -18,6 +18,12 @@
 | **Time** | about 130 minutes (lesson 45, playground 40, exercises 45) |
 | **Compute** | any laptop or free Google Colab, no GPU. The penguins data downloads in a second, with an offline fallback; the challenge's wine data ships with scikit-learn |
 
+## The picture
+
+![Vectors v = (3, 2) and w = (−1, 2) drawn from the origin, and v − w drawn as an arrow from the tip of w to the tip of v.](images/subtracting-vectors.png)
+
+*The difference v − w is the arrow that leads from w to v. Distances between data points start here.*
+
 ## Why it matters
 
 Machine learning works on lists of numbers: a row of a table, the pixels of an image, the meaning of a word (an embedding), the weights of a model. Linear algebra is the maths of those lists. Vectors are its first building block: once each penguin, house or customer is a vector, comparing them, averaging them and moving between them become simple arithmetic.

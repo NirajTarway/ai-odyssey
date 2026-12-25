@@ -19,6 +19,12 @@
 | **Compute** | any computer, or Colab (the download is about 8 MB) |
 | **Data** | [Beijing Multi-Site Air Quality](https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality): hourly pollutants and weather at 12 stations, March 2013 to February 2017, 420,768 rows (CC BY 4.0; a simulated stand-in offline). The exercises use a data set of your choice; the worked example uses New York taxi trips (seaborn's `taxis`, 6,433 trips in March 2019) |
 
+## The picture
+
+![One-page report titled "Beijing's summers got cleaner; its winters didn't": summer PM2.5 falls to 57 and winter PM2.5 is back at 105 in 2016-17, with three key points below.](images/beijing-report.png)
+
+*Four years of hourly measurements from 12 stations, on one page that a busy reader understands.*
+
 ## Why it matters
 
 Each earlier lesson practised one step. Real work strings them together, and the hard part is the joins: something you flag while cleaning can change, three steps later, what you're allowed to claim. A finding isn't finished until it has been checked and written down for someone who wasn't there.
