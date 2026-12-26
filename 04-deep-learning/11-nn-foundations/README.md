@@ -18,7 +18,7 @@ From one artificial neuron to deep networks that you train yourself, first by ha
 | 04 | [Activation functions and loss functions](04-activation-functions-loss-functions/) | ready |
 | 05 | [PyTorch basics](05-pytorch-basics/) | ready |
 | 06 | [The training loop, optimizers and learning-rate schedules](06-training-loop-optimizers/) | ready |
-| 07 | [Regularization: dropout, weight decay, batch norm, early stopping](07-regularization/) | planned |
+| 07 | [Regularization: dropout, weight decay, batch norm, early stopping](07-regularization/) | ready |
 | 08 | [Debugging and monitoring training](08-debugging-monitoring-training/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

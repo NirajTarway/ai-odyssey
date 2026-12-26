@@ -1,6 +1,6 @@
 # Glossary
 
-253 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+258 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -35,6 +35,7 @@
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
 | **batch** | A small group of examples that is processed in one step. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
+| **batch normalisation** | A layer that standardises each neuron's output over the batch; makes deep networks easier to train. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **Bayes' theorem** | The rule for updating a probability with evidence: posterior ∝ likelihood × prior. | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **Bernoulli distribution** | One trial with two outcomes, such as a single coin flip. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **beta distribution** | A distribution over values between 0 and 1, often used for an unknown probability. | [M01-15](../01-math/01-statistics/15-more-distributions/) |
@@ -99,6 +100,7 @@
 | **differential privacy** | Adding noise so that an answer looks nearly the same with and without any one person; epsilon sets how much. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
+| **dropout** | Switching off random neurons in each training step, so that no neuron relies on a single partner. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 
 ## E
 
@@ -259,6 +261,7 @@
 | **p-value** | The probability of data at least this extreme if the null hypothesis were true. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **partial dependence** | How the average prediction changes when one feature is varied and everything else stays the same. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
+| **patience** | In early stopping: the number of rounds without improvement that you accept before you stop. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
 | **perceptron** | A neuron with a hard step that learns only from its mistakes (Rosenblatt, 1958). | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
@@ -336,6 +339,7 @@
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
+| **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **trustworthiness** | A score from 0 to 1: are neighbours on a map real neighbours in the original data? | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **type I and type II errors** | A false alarm, and a missed real effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 
@@ -363,6 +367,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **warm-up** | A short phase at the start of a training in which the learning rate rises. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
+| **weight decay** | Shrinking all weights by a tiny percentage in each training step. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
 
 ## X
