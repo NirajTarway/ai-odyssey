@@ -1,6 +1,6 @@
 # Glossary
 
-228 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+234 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -122,6 +122,7 @@
 | **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
 | **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **forward pass** | Computing the output of a network from its input, layer by layer. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 
 ## G
 
@@ -140,6 +141,7 @@
 |---|---|---|
 | **HDBSCAN** | A form of DBSCAN that copes with groups of different density. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
+| **hidden layer** | A layer between the input and the output; it gives the data new coordinates. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
@@ -215,6 +217,7 @@
 | **monotonic constraint** | A rule that a prediction may only rise (or only fall) with a feature. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |
 | **multicollinearity** | Features so strongly related that their separate effects can't be told apart. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
+| **multilayer perceptron (MLP)** | A network of fully connected layers with a non-linear function between them. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 
 ## N
 
@@ -269,6 +272,7 @@
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **reweighing** | Training weights that remove the connection between a group and the label. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
@@ -305,6 +309,7 @@
 | **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **surrogate model** | A simple model that imitates the predictions of a complex one, to explain it. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
+| **symmetry problem** | Neurons that start with equal weights stay equal; random starting weights prevent it. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 
 ## T
 
@@ -325,6 +330,7 @@
 | **UMAP** | A fast method for maps that keep neighbourhoods; it can also place new points. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **underfitting** | A model too simple to capture the pattern, even in its training data. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
 | **undersampling** | Dropping most cases of the common class from the training data. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
+| **universal approximation theorem** | A network with one hidden layer can come as close as you like to any continuous function on a limited range, if it has enough neurons. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **unsupervised learning** | Finding structure in data that has no labels. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 
 ## V
