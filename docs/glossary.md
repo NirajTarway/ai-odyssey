@@ -1,6 +1,6 @@
 # Glossary
 
-206 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+212 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -23,6 +23,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **background data** | The ordinary rows that a SHAP explanation compares a prediction with. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
@@ -65,6 +66,7 @@
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
 | **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
 | **cosine similarity** | How closely two vectors point the same way, whatever their lengths. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
+| **counterfactual explanation** | The smallest change of the input that would change the decision. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **covariance** | How two variables move together, in the product of their units. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
 | **cross-entropy** | The average surprise when you expect one distribution and get another. The usual loss for classifiers. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **cross-validation** | Training and testing on several different splits, then averaging the scores. | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
@@ -139,6 +141,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **ICE curve** | How the prediction for one row changes while one feature moves over its range. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **imbalanced data** | Data in which one class is much rarer than the others, such as fraud among payments. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **implicit feedback** | Behaviour such as views, clicks or purchases, as opposed to explicit ratings. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
@@ -230,6 +233,7 @@
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **permutation importance** | How much worse a model gets when one column is shuffled. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **perplexity** | The effective number of neighbours of a point in t-SNE; 2 to the power of the entropy. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
 | **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
@@ -265,6 +269,7 @@
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **silhouette** | A score from -1 to 1 for how much closer a point is to its own cluster than to the next one. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
@@ -284,6 +289,7 @@
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| **surrogate model** | A simple model that imitates the predictions of a complex one, to explain it. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 
 ## T
 
