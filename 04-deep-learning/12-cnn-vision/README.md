@@ -14,7 +14,7 @@ How computers see: images as numbers, convolutions, and networks that recognise 
 |---|---|---|
 | 01 | [Images as tensors](01-images-tensors/) | ready |
 | 02 | [Convolutions](02-convolutions/) | ready |
-| 03 | [CNN architectures: LeNet to ResNet](03-cnn-architectures-lenet-resnet/) | planned |
+| 03 | [CNN architectures: LeNet to ResNet](03-cnn-architectures-lenet-resnet/) | ready |
 | 04 | [Data augmentation](04-data-augmentation/) | planned |
 | 05 | [Transfer learning with pretrained models](05-transfer-learning-pretrained-models/) | planned |
 | 06 | [Object detection and segmentation (overview)](06-object-detection-segmentation/) | planned |
