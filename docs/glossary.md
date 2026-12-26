@@ -1,6 +1,6 @@
 # Glossary
 
-187 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+197 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -16,12 +16,14 @@
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
+| **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 
 ## B
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
@@ -73,9 +75,11 @@
 | **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **differencing** | Replacing the values of a series by their changes, to remove a trend. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 
@@ -94,6 +98,7 @@
 | **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **expected value** | The long-run average of a random variable. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **exponential distribution** | The waiting time between events that happen at a constant random rate. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
+| **exponential smoothing** | Forecasting with running averages in which old values fade away. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 
 ## F
 
@@ -122,6 +127,7 @@
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
 ## I
@@ -158,6 +164,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **lag feature** | A past value of a series used as a column of the feature table; it must be at least as old as the horizon. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
@@ -247,6 +254,8 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
+| **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **silhouette** | A score from -1 to 1 for how much closer a point is to its own cluster than to the next one. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
@@ -260,6 +269,7 @@
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **standard error** | The standard deviation of an estimate across repeated samples. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |
+| **stationary** | Said of a series whose mean, spread and memory don't change over time. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
