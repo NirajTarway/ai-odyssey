@@ -1,6 +1,6 @@
 # Glossary
 
-258 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+262 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -89,6 +89,7 @@
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
 | **DataLoader** | The part of PyTorch that shuffles examples and packs them into batches. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **dead neuron** | A ReLU neuron that gives 0 for every example and therefore no longer learns. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
@@ -144,7 +145,9 @@
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **gradient check** | Comparing computed slopes with the change of the loss after tiny nudges. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
+| **gradient clipping** | Shortening all slopes by the same factor if their norm is above a limit. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
+| **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 
 ## H
 
@@ -337,6 +340,7 @@
 | **t-test** | A test for a difference between means when the spread is estimated from the data. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
+| **TensorBoard** | A tool that stores and draws the numbers logged during trainings. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |

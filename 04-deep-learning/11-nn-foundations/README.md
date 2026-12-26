@@ -6,7 +6,7 @@ From one artificial neuron to deep networks that you train yourself, first by ha
 
 **Before you start:** M08 and M03.
 
-**Slides:** [the module in pictures](../../slides/M11-nn-foundations.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M11-nn-foundations.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -19,6 +19,6 @@ From one artificial neuron to deep networks that you train yourself, first by ha
 | 05 | [PyTorch basics](05-pytorch-basics/) | ready |
 | 06 | [The training loop, optimizers and learning-rate schedules](06-training-loop-optimizers/) | ready |
 | 07 | [Regularization: dropout, weight decay, batch norm, early stopping](07-regularization/) | ready |
-| 08 | [Debugging and monitoring training](08-debugging-monitoring-training/) | planned |
+| 08 | [Debugging and monitoring training](08-debugging-monitoring-training/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

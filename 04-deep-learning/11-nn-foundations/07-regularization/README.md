@@ -57,15 +57,15 @@ Regularization makes learning by heart hard:
 
 | Method | After 40 rounds | In the best round |
 |---|---|---|
-| nothing | 67% | 81% |
-| weight decay | 75% | 80% |
-| batch norm | 63% | 80% |
-| dropout 0.5 | 80% | 82% |
-| dropout 0.5 + weight decay | 79% | 81% |
+| nothing | 66% | 81% |
+| weight decay | 75% | 81% |
+| batch norm | 64% | 80% |
+| dropout 0.5 | 80% | 81% |
+| dropout 0.5 + weight decay | 80% | 82% |
 
-With the right labels, the plain network reaches 84%. With all 50,000 pictures, 88 to 89%.
+(Your numbers can differ by a point or two.) With the right labels, the plain network reaches 84%. With all 50,000 pictures, 88 to 89%.
 
-![Left: validation accuracy over 40 rounds for seven methods. The curves without dropout rise to 80% and then fall to 63 to 75%; the curves with dropout stay near 80%. Right: bars for the last and the best round of each method; the best rounds are all close to 80%.](images/who-forgets-the-mistakes.png)
+![Left: validation accuracy over 40 rounds for seven methods. The curves without dropout rise to 80% and then fall to 64 to 75%; the curves with dropout end between 77 and 80%. Right: bars for the last and the best round of each method; the best rounds are all close to 80%.](images/who-forgets-the-mistakes.png)
 
 *Dropout holds its level, the others learn the mistakes. Early stopping rescues nearly everyone.*
 
