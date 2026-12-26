@@ -1,6 +1,6 @@
 # Glossary
 
-219 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+222 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -17,6 +17,7 @@
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **automation bias** | Trusting a machine's answer more than one's own judgement. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 
 ## B
@@ -139,6 +140,7 @@
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **human oversight** | A person with the time, the knowledge and the right to overrule a model. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
 ## I
@@ -205,6 +207,7 @@
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **model card** | One or two pages on what a model is for, how it was tested, by group, and what it must not be used for. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **monotonic constraint** | A rule that a prediction may only rise (or only fall) with a feature. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |
 | **multicollinearity** | Features so strongly related that their separate effects can't be told apart. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |

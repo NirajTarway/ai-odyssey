@@ -6,7 +6,7 @@ Machine learning on real problems, and what it does to people: time series, reco
 
 **Before you start:** M08.
 
-**Slides:** [the module in pictures](../../slides/M10-applied-ml.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M10-applied-ml.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -16,6 +16,6 @@ Machine learning on real problems, and what it does to people: time series, reco
 | 02 | [Recommender systems](02-recommender-systems/) | ready |
 | 03 | [Model interpretability](03-model-interpretability/) | ready |
 | 04 | [Ethics in data science: bias, fairness and privacy](04-bias-fairness-privacy/) | ready |
-| 05 | [Ethics case studies](05-ethics-case-studies/) | planned |
+| 05 | [Ethics case studies](05-ethics-case-studies/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

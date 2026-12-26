@@ -137,4 +137,5 @@ flowchart TD
 | Which items to show to whom | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | Why a model predicts what it predicts | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | Whether a model treats groups fairly | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
+| Whether to build or launch a model at all | [M10-05: the checklist](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
