@@ -1,6 +1,6 @@
 # Glossary
 
-212 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+219 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -81,10 +81,12 @@
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **demographic parity** | A fairness rule: every group gets a yes equally often. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
 | **differencing** | Replacing the values of a series by their changes, to remove a trend. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **differential privacy** | Adding noise so that an answer looks nearly the same with and without any one person; epsilon sets how much. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 
@@ -101,6 +103,8 @@
 | **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **epoch** | One pass through all the training data. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
+| **equal opportunity** | A fairness rule: those who deserve a yes have the same chance in every group (equal true positive rates). | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
+| **equalized odds** | A fairness rule: equal true positive and equal false positive rates in every group. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **expected value** | The long-run average of a random variable. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **exponential distribution** | The waiting time between events that happen at a constant random rate. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
@@ -163,6 +167,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **k-anonymity** | Everybody in a table shares their identifying facts with at least k - 1 others. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **k-means** | Clustering by repeating two steps: join the nearest centre, move each centre to the mean of its points. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **k-nearest neighbours (kNN)** | Predicts by copying the most similar training rows. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
 | **kernel** | A function that gives the dot product of two points in a lifted space without lifting them; it acts as a measure of similarity. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
@@ -242,6 +247,7 @@
 | **precision at k** | The share of real cases among the k with the highest scores. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **precision@k** | The share of the first k suggestions that were hits. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
+| **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
 ## R
@@ -257,6 +263,7 @@
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **reweighing** | Training weights that remove the connection between a group and the label. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **ridge** | Linear regression with a penalty that shrinks every coefficient. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **RMSE** | Root mean squared error: like MAE, but big errors count for more. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **ROC AUC** | The probability that a random positive is scored above a random negative. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
