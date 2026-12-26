@@ -1,6 +1,6 @@
 # Glossary
 
-290 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+298 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -54,6 +54,7 @@
 | **BIC** | Bayesian information criterion: a model's lack of fit plus a fine for each number it learned; lower is better. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
+| **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
 | **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
 
@@ -112,6 +113,7 @@
 | **depthwise convolution** | Each channel gets its own kernel; the channels are mixed afterwards by a 1 x 1 convolution. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **Dice score** | The overlap of two areas: twice the shared area divided by the sum of both areas. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **differencing** | Replacing the values of a series by their changes, to remove a trend. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **differential privacy** | Adding noise so that an answer looks nearly the same with and without any one person; epsilon sets how much. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
@@ -196,7 +198,9 @@
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
 | **inertia** | In k-means, the sum of squared distances from all points to their cluster centres. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| **instance segmentation** | Finding a separate shape for each single object in a picture. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
+| **intersection over union (IoU)** | The overlap of two boxes or areas: the shared area divided by the area covered by both. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **Isolation Forest** | Anomaly detection by random cuts: strange points are alone after few cuts. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 
@@ -252,6 +256,7 @@
 | **matrix factorization** | Describing each person and each item by a few numbers whose dot product predicts the rating. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **max pooling** | Keeping only the largest number of each block of a feature map. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **mean average precision (mAP)** | The grade of a detector: the area under the precision-recall curve, averaged over all kinds (and often over several IoU levels). | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **MixUp** | Laying two pictures over each other and mixing their labels in the same proportion. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
@@ -266,6 +271,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **non-maximum suppression (NMS)** | Keeping the best of many overlapping boxes and removing its duplicates. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **normal distribution** | The symmetric bell curve, set by a mean and a standard deviation. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
 | **novelty detection** | Checking new cases against a clean sample of normal ones. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
@@ -275,6 +281,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **object detection** | Finding the objects in a picture: a box and a kind for each of them. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
@@ -337,6 +344,7 @@
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **shortcut (skip connection)** | The way of the input around some layers; it's added at the end. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |

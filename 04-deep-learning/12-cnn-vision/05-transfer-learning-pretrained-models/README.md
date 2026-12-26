@@ -19,6 +19,12 @@
 | **Compute** | better with a graphics card (free in Colab: T4). It also runs without one, only slower |
 | **Data** | 261 photos of bean leaves from Uganda, by the [AI Lab of Makerere University](https://github.com/AI-Lab-Makerere/ibean/) (MIT licence) |
 
+## The picture
+
+![Four curves over six rounds of training with 133 photos: fine-tuned ends at 90%, new head only at about 80%, from zero at 73%, and too large steps below 40%.](images/four-ways-to-train.png)
+
+*133 photos of leaves, the same architecture. The start and the size of the steps make the difference.*
+
 ## Why it matters
 
 In practice, nobody has a million labelled photos. You have some hundred. Transfer learning makes that enough. Nearly every image project at work starts this way, from X-rays to scratches on car doors.
@@ -40,10 +46,6 @@ A network trained on ImageNet is the biologist. **Feature extraction** means: yo
 | fine-tuning | the body learns as well, with a small learning rate |
 | freezing | `weight.requires_grad = False` |
 | layer-wise learning rates | the earlier the layer, the smaller its steps |
-
-![Four curves over six rounds of training with 133 photos: fine-tuned ends at 90%, new head only at about 80%, from zero at 73%, and too large steps below 40%.](images/four-ways-to-train.png)
-
-*133 photos of leaves, the same architecture. The start and the size of the steps make the difference.*
 
 ## Results
 
