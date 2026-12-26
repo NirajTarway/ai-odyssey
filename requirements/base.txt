@@ -18,6 +18,7 @@ optuna
 imbalanced-learn
 umap-learn
 mlxtend
+networkx
 fairlearn
 duckdb
 openpyxl

@@ -6,7 +6,7 @@ Finding structure when nobody has labelled the data: clusters, compressed views,
 
 **Before you start:** M08.
 
-**Slides:** [the module in pictures](../../slides/M09-unsupervised.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M09-unsupervised.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -17,6 +17,6 @@ Finding structure when nobody has labelled the data: clusters, compressed views,
 | 03 | [Gaussian mixture models](03-gaussian-mixture-models/) | ready |
 | 04 | [PCA, t-SNE and UMAP](04-pca-t-sne-umap/) | ready |
 | 05 | [Anomaly detection](05-anomaly-detection/) | ready |
-| 06 | [Association rules and market-basket analysis](06-association-rules-market-basket/) | planned |
+| 06 | [Association rules and market-basket analysis](06-association-rules-market-basket/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

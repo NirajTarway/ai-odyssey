@@ -13,6 +13,6 @@ One deck per module: for every lesson, one figure from its notebook and the poin
 | M06 Feature Engineering | [PDF](M06-feature-engineering.pdf) |
 | M07 ML Foundations | [PDF](M07-ml-foundations.pdf) |
 | M08 Supervised Learning | [PDF](M08-supervised.pdf) |
-| M09 Unsupervised Learning (the lessons so far) | [PDF](M09-unsupervised.pdf) |
+| M09 Unsupervised Learning | [PDF](M09-unsupervised.pdf) |
 
 The slides are generated from the lessons. Like all written content here, they're licensed under [CC BY 4.0](../LICENSE-CONTENT.md): use and adapt them, with credit.

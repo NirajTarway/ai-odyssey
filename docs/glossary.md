@@ -1,6 +1,6 @@
 # Glossary
 
-181 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+187 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -14,6 +14,8 @@
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
+| **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 
 ## B
@@ -48,6 +50,7 @@
 | **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
+| **confidence (of a rule)** | Of the baskets with A, the share that also contain B. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **confidence interval** | A range made by a method that captures the true value in, say, 95% of repeated samples. | [M01-22](../01-math/01-statistics/22-confidence-intervals/) |
 | **conformal prediction** | Using errors on held-out data to decide how wide a prediction range must be to cover, say, 80% of the cases. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **confounder** | A third variable that influences both of the others and distorts the link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
@@ -159,6 +162,7 @@
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
+| **lift** | How many times as often as usual B is bought when A is in the basket; mixed basket sizes push it above 1 by chance. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **linkage** | The rule for the distance between two groups: closest pair, farthest pair, average, or Ward. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
@@ -173,6 +177,7 @@
 | **MAE** | Mean absolute error: the average size of the errors. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **margin** | The width of the empty street between two classes that an SVM makes as large as possible. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **marginal distribution** | The distribution of one variable alone, with the others summed out. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
+| **market-basket analysis** | Finding out which products are bought together. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
 | **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
@@ -258,6 +263,7 @@
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 
 ## T
