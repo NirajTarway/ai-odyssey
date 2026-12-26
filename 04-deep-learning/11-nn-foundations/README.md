@@ -10,7 +10,7 @@ From one artificial neuron to deep networks that you train yourself, first by ha
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [The neuron and the perceptron](01-neuron-perceptron/) | planned |
+| 01 | [The neuron and the perceptron](01-neuron-perceptron/) | ready |
 | 02 | [A multilayer perceptron from scratch](02-multilayer-perceptron-scratch/) | planned |
 | 03 | [Backpropagation step by step](03-backpropagation-step-by-step/) | planned |
 | 04 | [Activation functions and loss functions](04-activation-functions-loss-functions/) | planned |

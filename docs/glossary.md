@@ -1,20 +1,22 @@
 # Glossary
 
-222 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+228 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
 ## A
 
 | Term | Meaning | Lesson |
 |---|---|---|
 | **accuracy** | The share of predictions that are right. Misleading when one class is much more common. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **activation function** | The last step of a neuron: it turns the weighted sum into the output, for example a hard step or a smooth curve. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
+| **artificial neuron** | A weighted sum of the inputs plus a bias, followed by an activation function. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **automation bias** | Trusting a machine's answer more than one's own judgement. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
@@ -32,6 +34,7 @@
 | **Bayes' theorem** | The rule for updating a probability with evidence: posterior ∝ likelihood × prior. | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **Bernoulli distribution** | One trial with two outcomes, such as a single coin flip. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **beta distribution** | A distribution over values between 0 and 1, often used for an unknown probability. | [M01-15](../01-math/01-statistics/15-more-distributions/) |
+| **bias (of a neuron)** | The number added to the weighted sum; it shifts the decision line. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **bias (of an estimator)** | How far an estimate is from the truth on average over many samples. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **bias-variance trade-off** | Simple models miss patterns (bias); flexible ones chase noise (variance). Good models balance the two. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
 | **BIC** | Bayesian information criterion: a model's lack of fit plus a fine for each number it learned; lower is better. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -187,6 +190,7 @@
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
 | **lift** | How many times as often as usual B is bought when A is in the basket; mixed basket sizes push it above 1 by chance. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **linearly separable** | Two classes that a straight line (or a flat surface) can separate without a mistake. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **linkage** | The rule for the distance between two groups: closest pair, farthest pair, average, or Ward. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
@@ -241,6 +245,7 @@
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **perceptron** | A neuron with a hard step that learns only from its mistakes (Rosenblatt, 1958). | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **permutation importance** | How much worse a model gets when one column is shuffled. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **perplexity** | The effective number of neighbours of a point in t-SNE; 2 to the power of the entropy. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
@@ -334,6 +339,12 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
+
+## X
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **XOR** | "One or the other, but not both": the simplest rule that a single neuron can't learn. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 
 ## Z
 
