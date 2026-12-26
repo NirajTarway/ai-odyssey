@@ -1,6 +1,6 @@
 # Glossary
 
-280 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+284 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -91,11 +91,13 @@
 | **cross-entropy** | The average surprise when you expect one distribution and get another. The usual loss for classifiers. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **cross-validation** | Training and testing on several different splits, then averaging the scores. | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
 | **curse of dimensionality** | With many features, data becomes sparse and every point is far from every other. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
+| **CutMix** | Pasting a piece of one picture into another and mixing the labels by area. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 
 ## D
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **data augmentation** | Random changes of the training data that keep the label true, such as flips and shifts. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
 | **data type (uint8, float32)** | How a number is stored: uint8 holds whole numbers from 0 to 255, float32 holds decimal numbers. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **DataLoader** | The part of PyTorch that shuffles examples and packs them into batches. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
@@ -248,6 +250,7 @@
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **MixUp** | Laying two pictures over each other and mixing their labels in the same proportion. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 | **model card** | One or two pages on what a model is for, how it was tested, by group, and what it must not be used for. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **monotonic constraint** | A rule that a prediction may only rise (or only fall) with a feature. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |
@@ -364,6 +367,7 @@
 | **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TensorBoard** | A tool that stores and draws the numbers logged during trainings. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
+| **test-time augmentation** | Averaging a model's answers for several versions of the same picture. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
