@@ -126,4 +126,5 @@ flowchart TD
 | A model people can read | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | Random forest | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | Gradient boosting | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
+| Rare classes: fraud, disease, failures | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |

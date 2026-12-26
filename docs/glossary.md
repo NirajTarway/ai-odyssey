@@ -1,6 +1,6 @@
 # Glossary
 
-147 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+152 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -40,6 +40,7 @@
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
 | **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
@@ -110,6 +111,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **imbalanced data** | Data in which one class is much rarer than the others, such as fraud among payments. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
@@ -177,6 +179,7 @@
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
 | **overfitting** | Learning the noise in the training data, so new data is predicted badly. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **oversampling** | Repeating (or inventing) rare cases in the training data to balance the classes. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 
 ## P
 
@@ -220,6 +223,7 @@
 | **singular value decomposition (SVD)** | Writing any matrix as a rotation, a stretch and another rotation. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
 | **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **SMOTE** | Inventing new rare cases on the lines between a rare case and its nearest rare neighbours. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **stacking** | Training a small model on the out-of-fold predictions of several others to combine them. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
@@ -245,6 +249,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **underfitting** | A model too simple to capture the pattern, even in its training data. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **undersampling** | Dropping most cases of the common class from the training data. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **unsupervised learning** | Finding structure in data that has no labels. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 
 ## V
