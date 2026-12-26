@@ -1,6 +1,6 @@
 # Glossary
 
-266 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+273 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -76,6 +76,7 @@
 | **content-based filtering** | Recommending items whose description resembles what a person liked before. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **contextual anomaly** | An ordinary value at the wrong time or place, such as empty streets at noon. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
+| **convolution** | Sliding a small table of weights over a picture; at each place, multiply and add up. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
 | **cosine similarity** | How closely two vectors point the same way, whatever their lengths. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **counterfactual explanation** | The smallest change of the input that would change the decision. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
@@ -134,6 +135,7 @@
 | **F1 score** | The harmonic mean of precision and recall. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
 | **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **feature map** | The result of one kernel: how strongly its pattern is present at each place. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **forward pass** | Computing the output of a network from its input, layer by layer. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 
@@ -197,6 +199,7 @@
 | **k-means** | Clustering by repeating two steps: join the nearest centre, move each centre to the mean of its points. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **k-nearest neighbours (kNN)** | Predicts by copying the most similar training rows. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
 | **kernel** | A function that gives the dot product of two points in a lifted space without lifting them; it acts as a measure of similarity. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| **kernel (filter)** | The small table of weights that a convolution slides over a picture. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **KL divergence** | The extra surprise from using the wrong distribution. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **kurtosis** | How heavy the tails are: how prone the data is to extreme values. | [M01-05](../01-math/01-statistics/05-kurtosis/) |
 
@@ -231,6 +234,7 @@
 | **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
 | **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
 | **matrix factorization** | Describing each person and each item by a few numbers whose dot product predicts the rating. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **max pooling** | Keeping only the largest number of each block of a feature map. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
@@ -265,6 +269,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **p-value** | The probability of data at least this extreme if the null hypothesis were true. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **padding** | A frame of zeros around a picture, so that the window can start at the border. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **partial dependence** | How the average prediction changes when one feature is varied and everything else stays the same. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **patience** | In early stopping: the number of rounds without improvement that you accept before you stop. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
@@ -294,6 +299,7 @@
 | **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
@@ -330,6 +336,7 @@
 | **stationary** | Said of a series whose mean, spread and memory don't change over time. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
+| **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
