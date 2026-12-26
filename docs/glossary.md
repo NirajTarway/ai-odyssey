@@ -1,6 +1,6 @@
 # Glossary
 
-284 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+290 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -36,6 +36,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **backbone (body)** | All layers of a network that turn the input into a description; the head turns it into an answer. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **background data** | The ordinary rows that a SHAP explanation compares a prediction with. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **backpropagation** | The chain rule applied from the loss back to the inputs, visiting each step once; it gives all slopes for about the price of a few forward passes. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
@@ -145,9 +146,12 @@
 | **F1 score** | The harmonic mean of precision and recall. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
 | **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **feature extraction (deep learning)** | Using a frozen pretrained network to describe the data, and training only a new head. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **feature map** | The result of one kernel: how strongly its pattern is present at each place. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **fine-tuning** | Training a pretrained network further on your own data, with small steps. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **forward pass** | Computing the output of a network from its input, layer by layer. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **freezing** | Excluding weights from the training, in PyTorch with requires_grad = False. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 
 ## G
 
@@ -298,6 +302,7 @@
 | **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **precision at k** | The share of real cases among the k with the highest scores. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **precision@k** | The share of the first k suggestions that were hits. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **pretrained network** | A network whose weights were already trained, usually on a large public dataset. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
 | **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
@@ -371,6 +376,7 @@
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
+| **transfer learning** | Using a model trained on one task as the starting point for another one. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **trustworthiness** | A score from 0 to 1: are neighbours on a map real neighbours in the original data? | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **type I and type II errors** | A false alarm, and a missed real effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 

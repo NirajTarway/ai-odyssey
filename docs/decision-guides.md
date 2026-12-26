@@ -138,4 +138,5 @@ flowchart TD
 | Why a model predicts what it predicts | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | Whether a model treats groups fairly | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | Whether to build or launch a model at all | [M10-05: the checklist](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
+| Photos, with few labels | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/): a pretrained network |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
