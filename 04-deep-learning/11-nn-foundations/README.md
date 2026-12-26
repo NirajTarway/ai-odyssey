@@ -16,7 +16,7 @@ From one artificial neuron to deep networks that you train yourself, first by ha
 | 02 | [A multilayer perceptron from scratch](02-multilayer-perceptron-scratch/) | ready |
 | 03 | [Backpropagation step by step](03-backpropagation-step-by-step/) | ready |
 | 04 | [Activation functions and loss functions](04-activation-functions-loss-functions/) | ready |
-| 05 | [PyTorch basics](05-pytorch-basics/) | planned |
+| 05 | [PyTorch basics](05-pytorch-basics/) | ready |
 | 06 | [The training loop, optimizers and learning-rate schedules](06-training-loop-optimizers/) | planned |
 | 07 | [Regularization: dropout, weight decay, batch norm, early stopping](07-regularization/) | planned |
 | 08 | [Debugging and monitoring training](08-debugging-monitoring-training/) | planned |

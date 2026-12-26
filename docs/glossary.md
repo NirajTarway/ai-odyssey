@@ -1,6 +1,6 @@
 # Glossary
 
-244 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+248 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -33,6 +33,7 @@
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
+| **batch** | A small group of examples that is processed in one step. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **Bayes' theorem** | The rule for updating a probability with evidence: posterior ∝ likelihood × prior. | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **Bernoulli distribution** | One trial with two outcomes, such as a single coin flip. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **beta distribution** | A distribution over values between 0 and 1, often used for an unknown probability. | [M01-15](../01-math/01-statistics/15-more-distributions/) |
@@ -84,6 +85,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
+| **DataLoader** | The part of PyTorch that shuffles examples and packs them into batches. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
@@ -311,6 +313,7 @@
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **standard error** | The standard deviation of an estimate across repeated samples. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |
+| **state_dict** | A dictionary with all weights of a PyTorch network, used for saving and loading. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **stationary** | Said of a series whose mean, spread and memory don't change over time. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
@@ -327,6 +330,7 @@
 | **t-SNE** | A method that draws a flat map in which neighbours stay neighbours; sizes and distances of groups mean little. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **t-test** | A test for a difference between means when the spread is estimated from the data. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **trustworthiness** | A score from 0 to 1: are neighbours on a map real neighbours in the original data? | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
