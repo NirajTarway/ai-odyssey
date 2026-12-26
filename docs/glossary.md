@@ -1,6 +1,6 @@
 # Glossary
 
-262 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+266 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -13,6 +13,7 @@
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **AdamW** | Adam with a weight decay that is separate from the slopes; the usual optimizer for transformers. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
+| **aliasing** | Jagged lines and false patterns that appear if a picture is shrunk without averaging. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
@@ -56,6 +57,7 @@
 | **categorical data** | Data that says which group something belongs to. | [M01-01](../01-math/01-statistics/01-types-of-data/) |
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
+| **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **clustering** | Finding groups of similar cases in data without labels. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
@@ -87,6 +89,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
+| **data type (uint8, float32)** | How a number is stored: uint8 holds whole numbers from 0 to 255, float32 holds decimal numbers. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **DataLoader** | The part of PyTorch that shuffles examples and packs them into batches. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **dead neuron** | A ReLU neuron that gives 0 for every example and therefore no longer learns. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
@@ -271,6 +274,7 @@
 | **permutation importance** | How much worse a model gets when one column is shuffled. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **perplexity** | The effective number of neighbours of a point in t-SNE; 2 to the power of the entropy. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
+| **pixel** | One point of a digital picture; it holds one number per channel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |

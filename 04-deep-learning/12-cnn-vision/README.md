@@ -10,7 +10,7 @@ How computers see: images as numbers, convolutions, and networks that recognise 
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Images as tensors](01-images-tensors/) | planned |
+| 01 | [Images as tensors](01-images-tensors/) | ready |
 | 02 | [Convolutions](02-convolutions/) | planned |
 | 03 | [CNN architectures: LeNet to ResNet](03-cnn-architectures-lenet-resnet/) | planned |
 | 04 | [Data augmentation](04-data-augmentation/) | planned |
