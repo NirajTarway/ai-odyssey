@@ -1,6 +1,6 @@
 # Glossary
 
-304 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+308 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -40,6 +40,7 @@
 | **backbone (body)** | All layers of a network that turn the input into a description; the head turns it into an answer. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **background data** | The ordinary rows that a SHAP explanation compares a prediction with. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **backpropagation** | The chain rule applied from the loss back to the inputs, visiting each step once; it gives all slopes for about the price of a few forward passes. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
+| **backpropagation through time** | Backpropagation through all steps of a recurrent network, from the last to the first. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
@@ -181,6 +182,7 @@
 | **He initialisation** | Random starting weights with the variance 2 / number of inputs, made for ReLU. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
 | **hidden layer** | A layer between the input and the output; it gives the data new coordinates. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **hidden state** | The numbers that a recurrent network carries from step to step: its memory. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **hook** | A function that PyTorch calls whenever a layer has finished its calculation. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
@@ -298,6 +300,7 @@
 |---|---|---|
 | **p-value** | The probability of data at least this extreme if the null hypothesis were true. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **padding** | A frame of zeros around a picture, so that the window can start at the border. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **padding (sequences)** | Filling up short sequences, so that all of them fit into one table. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **partial dependence** | How the average prediction changes when one feature is varied and everything else stays the same. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **patience** | In early stopping: the number of rounds without improvement that you accept before you stop. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
@@ -329,6 +332,7 @@
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **recurrent neural network (RNN)** | A network that reads a sequence step by step and carries a memory from one step to the next. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |

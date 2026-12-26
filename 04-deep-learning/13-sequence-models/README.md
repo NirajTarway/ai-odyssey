@@ -10,7 +10,7 @@ Models for text, sound and time, from recurrent networks to attention and the tr
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Sequential data and recurrent neural networks](01-rnns/) | planned |
+| 01 | [Sequential data and recurrent neural networks](01-rnns/) | ready |
 | 02 | [LSTM and GRU](02-lstm-gru/) | planned |
 | 03 | [Word embeddings: Word2Vec and GloVe](03-word-embeddings/) | planned |
 | 04 | [Attention](04-attention/) | planned |
