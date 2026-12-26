@@ -16,7 +16,7 @@ Finding structure when nobody has labelled the data: clusters, compressed views,
 | 02 | [Hierarchical clustering and DBSCAN](02-hierarchical-clustering-dbscan/) | ready |
 | 03 | [Gaussian mixture models](03-gaussian-mixture-models/) | ready |
 | 04 | [PCA, t-SNE and UMAP](04-pca-t-sne-umap/) | ready |
-| 05 | [Anomaly detection](05-anomaly-detection/) | planned |
+| 05 | [Anomaly detection](05-anomaly-detection/) | ready |
 | 06 | [Association rules and market-basket analysis](06-association-rules-market-basket/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

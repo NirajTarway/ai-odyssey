@@ -1,6 +1,6 @@
 # Glossary
 
-173 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+181 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -12,6 +12,7 @@
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 
@@ -51,6 +52,8 @@
 | **conformal prediction** | Using errors on held-out data to decide how wide a prediction range must be to cover, say, 80% of the cases. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **confounder** | A third variable that influences both of the others and distorts the link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **confusion matrix** | The table of right and wrong predictions for each class. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **contamination** | The share of cases an anomaly detector should report; you choose it, the algorithm doesn't find it out. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
+| **contextual anomaly** | An ordinary value at the wrong time or place, such as empty streets at noon. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
 | **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
 | **cosine similarity** | How closely two vectors point the same way, whatever their lengths. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
@@ -129,6 +132,7 @@
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
 | **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+| **Isolation Forest** | Anomaly detection by random cuts: strange points are alone after few cuts. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 
 ## J
 
@@ -157,6 +161,7 @@
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **linkage** | The rule for the distance between two groups: closest pair, farthest pair, average, or Ward. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 
@@ -164,6 +169,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **MAD** | Median absolute deviation: the median distance from the median; a measure of spread that outliers hardly change. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **MAE** | Mean absolute error: the average size of the errors. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **margin** | The width of the empty street between two classes that an SVM makes as large as possible. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **marginal distribution** | The distribution of one variable alone, with the others summed out. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
@@ -183,6 +189,7 @@
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **normal distribution** | The symmetric bell curve, set by a mean and a standard deviation. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
+| **novelty detection** | Checking new cases against a clean sample of normal ones. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **null hypothesis (H₀)** | The "nothing is going on" claim that a test tries to reject. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 
 ## O
@@ -209,6 +216,7 @@
 | **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **precision at k** | The share of real cases among the k with the highest scores. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 

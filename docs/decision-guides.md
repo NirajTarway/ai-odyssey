@@ -131,4 +131,5 @@ flowchart TD
 | No labels: trees, crowds and noise | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | No labels: overlapping groups, with probabilities | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | Too many columns: compress or draw a map | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
+| Rare, strange cases without labels | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
