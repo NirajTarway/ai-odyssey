@@ -1,6 +1,6 @@
 # Glossary
 
-157 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+162 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -63,8 +63,10 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **data leakage** | Information in training that wouldn't be available at prediction time. It makes scores look too good. | [M06-04](../02-data-science/06-feature-engineering/04-scaling-and-data-leakage/) |
+| **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
@@ -105,7 +107,9 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **HDBSCAN** | A form of DBSCAN that copes with groups of different density. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
+| **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
@@ -147,6 +151,7 @@
 | **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
+| **linkage** | The rule for the distance between two groups: closest pair, farthest pair, average, or Ward. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 
