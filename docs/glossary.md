@@ -1,6 +1,6 @@
 # Glossary
 
-168 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+173 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -70,6 +70,7 @@
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 
 ## E
@@ -203,6 +204,7 @@
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **perplexity** | The effective number of neighbours of a point in t-SNE; 2 to the power of the entropy. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
 | **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
@@ -254,16 +256,19 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **t-SNE** | A method that draws a flat map in which neighbours stay neighbours; sizes and distances of groups mean little. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **t-test** | A test for a difference between means when the spread is estimated from the data. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
+| **trustworthiness** | A score from 0 to 1: are neighbours on a map real neighbours in the original data? | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **type I and type II errors** | A false alarm, and a missed real effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 
 ## U
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **UMAP** | A fast method for maps that keep neighbourhoods; it can also place new points. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **underfitting** | A model too simple to capture the pattern, even in its training data. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
 | **undersampling** | Dropping most cases of the common class from the training data. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **unsupervised learning** | Finding structure in data that has no labels. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
