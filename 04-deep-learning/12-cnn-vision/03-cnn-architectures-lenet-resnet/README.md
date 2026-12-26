@@ -47,10 +47,6 @@ That's the step from a plain deep network to a **residual network**: each block 
 | global average pooling | each feature map becomes one number: its average |
 | ImageNet | 1.2 million training photos in 1,000 classes, the classic test |
 
-![Two charts over five rounds of training. The network with 26 layers stays behind the one with 6 layers, on the training pictures and on the validation set. The same 26 layers with shortcuts are the best.](images/deeper-gets-worse.png)
-
-*Red and green have the same number of weights. The only difference is a plus sign.*
-
 ## Results from the lesson
 
 Which plan is best? Trained with 8,000 pictures for 6 rounds (guessing gives 10%):

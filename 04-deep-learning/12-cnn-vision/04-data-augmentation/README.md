@@ -46,10 +46,6 @@ A network with 2,000 fixed photos is in exactly this situation. Augmentation wal
 | CutMix | paste a piece of one picture into another, mix the labels by area |
 | test-time augmentation | average the answers for several versions of a picture |
 
-![Two charts over 30 rounds of training. Without augmentation the network gets 100% of the training pictures and about 59% of the validation pictures right. With augmentation it's about 78% and 63%, and the gap is much smaller.](images/the-gap-shrinks.png)
-
-*2,000 pictures, the same network, the same number of rounds. The grey gap is overfitting.*
-
 ## Results from the lesson
 
 Right answers on 2,000 new pictures of CIFAR-10 (small network, 30 rounds, average of two runs):

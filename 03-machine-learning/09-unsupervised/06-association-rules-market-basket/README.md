@@ -62,10 +62,6 @@ For a rule "if A, then B":
 | average confidence of the best rules: until August / from September | 56% / **53%** |
 | five suggestions contain the hidden product: best-sellers / rules | 3% / **22%** |
 
-![Histogram of the lift for all pairs of products. In the shuffled shop, the values gather around 3.3. In the real shop they spread more widely, with a long tail to the right.](images/chance-has-a-lift-of-three.png)
-
-*"A lift above 1 means a connection"? In this shop, a few giant baskets give a typical lift of 3.3 to products that have nothing to do with each other.*
-
 ![Network of products. Bags form one large island; teacups, alarm clocks, cake cases and others form small ones.](images/islands-of-products.png)
 
 *Rules with a confidence of at least 40%. Nobody told the algorithm which products belong to the same series.*

@@ -1,6 +1,6 @@
 # Glossary
 
-298 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+304 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -16,6 +16,7 @@
 |---|---|---|
 | **accuracy** | The share of predictions that are right. Misleading when one class is much more common. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **activation function** | The last step of a neuron: it turns the weighted sum into the output, for example a hard step or a smooth curve. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
+| **activation maximisation** | Changing a picture step by step until one channel of a network answers as strongly as possible. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **AdamW** | Adam with a weight decay that is separate from the slopes; the usual optimizer for transformers. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
@@ -164,6 +165,7 @@
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **global average pooling** | Replacing each feature map by its average, before the last layer. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
+| **Grad-CAM** | A heat map made from the last feature maps, weighted by their influence (gradient) on one answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **gradient check** | Comparing computed slopes with the change of the loss after tiny nudges. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
@@ -181,6 +183,7 @@
 | **hidden layer** | A layer between the input and the output; it gives the data new coordinates. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| **hook** | A function that PyTorch calls whenever a layer has finished its calculation. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **Huber loss** | Squared error for small errors, a straight line for large ones; robust against outliers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **human oversight** | A person with the time, the knowledge and the right to overrule a model. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
@@ -282,6 +285,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **object detection** | Finding the objects in a picture: a box and a kind for each of them. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
+| **occlusion test** | Covering one part of the input after the other to see which one matters for the answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
@@ -340,6 +344,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **saliency map** | A picture that shows how much each place counts for the answer of a model. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
@@ -347,6 +352,7 @@
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **shortcut (skip connection)** | The way of the input around some layers; it's added at the end. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
+| **shortcut learning** | A model uses a hint that only exists in the collected data instead of the real reason. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **silhouette** | A score from -1 to 1 for how much closer a point is to its own cluster than to the next one. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
