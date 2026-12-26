@@ -1,6 +1,6 @@
 # Glossary
 
-197 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+206 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -50,6 +50,8 @@
 | **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **clustering** | Finding groups of similar cases in data without labels. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
+| **cold start** | The problem that a recommender knows nothing yet about a new person or a new item. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **collaborative filtering** | Recommending what people with similar behaviour liked, without knowing anything about the items. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **confidence (of a rule)** | Of the baskets with A, the share that also contain B. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
@@ -58,6 +60,7 @@
 | **confounder** | A third variable that influences both of the others and distorts the link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **confusion matrix** | The table of right and wrong predictions for each class. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **contamination** | The share of cases an anomaly detector should report; you choose it, the algorithm doesn't find it out. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
+| **content-based filtering** | Recommending items whose description resembles what a person liked before. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **contextual anomaly** | An ordinary value at the wrong time or place, such as empty streets at noon. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
 | **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
@@ -88,6 +91,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **early stopping** | Ending the training when the error on held-out data has not improved for a while. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
+| **EASE** | A recommender that predicts each item from all others with ridge regression, solved with one formula. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
@@ -107,6 +111,7 @@
 | **F1 score** | The harmonic mean of precision and recall. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
 | **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 
 ## G
 
@@ -135,6 +140,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **imbalanced data** | Data in which one class is much rarer than the others, such as fraud among payments. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
+| **implicit feedback** | Behaviour such as views, clicks or purchases, as opposed to explicit ratings. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
 | **inertia** | In k-means, the sum of squared distances from all points to their cluster centres. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
@@ -187,6 +193,7 @@
 | **market-basket analysis** | Finding out which products are bought together. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
 | **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
+| **matrix factorization** | Describing each person and each item by a few numbers whose dot product predicts the rating. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
@@ -229,6 +236,7 @@
 | **power (of a test)** | The probability of detecting an effect that really exists. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **precision** | Of the cases flagged positive, the share that really are. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **precision at k** | The share of real cases among the k with the highest scores. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
+| **precision@k** | The share of the first k suggestions that were hits. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
@@ -241,6 +249,7 @@
 | **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
 | **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |

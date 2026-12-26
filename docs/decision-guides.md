@@ -134,4 +134,5 @@ flowchart TD
 | Rare, strange cases without labels | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | What is bought together | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | The next days, weeks or months of a series | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| Which items to show to whom | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
