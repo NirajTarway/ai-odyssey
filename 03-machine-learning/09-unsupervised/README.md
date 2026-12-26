@@ -14,7 +14,7 @@ Finding structure when nobody has labelled the data: clusters, compressed views,
 |---|---|---|
 | 01 | [k-means clustering](01-k-means-clustering/) | ready |
 | 02 | [Hierarchical clustering and DBSCAN](02-hierarchical-clustering-dbscan/) | ready |
-| 03 | [Gaussian mixture models](03-gaussian-mixture-models/) | planned |
+| 03 | [Gaussian mixture models](03-gaussian-mixture-models/) | ready |
 | 04 | [PCA, t-SNE and UMAP](04-pca-t-sne-umap/) | planned |
 | 05 | [Anomaly detection](05-anomaly-detection/) | planned |
 | 06 | [Association rules and market-basket analysis](06-association-rules-market-basket/) | planned |

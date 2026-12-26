@@ -1,6 +1,6 @@
 # Glossary
 
-162 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+168 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -27,6 +27,7 @@
 | **beta distribution** | A distribution over values between 0 and 1, often used for an unknown probability. | [M01-15](../01-math/01-statistics/15-more-distributions/) |
 | **bias (of an estimator)** | How far an estimate is from the truth on average over many samples. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **bias-variance trade-off** | Simple models miss patterns (bias); flexible ones chase noise (variance). Good models balance the two. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **BIC** | Bayesian information criterion: a model's lack of fit plus a fine for each number it learned; lower is better. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
@@ -79,6 +80,7 @@
 | **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **EM algorithm** | Fitting a model with hidden groups by alternating: guess the memberships, then update the parameters. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **epoch** | One pass through all the training data. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
@@ -98,6 +100,8 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **Gaussian mixture model** | A description of data as a weighted sum of normal distributions, with soft memberships. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
@@ -217,6 +221,7 @@
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
+| **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **ridge** | Linear regression with a penalty that shrinks every coefficient. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **RMSE** | Root mean squared error: like MAE, but big errors count for more. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **ROC AUC** | The probability that a random positive is scored above a random negative. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
@@ -234,6 +239,7 @@
 | **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
 | **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **SMOTE** | Inventing new rare cases on the lines between a rare case and its nearest rare neighbours. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
+| **soft clustering** | Clustering that gives each point a probability for every group instead of one label. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **stacking** | Training a small model on the out-of-fold predictions of several others to combine them. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |

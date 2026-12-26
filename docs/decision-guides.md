@@ -129,4 +129,5 @@ flowchart TD
 | Rare classes: fraud, disease, failures | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | No labels: groups with k-means | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | No labels: trees, crowds and noise | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| No labels: overlapping groups, with probabilities | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
