@@ -1,6 +1,6 @@
 # Glossary
 
-234 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+238 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -19,6 +19,7 @@
 | **artificial neuron** | A weighted sum of the inputs plus a bias, followed by an activation function. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **autograd** | A program that records a calculation and computes all slopes of it with the chain rule. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **automation bias** | Trusting a machine's answer more than one's own judgement. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 
@@ -27,6 +28,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **background data** | The ordinary rows that a SHAP explanation compares a prediction with. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
+| **backpropagation** | The chain rule applied from the loss back to the inputs, visiting each step once; it gives all slopes for about the price of a few forward passes. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
@@ -58,6 +60,7 @@
 | **cold start** | The problem that a recommender knows nothing yet about a new person or a new item. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collaborative filtering** | Recommending what people with similar behaviour liked, without knowing anything about the items. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
+| **computational graph** | A calculation drawn as a network of simple steps. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **confidence (of a rule)** | Of the baskets with A, the share that also contain B. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **confidence interval** | A range made by a method that captures the true value in, say, 95% of repeated samples. | [M01-22](../01-math/01-statistics/22-confidence-intervals/) |
@@ -133,6 +136,7 @@
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
+| **gradient check** | Comparing computed slopes with the change of the loss after tiny nudges. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 
 ## H
