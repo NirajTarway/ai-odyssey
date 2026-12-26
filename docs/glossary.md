@@ -1,6 +1,6 @@
 # Glossary
 
-238 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+244 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -114,6 +114,7 @@
 | **equalized odds** | A fairness rule: equal true positive and equal false positive rates in every group. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **expected value** | The long-run average of a random variable. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
+| **exploding gradient** | The blame grows from layer to layer until the numbers overflow. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **exponential distribution** | The waiting time between events that happen at a constant random rate. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
 | **exponential smoothing** | Forecasting with running averages in which old values fade away. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 
@@ -132,6 +133,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **Gaussian mixture model** | A description of data as a weighted sum of normal distributions, with soft memberships. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **GELU** | A smooth relative of ReLU, z times the normal distribution function; common in transformers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
@@ -144,11 +146,13 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **HDBSCAN** | A form of DBSCAN that copes with groups of different density. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **He initialisation** | Random starting weights with the variance 2 / number of inputs, made for ReLU. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
 | **hidden layer** | A layer between the input and the output; it gives the data new coordinates. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **Huber loss** | Squared error for small errors, a straight line for large ones; robust against outliers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **human oversight** | A person with the time, the knowledge and the right to overrule a model. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
@@ -291,6 +295,7 @@
 |---|---|---|
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
@@ -341,6 +346,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **vanishing gradient** | The blame shrinks from layer to layer on the way back, so the first layers hardly learn. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
 
