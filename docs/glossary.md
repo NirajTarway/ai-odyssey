@@ -1,6 +1,6 @@
 # Glossary
 
-248 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+253 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -11,6 +11,7 @@
 | **accuracy** | The share of predictions that are right. Misleading when one class is much more common. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **activation function** | The last step of a neuron: it turns the weighted sum into the output, for example a hard step or a smooth curve. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
+| **AdamW** | Adam with a weight decay that is separate from the slopes; the usual optimizer for transformers. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
@@ -199,6 +200,8 @@
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
+| **learning-rate finder** | A short training run in which the learning rate grows after every step; the loss curve shows the useful range. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
+| **learning-rate schedule** | A plan that changes the learning rate during the training, usually from large to small. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
 | **lift** | How many times as often as usual B is bought when A is in the basket; mixed basket sizes push it above 1 by chance. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
@@ -350,6 +353,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **validation set** | Examples kept out of the training and used to compare settings. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **vanishing gradient** | The blame shrinks from layer to layer on the way back, so the first layers hardly learn. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
@@ -358,6 +362,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **warm-up** | A short phase at the start of a training in which the learning rate rises. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
 
 ## X
