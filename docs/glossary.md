@@ -1,6 +1,6 @@
 # Glossary
 
-348 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+355 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -167,6 +167,7 @@
 | **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **fine-tuning** | Training a pretrained network further on your own data, with small steps. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **forward pass** | Computing the output of a network from its input, layer by layer. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **foundation model** | A large model that was trained once, at great cost, and is then used for many tasks. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **freezing** | Excluding weights from the training, in PyTorch with requires_grad = False. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 
 ## G
@@ -216,6 +217,7 @@
 | **implicit feedback** | Behaviour such as views, clicks or purchases, as opposed to explicit ratings. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
+| **inductive bias** | What is built into a model before it sees any data, such as "neighbours belong together" in a CNN. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **inertia** | In k-means, the sum of squared distances from all points to their cluster centres. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **instance segmentation** | Finding a separate shape for each single object in a picture. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -292,6 +294,7 @@
 | **multi-head attention** | Several attentions side by side, each with its own piece of the vectors. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **multicollinearity** | Features so strongly related that their separate effects can't be told apart. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
 | **multilayer perceptron (MLP)** | A network of fully connected layers with a non-linear function between them. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **multimodal** | Working with several kinds of data at once, such as pictures and text. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 
 ## N
 
@@ -327,6 +330,7 @@
 | **padding (sequences)** | Filling up short sequences, so that all of them fit into one table. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **partial dependence** | How the average prediction changes when one feature is varied and everything else stays the same. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **partial derivative** | The slope in one input while the others stay fixed. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
+| **patch** | A small square of a picture, usually 16 by 16 pixels: one "word" for a vision transformer. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **patience** | In early stopping: the number of rounds without improvement that you accept before you stop. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **PCA** | Principal component analysis: new axes along the directions of greatest variance. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
@@ -388,6 +392,7 @@
 | **scaling laws** | The observation that the loss of language models falls steadily with more weights, text and computing time. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
+| **self-supervised learning** | Learning without labels: the task is made from the data itself, for example guessing a hidden part. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **sentiment analysis** | Deciding whether a text is positive or negative. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **seq2seq** | A network that turns one sequence into another, with an encoder that reads and a decoder that writes. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
@@ -413,6 +418,7 @@
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **summary token** | An extra vector that collects from all others and gives the answer; also called class token. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
@@ -459,6 +465,7 @@
 | **vanishing gradient** | The blame shrinks from layer to layer on the way back, so the first layers hardly learn. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
+| **vision transformer (ViT)** | A transformer that reads the patches of a picture like the words of a sentence. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 
 ## W
 

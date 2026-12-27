@@ -147,4 +147,5 @@ flowchart TD
 | Text to text (translate, normalise) | [M13-04](../04-deep-learning/13-sequence-models/04-attention/): never without attention; for real languages, a pretrained transformer |
 | Understanding or writing? | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/): encoder for understanding (classify, search), decoder for writing, both together for translating |
 | Which temperature for writing? | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/): low (0 to 0.3) for facts and code, about 0.7 to 1 for ideas and stories; add top-k or top-p against rare slips |
+| Photos: CNN or transformer? | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/): few photos: a frozen pretrained model plus a simple classifier; training from zero: a CNN, unless you have millions |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |

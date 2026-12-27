@@ -6,7 +6,7 @@ Models for text, sound and time, from recurrent networks to attention and the tr
 
 **Before you start:** M11.
 
-**Slides:** [the module in pictures](../../slides/M13-sequence-models.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M13-sequence-models.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -18,6 +18,6 @@ Models for text, sound and time, from recurrent networks to attention and the tr
 | 04 | [Attention](04-attention/) | ready |
 | 05 | [The Transformer architecture](05-transformer-architecture/) | ready |
 | 06 | [Building a tiny transformer in PyTorch](06-tiny-transformer-pytorch/) | ready |
-| 07 | [Vision transformers (overview)](07-vision-transformers/) | planned |
+| 07 | [Vision transformers (overview)](07-vision-transformers/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

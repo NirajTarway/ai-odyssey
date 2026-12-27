@@ -2,7 +2,7 @@
 
 ## How the modules connect
 
-An arrow means "you will use this there". Solid boxes are ready (M08 is partly done); dashed boxes are being written.
+An arrow means "you will use this there". Solid boxes are ready; dashed boxes are being written.
 
 ```mermaid
 flowchart TD
@@ -32,15 +32,15 @@ flowchart TD
     M16 --> M19["M19 Agentic AI"]
     M08 --> M20["M20 MLOps, deployment"]
     classDef soon stroke-dasharray: 5 5
-    class M09,M10,M11,M12,M13,M14,M15,M16,M17,M18,M19,M20 soon
+    class M14,M15,M16,M17,M18,M19,M20 soon
 ```
 
 ## Pick a route
 
 | You are... | Route through what is ready today |
 |---|---|
-| **new to everything** | M00 → M01 (lessons 1-10, 13, 14, 16, 20-24) → M04 → M05 → M02 → M03 → M06 → M07 → M08. Come back for the rest of M01 when a lesson links to it |
-| **a programmer who wants ML** | the [M00 self-check quiz](../00-foundations/00-python/08-self-check-quiz/) → M01 (1-7, 10, 16, 22, 23) → M02 (1-3, 6-8) → M03 (2, 4, 7) → M07 → M08 |
+| **new to everything** | M00 → M01 (lessons 1-10, 13, 14, 16, 20-24) → M04 → M05 → M02 → M03 → M06 → M07 → M08 → M09 → M10 → M11 → M12 → M13. Come back for the rest of M01 when a lesson links to it |
+| **a programmer who wants ML** | the [M00 self-check quiz](../00-foundations/00-python/08-self-check-quiz/) → M01 (1-7, 10, 16, 22, 23) → M02 (1-3, 6-8) → M03 (2, 4, 7) → M07 → M08 → M11 → M12 or M13 |
 | **an analyst who wants better analysis** | M04 → M05 → M01 (8, 20-28) → M06 |
 | **revising for an interview** | the slides of each module → the [decision guides](decision-guides.md) → the quiz sections in the playground notebooks → the challenge exercises |
 
