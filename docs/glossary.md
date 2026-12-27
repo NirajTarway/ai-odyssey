@@ -1,6 +1,6 @@
 # Glossary
 
-315 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+322 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -22,6 +22,7 @@
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **aliasing** | Jagged lines and false patterns that appear if a picture is shrunk without averaging. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
+| **analogy (word vectors)** | a is to b as c is to ...?, answered with b − a + c. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
@@ -170,6 +171,7 @@
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **global average pooling** | Replacing each feature map by its average, before the last layer. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
+| **GloVe** | Word vectors learned from how often words occur together (Stanford, 2014). | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **Grad-CAM** | A heat map made from the last feature maps, weighted by their influence (gradient) on one answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
@@ -282,6 +284,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **negative sample** | A random word shown as a wrong neighbour while training word vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **non-maximum suppression (NMS)** | Keeping the best of many overlapping boxes and removing its duplicates. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **normal distribution** | The symmetric bell curve, set by a mean and a standard deviation. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
@@ -295,6 +298,7 @@
 | **object detection** | Finding the objects in a picture: a box and a kind for each of them. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **occlusion test** | Covering one part of the input after the other to see which one matters for the answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **one-hot vector** | Zeros with a single 1; every category gets its own axis. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
 | **overfitting** | Learning the noise in the training data, so new data is predicted badly. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
@@ -369,6 +373,7 @@
 | **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **singular value decomposition (SVD)** | Writing any matrix as a rotation, a stretch and another rotation. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
+| **skip-gram** | Learning word vectors by telling real neighbours of a word from random words. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **SMOTE** | Inventing new rare cases on the lines between a rare case and its nearest rare neighbours. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **soft clustering** | Clustering that gives each point a probability for every group instead of one label. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -431,6 +436,8 @@
 | **warm-up** | A short phase at the start of a training in which the learning rate rises. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **weight decay** | Shrinking all weights by a tiny percentage in each training step. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
+| **word embedding** | A learned vector for each word; words used in similar ways get similar vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
+| **word2vec** | The program (Google, 2013) that made skip-gram word vectors famous. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 
 ## X
 
