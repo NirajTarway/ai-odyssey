@@ -16,7 +16,7 @@ Models for text, sound and time, from recurrent networks to attention and the tr
 | 02 | [LSTM and GRU](02-lstm-gru/) | ready |
 | 03 | [Word embeddings: Word2Vec and GloVe](03-word-embeddings/) | ready |
 | 04 | [Attention](04-attention/) | ready |
-| 05 | [The Transformer architecture](05-transformer-architecture/) | planned |
+| 05 | [The Transformer architecture](05-transformer-architecture/) | ready |
 | 06 | [Building a tiny transformer in PyTorch](06-tiny-transformer-pytorch/) | planned |
 | 07 | [Vision transformers (overview)](07-vision-transformers/) | planned |
 
