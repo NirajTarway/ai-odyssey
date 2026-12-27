@@ -1,6 +1,6 @@
 # Glossary
 
-369 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+374 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -80,6 +80,7 @@
 | **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
+| **classifier-free guidance** | Exaggerating the difference between the guess with and without an order: the order counts more, and the variety falls. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **clustering** | Finding groups of similar cases in data without labels. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
 | **cold start** | The problem that a recommender knows nothing yet about a new person or a new item. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
@@ -119,6 +120,7 @@
 | **data type (uint8, float32)** | How a number is stored: uint8 holds whole numbers from 0 to 255, float32 holds decimal numbers. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **DataLoader** | The part of PyTorch that shuffles examples and packs them into batches. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **DBSCAN** | Clustering that follows dense crowds of points of any shape and marks loners as noise. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **DDIM** | A way back from the noise without new luck: the same start always leads to the same example, also in few steps. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **dead neuron** | A ReLU neuron that gives 0 for every example and therefore no longer learns. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
@@ -134,6 +136,7 @@
 | **Dice score** | The overlap of two areas: twice the shared area divided by the sum of both areas. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **differencing** | Replacing the values of a series by their changes, to remove a trend. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **differential privacy** | Adding noise so that an answer looks nearly the same with and without any one person; epsilon sets how much. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
+| **diffusion model** | A network that learns to see the noise in a spoiled example, and invents new ones by walking back from pure noise. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **discriminator** | The judge of a GAN: a network that scores an example as real or forged, and whose slopes teach the generator. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
@@ -229,6 +232,7 @@
 | **inductive bias** | What is built into a model before it sees any data, such as "neighbours belong together" in a CNN. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **inertia** | In k-means, the sum of squared distances from all points to their cluster centres. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| **inpainting** | Filling a hole in a picture with something invented that fits the surroundings. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **instance segmentation** | Finding a separate shape for each single object in a picture. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
 | **intersection over union (IoU)** | The overlap of two boxes or areas: the shared area divided by the area covered by both. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -262,6 +266,7 @@
 | **lag feature** | A past value of a series used as a column of the feature table; it must be at least as old as the horizon. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **language model** | A model that gives a chance to every token that could come next in a text. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **latent diffusion** | Diffusion on the short codes of an autoencoder instead of on the pixels; the idea behind Stable Diffusion. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **latent space** | The hidden space of all codes: a map on which similar things lie close together. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **layer norm** | Bringing the numbers of each place to mean 0 and spread 1. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
