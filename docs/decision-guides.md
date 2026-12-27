@@ -146,4 +146,5 @@ flowchart TD
 | Text, but few labelled examples | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/): start with pretrained word vectors; with thousands of examples, compare with counting words |
 | Text to text (translate, normalise) | [M13-04](../04-deep-learning/13-sequence-models/04-attention/): never without attention; for real languages, a pretrained transformer |
 | Understanding or writing? | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/): encoder for understanding (classify, search), decoder for writing, both together for translating |
+| Which temperature for writing? | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/): low (0 to 0.3) for facts and code, about 0.7 to 1 for ideas and stories; add top-k or top-p against rare slips |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |

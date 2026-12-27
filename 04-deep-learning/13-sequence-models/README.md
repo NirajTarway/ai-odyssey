@@ -17,7 +17,7 @@ Models for text, sound and time, from recurrent networks to attention and the tr
 | 03 | [Word embeddings: Word2Vec and GloVe](03-word-embeddings/) | ready |
 | 04 | [Attention](04-attention/) | ready |
 | 05 | [The Transformer architecture](05-transformer-architecture/) | ready |
-| 06 | [Building a tiny transformer in PyTorch](06-tiny-transformer-pytorch/) | planned |
+| 06 | [Building a tiny transformer in PyTorch](06-tiny-transformer-pytorch/) | ready |
 | 07 | [Vision transformers (overview)](07-vision-transformers/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

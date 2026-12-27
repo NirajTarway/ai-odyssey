@@ -1,6 +1,6 @@
 # Glossary
 
-340 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+348 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -92,6 +92,7 @@
 | **confusion matrix** | The table of right and wrong predictions for each class. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **contamination** | The share of cases an anomaly detector should report; you choose it, the algorithm doesn't find it out. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **content-based filtering** | Recommending items whose description resembles what a person liked before. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **context window** | The number of tokens that a language model can see at once. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **contextual anomaly** | An ordinary value at the wrong time or place, such as empty streets at noon. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
 | **convolution** | Sliding a small table of weights over a picture; at each place, multiply and add up. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
@@ -241,12 +242,14 @@
 | **kernel (filter)** | The small table of weights that a convolution slides over a picture. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **KL divergence** | The extra surprise from using the wrong distribution. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **kurtosis** | How heavy the tails are: how prone the data is to extreme values. | [M01-05](../01-math/01-statistics/05-kurtosis/) |
+| **KV cache** | Keeping the keys and values of the earlier tokens, so that only the new one must be calculated. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 
 ## L
 
 | Term | Meaning | Lesson |
 |---|---|---|
 | **lag feature** | A past value of a series used as a column of the feature table; it must be at least as old as the horizon. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **language model** | A model that gives a chance to every token that could come next in a text. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **layer norm** | Bringing the numbers of each place to mean 0 and spread 1. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
@@ -329,7 +332,7 @@
 | **percentile** | The value with a given percentage of the data at or below it. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
 | **perceptron** | A neuron with a hard step that learns only from its mistakes (Rosenblatt, 1958). | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **permutation importance** | How much worse a model gets when one column is shuffled. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
-| **perplexity** | The effective number of neighbours of a point in t-SNE; 2 to the power of the entropy. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
+| **perplexity** | The effective number of choices: 2 to the power of the entropy. In t-SNE the neighbours of a point, in a language model the tokens it hesitates between. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **pipeline** | Preparation steps and a model chained into one object, so nothing leaks. | [M07-09](../03-machine-learning/07-ml-foundations/09-pipelines-reproducibility/) |
 | **pixel** | One point of a digital picture; it holds one number per channel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **Poisson distribution** | The number of events in a fixed interval at a constant rate. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
@@ -382,6 +385,7 @@
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
+| **scaling laws** | The observation that the loss of language models falls steadily with more weights, text and computing time. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -422,11 +426,15 @@
 | **t-SNE** | A method that draws a flat map in which neighbours stay neighbours; sizes and distances of groups mean little. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **t-test** | A test for a difference between means when the spread is estimated from the data. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **target encoding** | Replacing a category with the average target of its rows. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
+| **temperature** | A number that divides the scores before a token is drawn: below 1 careful, above 1 daring. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TensorBoard** | A tool that stores and draws the numbers logged during trainings. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **test-time augmentation** | Averaging a model's answers for several versions of the same picture. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
+| **token** | The piece of text that a model reads: a letter, a piece of a word, or a word. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **top-k sampling** | Drawing the next token only from the k most likely ones. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **top-p sampling** | Drawing the next token only from the best ones that together have the chance p. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **transfer learning** | Using a model trained on one task as the starting point for another one. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **transformer** | A network of blocks with self-attention and feed-forward parts; the base of modern language models. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
