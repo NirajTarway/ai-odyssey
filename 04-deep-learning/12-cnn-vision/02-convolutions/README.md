@@ -71,6 +71,9 @@ And a layer that only sees a photo and its edge picture discovers the edge kerne
 | Nine kernels, one photo | choose one, see its effect (works without a kernel) |
 | Feature maps as landscapes | rotate them in 3D (works without a kernel) |
 | How far does a neuron see? | add layers (works without a kernel) |
+| **Backprop through a window** | ▶ see how a shared weight collects its blame (works without a kernel) |
+| **Watch a CNN learn** | ▶ kernels, feature maps, slopes and test, act by act (works without a kernel) |
+| **Train a CNN live** | ▶ really trains: change the photo at any time |
 | Your own kernel | set nine numbers with sliders |
 | Padding, stride, dilation | see where the window stops |
 | Quiz | seven questions |

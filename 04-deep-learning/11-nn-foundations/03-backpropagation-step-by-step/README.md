@@ -78,6 +78,8 @@ $$D_2 = \frac{\hat{\mathbf{y}} - \mathbf{y}}{n} \qquad D_1 = (D_2 W_2^\top) \odo
 | Who is to blame? | see the slopes of a network for one example (works without a kernel) |
 | Downhill in 3D | rotate a loss landscape with four walks (works without a kernel) |
 | The race | nudging against backprop, up to GPT-3 (works without a kernel) |
+| **The training theatre** | ▶ forward, loss, backward, update, test: watch a network learn, act by act (works without a kernel) |
+| **Train it live** | ▶ really trains, with your own settings: map, curves and slopes after every tick |
 | Turn the inputs | change four numbers, watch all slopes |
 | Bug hunt | diagnose five typical bugs |
 | Quiz | seven questions |

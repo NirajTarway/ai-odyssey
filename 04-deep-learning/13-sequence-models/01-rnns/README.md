@@ -92,6 +92,8 @@ And if the network guesses the next letter instead of the country, it invents to
 | The memory test | what was the first of 80 symbols? (works without a kernel) |
 | Your town | type any name |
 | The town factory | choose a country and some courage |
+| **Backprop through time** | ▶ letter by letter forward, then the blame letter by letter back (works without a kernel) |
+| **Train it live** | ▶ really trains an RNN, GRU or LSTM: type a name at any time |
 | Quiz | seven questions |
 
 ## Exercises

@@ -120,6 +120,7 @@ flowchart TD
 | Words and gates | which words open which gate? (works without a kernel) |
 | Be the gate | four sliders, one task: keep the marked number |
 | Your review | type a sentence and compare two networks |
+| **The race, live** | ▶ trains an RNN and an LSTM side by side: who remembers the first symbol? |
 | Quiz | seven questions |
 
 ## Exercises

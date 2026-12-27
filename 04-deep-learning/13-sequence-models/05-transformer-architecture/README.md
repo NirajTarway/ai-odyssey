@@ -125,6 +125,7 @@ Positions and residuals are vital here. The other parts show their worth in deep
 | Watch it learn to sort | from guessing to certainty (works without a kernel) |
 | Build your own | choose the sizes, up to GPT-3 |
 | Sort your letters | and find the limits of the network |
+| **Train a transformer live** | ▶ really trains: watch its thoughts, its attention and the slopes in every block |
 | Quiz | seven questions |
 
 ## Exercises

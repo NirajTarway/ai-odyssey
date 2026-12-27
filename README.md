@@ -11,7 +11,7 @@ Complete beginners. No coding or advanced maths needed: each part builds on the 
 ## How it works
 
 - **Learn by doing.** Every lesson works through a real dataset in a Jupyter notebook.
-- **See it, then play with it.** Static plots explain each idea. Interactive plots, with sliders and 3D views you can rotate, let you explore it.
+- **See it, then play with it.** Static plots explain each idea. Interactive plots, with sliders and 3D views you can rotate, let you explore it. In the deep learning part you can press ▶ and watch networks learn: forward, backward, update, test.
 - **Intuition first.** The maths is kept simple. Derivations are in optional "deep dive" sections.
 - **Every notebook runs on its own.** Open any lesson directly in Google Colab, with nothing to install, or run it locally.
 - **Free.** Everything runs on a normal laptop or free Colab. Paid AI APIs are always optional.
