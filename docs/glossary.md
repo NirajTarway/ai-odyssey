@@ -1,6 +1,6 @@
 # Glossary
 
-308 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+315 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -54,6 +54,7 @@
 | **bias (of an estimator)** | How far an estimate is from the truth on average over many samples. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **bias-variance trade-off** | Simple models miss patterns (bias); flexible ones chase noise (variance). Good models balance the two. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
 | **BIC** | Bayesian information criterion: a model's lack of fit plus a fine for each number it learned; lower is better. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **bidirectional network** | Two recurrent networks, one reading from the left and one from the right. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
 | **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -66,6 +67,7 @@
 |---|---|---|
 | **calibration** | Adjusting a model so that its probabilities match real frequencies: of the cases it calls 70% likely, about 70% happen. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **categorical data** | Data that says which group something belongs to. | [M01-01](../01-math/01-statistics/01-types-of-data/) |
+| **cell (LSTM)** | The second memory of an LSTM; what is written there stays until a gate erases it. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
 | **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
@@ -94,6 +96,7 @@
 | **covariance** | How two variables move together, in the product of their units. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
 | **cross-entropy** | The average surprise when you expect one distribution and get another. The usual loss for classifiers. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **cross-validation** | Training and testing on several different splits, then averaging the scores. | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
+| **curriculum learning** | Training from easy to hard examples. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **curse of dimensionality** | With many features, data becomes sparse and every point is far from every other. | [M08-04](../03-machine-learning/08-supervised/04-k-nearest-neighbours/) |
 | **CutMix** | Pasting a piece of one picture into another and mixing the labels by area. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 
@@ -161,6 +164,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **gate** | A small layer with a sigmoid whose output, between 0 and 1, decides how much passes. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **Gaussian mixture model** | A description of data as a weighted sum of normal distributions, with soft memberships. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **GELU** | A smooth relative of ReLU, z times the normal distribution function; common in transformers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -173,6 +177,7 @@
 | **gradient clipping** | Shortening all slopes by the same factor if their norm is above a limit. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
+| **GRU** | Gated recurrent unit: a simpler relative of the LSTM with two gates and no separate cell. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## H
 
@@ -246,6 +251,7 @@
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **LSTM** | Long short-term memory: a recurrent network with a second memory (the cell) and three gates. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## M
 
@@ -354,6 +360,7 @@
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
+| **sentiment analysis** | Deciding whether a text is positive or negative. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **shortcut (skip connection)** | The way of the input around some layers; it's added at the end. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **shortcut learning** | A model uses a hint that only exists in the collected data instead of the real reason. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |

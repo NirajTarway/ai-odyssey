@@ -142,4 +142,5 @@ flowchart TD
 | Finding or counting things in photos | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/): detection or segmentation |
 | Why does the network say this? | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/): Grad-CAM, then cover the hot places |
 | Text or measurements in order | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/): start with counting or lags, then a recurrent network |
+| Long sequences with a recurrent network | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/): LSTM or GRU, never a plain RNN; forget gate near "keep" |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
