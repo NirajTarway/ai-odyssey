@@ -1,6 +1,6 @@
 # Glossary
 
-364 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+369 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -124,6 +124,7 @@
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **decoder** | The part of a network that writes the output, step by step. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **deepfake** | A generated picture or video that shows real people in things that never happened. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **demographic parity** | A fairness rule: every group gets a yes equally often. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **denoising autoencoder** | An autoencoder that gets a noisy input and must return the clean one. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
@@ -134,6 +135,7 @@
 | **differencing** | Replacing the values of a series by their changes, to remove a trend. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **differential privacy** | Adding noise so that an answer looks nearly the same with and without any one person; epsilon sets how much. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
+| **discriminator** | The judge of a GAN: a network that scores an example as real or forged, and whose slopes teach the generator. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **dropout** | Switching off random neurons in each training step, so that no neuron relies on a single partner. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 
@@ -182,7 +184,9 @@
 | **gate** | A small layer with a sigmoid whose output, between 0 and 1, decides how much passes. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **Gaussian mixture model** | A description of data as a weighted sum of normal distributions, with soft memberships. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **GELU** | A smooth relative of ReLU, z times the normal distribution function; common in transformers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
+| **generative adversarial network (GAN)** | A generator and a discriminator that train against each other. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **generator** | The forger of a GAN: a network that turns random numbers into an example, and never sees a real one. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **global average pooling** | Replacing each feature map by its average, before the last layer. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **GloVe** | Word vectors learned from how often words occur together (Stanford, 2014). | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
@@ -294,6 +298,7 @@
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **mixture of experts** | Many feed-forward parts per block, and a switch that sends each word to only a few of them. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **MixUp** | Laying two pictures over each other and mixing their labels in the same proportion. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
+| **mode collapse** | A generator makes the same few things again and again: good quality, no variety. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **model card** | One or two pages on what a model is for, how it was tested, by group, and what it must not be used for. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **monotonic constraint** | A rule that a prediction may only rise (or only fall) with a feature. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **Monte Carlo** | Answering a question by simulating it many times. | [M01-17](../01-math/01-statistics/17-monte-carlo-simulation/) |

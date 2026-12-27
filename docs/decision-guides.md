@@ -150,4 +150,5 @@ flowchart TD
 | Photos: CNN or transformer? | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/): few photos: a frozen pretrained model plus a simple classifier; training from zero: a CNN, unless you have millions |
 | Short codes for pictures, a map, or an alarm for the unusual | [M14-01](../04-deep-learning/14-generative/01-autoencoders/): PCA first; an autoencoder for very short codes and for pictures |
 | Inventing pictures | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/): a VAE is quick and easy to train, but blurry; for sharp pictures, use a pretrained diffusion model |
+| Sharp pictures in one step, or a way to train without writing down the loss | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/): a GAN; hard to balance, so check the pictures and their variety, not the loss |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
