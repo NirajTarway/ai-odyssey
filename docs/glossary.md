@@ -1,6 +1,6 @@
 # Glossary
 
-359 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+364 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -86,6 +86,7 @@
 | **collaborative filtering** | Recommending what people with similar behaviour liked, without knowing anything about the items. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **computational graph** | A calculation drawn as a network of simple steps. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
+| **conditional generator** | A generator that is also told what it should draw, for example a kind or a sentence. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
 | **confidence (of a rule)** | Of the baskets with A, the share that also contain B. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **confidence interval** | A range made by a method that captures the true value in, say, 95% of repeated samples. | [M01-22](../01-math/01-statistics/22-confidence-intervals/) |
@@ -145,6 +146,7 @@
 | **effect size** | How big a difference is, not just whether it's detectable. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **ELBO** | Evidence lower bound: the lower limit of the chance of the data that a VAE pushes up. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **EM algorithm** | Fitting a model with hidden groups by alternating: guess the memberships, then update the parameters. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **encoder** | The part of a network that reads the input and turns it into memories. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
@@ -375,6 +377,7 @@
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **reparameterization trick** | Writing a random number as middle + width times luck, so that slopes can flow through it. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -409,6 +412,7 @@
 | **singular value decomposition (SVD)** | Writing any matrix as a rotation, a stretch and another rotation. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
 | **skewness** | How lopsided a distribution is. Positive means a long right tail. | [M01-04](../01-math/01-statistics/04-skewness/) |
 | **skip-gram** | Learning word vectors by telling real neighbours of a word from random words. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
+| **slerp** | Walking between two codes in an arc instead of a straight line. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **smoothing** | Adding a small imaginary count to everything, so that an unseen event is rare rather than impossible. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **SMOTE** | Inventing new rare cases on the lines between a rare case and its nearest rare neighbours. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **soft clustering** | Clustering that gives each point a probability for every group instead of one label. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -468,6 +472,7 @@
 | **validation set** | Examples kept out of the training and used to compare settings. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **vanishing gradient** | The blame shrinks from layer to layer on the way back, so the first layers hardly learn. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
+| **variational autoencoder (VAE)** | An autoencoder that gives every picture a small cloud instead of a point, so that random codes can be decoded, too. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
 | **vision transformer (ViT)** | A transformer that reads the patches of a picture like the words of a sentence. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 
