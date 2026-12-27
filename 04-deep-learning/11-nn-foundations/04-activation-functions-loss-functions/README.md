@@ -78,6 +78,7 @@ A network with eight layers can reach 83% on pictures of clothes, or do nothing 
 | From scores to probabilities | turn the temperature of the softmax (works without a kernel) |
 | The wild point | drag an outlier, compare three losses |
 | Your own deep network | choose bend, depth and start, then train |
+| **Train a deep network live** | press ▶, see the signals and the blame in every layer change |
 | Quiz | seven questions |
 
 ## Exercises

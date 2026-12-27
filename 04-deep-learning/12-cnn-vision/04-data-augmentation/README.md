@@ -82,6 +82,7 @@ Augmentation needs patience: the task gets harder, so the network needs more rou
 | Augmentation or more data? | 500 to 8,000 pictures (works without a kernel) |
 | Your own recipe | mix changes with sliders, copy the code |
 | The stress test | move, turn and darken the pictures. Which network holds? |
+| **Twins in training, live** | press ▶: the same network with and without your augmentation |
 | Quiz | seven questions |
 
 ## Exercises

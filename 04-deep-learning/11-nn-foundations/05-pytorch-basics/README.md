@@ -79,6 +79,7 @@ optimizer.step()                    # 4. move the weights
 | What does a neuron look for? | weights as pictures (works without a kernel) |
 | The shape detective | build a network, read real error messages |
 | Your own training | choose size, learning rate and batch size |
+| **Train it live** | press ▶ and watch the neurons' patterns and the answers change |
 | Quiz | seven questions |
 
 ## Exercises

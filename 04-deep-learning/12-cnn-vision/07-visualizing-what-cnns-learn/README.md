@@ -90,6 +90,7 @@ flowchart TD
 | The cheater | 90 trainings: how much of a hint is enough? (works without a kernel) |
 | The microscope | any photo, any stage, any channel |
 | Cover it up | move a grey square, watch the answers change |
+| **The cheater, live** | press ▶ and watch the network's gaze move from the shape to the hint |
 | Quiz | seven questions |
 
 ## Exercises

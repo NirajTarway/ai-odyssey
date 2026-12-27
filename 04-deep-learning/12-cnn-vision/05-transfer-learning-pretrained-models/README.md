@@ -72,6 +72,7 @@ Fine-tuning with 30 photos beats training from zero with 1,167.
 | How many photos do you need? | 15 to 1,167 (works without a kernel) |
 | The switchboard | freeze and unfreeze parts, get the code |
 | The bean doctor | change a photo, watch the diagnosis |
+| **Fine-tuning, live** | press ▶ and watch the verdicts on new leaves change, with a trained or a random network |
 | Quiz | seven questions |
 
 ## Exercises

@@ -68,6 +68,7 @@ A neuron is a small committee chair. Each input has a voice. Some voices count m
 | Little room, long search | narrow the gap (works without a kernel) |
 | You are the neuron | three sliders, 100 flowers |
 | Two digits of your choice | train a reader, look at its template |
+| **Train it live** | press ▶: every tick is one mistake and one correction, on your own two clouds |
 | Quiz | seven questions |
 
 ## Exercises

@@ -68,6 +68,7 @@ Imagine a table with red and blue peas that no ruler can separate. The hidden la
 | A curve made of hinges | choose the number of bends (works without a kernel) |
 | Switch neurons off | find out what each one is good for |
 | The shape machine | design a network, read its shapes |
+| **Train it live** | choose a shape and the number of neurons, ▶ press play and watch the border bend |
 | Quiz | seven questions |
 
 ## Exercises

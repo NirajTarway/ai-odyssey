@@ -75,6 +75,7 @@ And data beats architecture: a wider ResNet with all 50,000 training pictures re
 | The way of the message | watch the slopes disappear (works without a kernel) |
 | The architect's table | design a network, get the bill at once |
 | Pull out a block | does the network survive? |
+| **Shortcut or not, live** | press ▶ and train two deep networks side by side, with and without shortcuts |
 | Quiz | seven questions |
 
 ## Exercises

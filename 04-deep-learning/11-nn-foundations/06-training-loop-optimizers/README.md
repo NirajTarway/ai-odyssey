@@ -78,6 +78,7 @@ All with the same network (109,386 weights) and 20,000 training pictures:
 | Schedules | compare five plans (works without a kernel) |
 | How shaky is a batch? | change the batch size, see the slopes spread |
 | Your own recipe | choose everything yourself |
+| **The race, live** | press ▶ and train three optimizers side by side |
 | Quiz | seven questions |
 
 ## Exercises

@@ -113,6 +113,7 @@ flowchart TD
 | Your own axes | sort words by size, mood, age or gender (works without a kernel) |
 | Who are your neighbours? | type any words |
 | The word calculator | b − a + c = ? |
+| **Word vectors, live** | press ▶ and watch families appear out of nothing |
 | Quiz | seven questions |
 
 ## Exercises

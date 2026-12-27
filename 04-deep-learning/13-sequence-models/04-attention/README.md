@@ -122,6 +122,7 @@ In exercise 5, the network looks at the *e* of *december*, but the test shows th
 | Watch attention being learned | step by step, from fog to a clear finger (works without a kernel) |
 | Your own date | type a date, see the answer and the map |
 | Be the query | three tasks with sliders and a mask |
+| **Attention, live** | press ▶, change the date at any time, and watch the network learn where to look |
 | Quiz | seven questions |
 
 ## Exercises

@@ -67,6 +67,7 @@ A doctor doesn't start with an operation. They measure temperature and pulse fir
 | The beautiful lie | add copies to the validation set (works without a kernel) |
 | The clinic | order checks for a secret patient, then decide |
 | The brake | learning rate and gradient clipping |
+| **The control room, live** | press ▶ and watch the instruments of a healthy or a sick network |
 | Quiz | seven questions |
 
 ## Exercises

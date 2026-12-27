@@ -88,6 +88,7 @@ Labels cost time, too: a word takes a second, a box about half a minute, a shape
 | Precision against recall | walk along the curve (works without a kernel) |
 | The detector's control desk | your threshold, your limit, your photo |
 | Colour the pixels | see where the network is unsure |
+| **Teach a detector, live** | press ▶ and watch the boxes find their objects |
 | Quiz | seven questions |
 
 ## Exercises

@@ -79,6 +79,7 @@ Regularization makes learning by heart hard:
 | Signals through ten layers | see what batch norm does to them (works without a kernel) |
 | How patient are you? | choose the patience of early stopping |
 | More data or more tricks? | mix pictures, wrong labels and dropout |
+| **Overfitting, live** | press ▶, watch the gap open, and close it again |
 | Quiz | seven questions |
 
 ## Exercises
