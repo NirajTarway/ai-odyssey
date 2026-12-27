@@ -1,8 +1,8 @@
 # Glossary
 
-322 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+331 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
-[1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
+[1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
 ## 1
 
@@ -29,6 +29,8 @@
 | **architecture** | The plan of a network: which layers, how wide, and how they're connected. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **artificial neuron** | A weighted sum of the inputs plus a bias, followed by an activation function. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **association rule** | "If A is in the basket, then B often is, too", judged by support, confidence and lift. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
+| **attention** | A soft lookup: compare a query with all keys, and mix the values by how well the keys fit. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
+| **attention map** | The attention weights as a picture: which output looks at which input. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **autograd** | A program that records a calculation and computes all slopes of it with the chain rule. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **automation bias** | Trusting a machine's answer more than one's own judgement. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
@@ -67,6 +69,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **calibration** | Adjusting a model so that its probabilities match real frequencies: of the cases it calls 70% likely, about 70% happen. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **catastrophic forgetting** | A network learns something new and loses what it could do before. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **categorical data** | Data that says which group something belongs to. | [M01-01](../01-math/01-statistics/01-types-of-data/) |
 | **cell (LSTM)** | The second memory of an LSTM; what is written there stays until a gate erases it. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
@@ -113,6 +116,7 @@
 | **dead neuron** | A ReLU neuron that gives 0 for every example and therefore no longer learns. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
+| **decoder** | The part of a network that writes the output, step by step. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **demographic parity** | A fairness rule: every group gets a yes equally often. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
@@ -136,6 +140,7 @@
 | **eigenvector** | A direction that a matrix only stretches. The stretch factor is its eigenvalue. | [M02-07](../01-math/02-linear-algebra/07-eigenvalues-eigenvectors/) |
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **EM algorithm** | Fitting a model with hidden groups by alternating: guess the memberships, then update the parameters. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **encoder** | The part of a network that reads the input and turns it into memories. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
 | **epoch** | One pass through all the training data. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
@@ -265,6 +270,7 @@
 | **marginal distribution** | The distribution of one variable alone, with the others summed out. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
 | **market-basket analysis** | Finding out which products are bought together. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **Markov chain** | A process whose next state depends only on the current state. | [M01-18](../01-math/01-statistics/18-markov-chains/) |
+| **mask (attention)** | A table of places that must get no attention, for example the empty ones. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **matrix** | A table of numbers, and also a way of moving points in space. | [M02-03](../01-math/02-linear-algebra/03-matrices-matrix-multiplication/) |
 | **matrix factorization** | Describing each person and each item by a few numbers whose dot product predicts the rating. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **max pooling** | Keeping only the largest number of each block of a feature map. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
@@ -331,6 +337,12 @@
 | **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
+## Q
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **query, key, value** | The three roles in attention: what do I need, what is found here, what do you get here. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
+
 ## R
 
 | Term | Meaning | Lesson |
@@ -344,6 +356,7 @@
 | **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **recurrent neural network (RNN)** | A network that reads a sequence step by step and carries a memory from one step to the next. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
@@ -365,6 +378,7 @@
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **sentiment analysis** | Deciding whether a text is positive or negative. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
+| **seq2seq** | A network that turns one sequence into another, with an encoder that reads and a decoder that writes. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **shortcut (skip connection)** | The way of the input around some layers; it's added at the end. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **shortcut learning** | A model uses a hint that only exists in the collected data instead of the real reason. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |

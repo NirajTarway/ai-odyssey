@@ -144,4 +144,5 @@ flowchart TD
 | Text or measurements in order | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/): start with counting or lags, then a recurrent network |
 | Long sequences with a recurrent network | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/): LSTM or GRU, never a plain RNN; forget gate near "keep" |
 | Text, but few labelled examples | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/): start with pretrained word vectors; with thousands of examples, compare with counting words |
+| Text to text (translate, normalise) | [M13-04](../04-deep-learning/13-sequence-models/04-attention/): never without attention; for real languages, a pretrained transformer |
 | Comparing models fairly | [M07-07](../03-machine-learning/07-ml-foundations/07-cross-validation/) |
