@@ -57,6 +57,7 @@ Least squares looks for the lowest point of a bowl. Ridge adds a second bowl cen
 | Circle and diamond | grow the L2 circle and the L1 diamond and see where they first touch the loss contours (works without a kernel) |
 | The penalised loss in 3D | rotate the loss surface with no penalty, L2 and L1 penalties, and watch its lowest point move (works without a kernel) |
 | Training-size lab | 40 to 2,400 training houses, 15 samples each: least squares vs ridge (works without a kernel) |
+| **The lasso at work, live** | press ▶: one weight after the other is updated, and most of them stay at zero |
 | Quiz: which penalty? | seven situations: ridge, lasso, Elastic Net, scaling and tuning |
 
 ## Exercises

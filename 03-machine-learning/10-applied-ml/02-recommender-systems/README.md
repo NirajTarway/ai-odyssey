@@ -75,6 +75,7 @@ The best predictor of stars makes the poorest lists of the serious methods. Show
 | How many patterns? | rebuild the table from 1 to 300 patterns (works without a kernel) |
 | Hits or hidden gems? | trade accuracy for discovery (works without a kernel) |
 | Your recommendations | rate films, get ten suggestions with reasons |
+| **Learning tastes, live** | press ▶: people and films get their hidden numbers, rating by rating |
 | Quiz | seven questions |
 
 ## Exercises

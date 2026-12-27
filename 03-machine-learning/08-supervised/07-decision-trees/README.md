@@ -80,6 +80,7 @@ A regression tree uses the squared error around the group's mean instead of the 
 | Follow a passenger | describe a passenger and see how each answer changes their chance |
 | California as a staircase | rotate a 3D map of house prices while the tree gets deeper (works without a kernel) |
 | Shake the data | draw new samples: which questions survive? |
+| **Watch it grow, live** | press ▶: the tree asks its next best question, and is tested after each one |
 | Quiz: questions about questions | seven questions |
 
 ## Exercises

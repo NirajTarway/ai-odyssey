@@ -55,6 +55,7 @@ A linear regression draws the flat surface (a line, a plane, a hyperplane) that 
 | Move the plane yourself | set the intercept and both slopes and compare your MSE with the best, on a 3D view and the MSE bowl |
 | Residual explorer | residuals against any feature, with binned means and spreads (works without a kernel) |
 | Coefficient flip lab | add features group by group and watch the standardised coefficients swing while R² rises (works without a kernel) |
+| **Train it live** | press ▶ and watch gradient descent turn the line and roll down the loss valley |
 | Quiz: read the regression | seven questions on coefficients, residuals and assumptions |
 
 ## Exercises

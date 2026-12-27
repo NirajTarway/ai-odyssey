@@ -79,6 +79,7 @@ Each weight $\alpha_i$ lies between 0 and $C$. A larger $\gamma$ makes a vote fa
 | Place a flower | add one flower: does the street move? |
 | The landscape and gamma | rotate the decision surface while $\gamma$ grows (works without a kernel) |
 | C and gamma together | tune both and compare training and test scores |
+| **The street finds its place, live** | press ▶ and watch the street turn, widen and rest on a few points |
 | Quiz: streets and kernels | seven questions |
 
 ("Without a kernel" here means the notebook kernel: those charts work without running anything.)

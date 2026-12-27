@@ -72,6 +72,7 @@ For word counts, with smoothing: $P(w \mid c) = \dfrac{\text{count of } w \text{
 | The whole vocabulary | hover over 923 words: how often in ham, how often in spam (works without a kernel) |
 | The smoothing slider | slide $\alpha$ and watch the evidence shrink and the mistakes change (works without a kernel) |
 | Bell surfaces in 3D | rotate three penguin species, with and without the naive assumption (works without a kernel) |
+| **Learning message by message, live** | press ▶: the filter reads its messages one by one and gets tested on new ones |
 | Quiz: evidence | seven questions |
 
 ## Exercises

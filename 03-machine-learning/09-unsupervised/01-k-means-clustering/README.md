@@ -89,6 +89,7 @@ The **adjusted Rand index** (ARI) compares two groupings: 1 = identical, about 0
 | Lucky and unlucky starts | go through 12 starts and find the traps (works without a kernel) |
 | Paint the flower | rotate a photo's colours in 3D and choose the palette (works without a kernel) |
 | Silhouettes | judge every single penguin |
+| **k-means on your own clouds, live** | press ▶, half a step at a time: join, move, join, move |
 | Quiz: groups without names | seven questions |
 
 ## Exercises

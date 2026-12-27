@@ -74,6 +74,7 @@ $$\text{variance of the average} = \rho\,\sigma^2 + \frac{1-\rho}{B}\,\sigma^2$$
 | Add trees one by one | watch a jagged boundary smooth out (works without a kernel) |
 | The probability landscape | rotate a forest in 3D and smooth it with the leaf size (works without a kernel) |
 | Fool the importances | add noise and copies, and see which measure falls for it |
+| **The forest grows, live** | press ▶: tree after tree joins the vote |
 | Quiz: crowds and trees | seven questions |
 
 ## Exercises

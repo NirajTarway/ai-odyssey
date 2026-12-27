@@ -55,6 +55,7 @@ Start from a linear score, as in linear regression, but don't read it as the ans
 | Move the boundary yourself | set the intercept and two weights; see the boundary, each passenger on your sigmoid, and your log loss against the best |
 | Threshold explorer | slide the threshold over the predicted probabilities of survivors and victims; accuracy, recall and precision update (works without a kernel) |
 | Softmax regions | slide the penalty C and watch the Iris regions and their confidence (works without a kernel) |
+| **Train it live** | press ▶ and watch the border between survivors and victims turn into place |
 | Quiz: read the model | seven questions on log-odds, odds ratios, boundaries, penalties and the softmax |
 
 ## Exercises

@@ -77,6 +77,7 @@ A mixture model works backwards: *which bell curves, added together, would produ
 | EM, step by step | watch two badly placed ellipses find their groups (works without a kernel) |
 | Four kinds of clouds | compare the covariance types for 1 to 6 components (works without a kernel) |
 | Beat the algorithm | fit the mixture by hand with five sliders |
+| **EM, live** | press ▶: guess the shares, fit the hills, and repeat |
 | Quiz: soft clusters | seven questions |
 
 ## Exercises

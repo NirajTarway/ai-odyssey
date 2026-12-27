@@ -87,6 +87,7 @@ The errors are for the logarithm of the price: 0.12 means about 12% off.
 | A boundary takes shape | boost a classifier in 3D, from undecided to overconfident (works without a kernel) |
 | Boosting against the forest | add wrong labels and see who suffers (works without a kernel) |
 | Your own boosting machine | tune three settings on house prices |
+| **Boosting, live** | press ▶: each small tree learns what is still wrong |
 | Quiz: correcting mistakes | seven questions |
 
 ## Exercises
