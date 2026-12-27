@@ -86,9 +86,7 @@ flowchart LR
 
 Scrambled pictures? The ViT doesn't even notice. In the paper of 2020, ViTs lost against CNNs with 1.3 million photos, were about equal with 14 million, and won with 300 million.
 
-**Learned without a single label:** where does DINO look?
-
-![A photo of two cats on a desk and seven maps of attention. In the maps, the two cats are bright, and the table, the screen and the wall are dark.](images/two-cats-without-a-word.png)
+**Learned without a single label:** the picture at the top of this page shows where DINO looks. The two cats are bright, the table, the screen and the wall are dark.
 
 **Sick bean leaves,** right on 128 new photos, with DINO's description and a logistic regression:
 

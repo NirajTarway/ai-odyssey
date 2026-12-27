@@ -1,6 +1,6 @@
 # Glossary
 
-355 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+359 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -32,6 +32,7 @@
 | **attention** | A soft lookup: compare a query with all keys, and mix the values by how well the keys fit. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **attention map** | The attention weights as a picture: which output looks at which input. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **autocorrelation** | The correlation of a series with a copy of itself, shifted by some steps (lags). | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **autoencoder** | A network that squeezes data into a short code and rebuilds it; the data is its own goal. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **autograd** | A program that records a calculation and computes all slopes of it with the chain rule. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **automation bias** | Trusting a machine's answer more than one's own judgement. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
 | **average precision** | One number that summarises a precision-recall curve; useful when positives are rare. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
@@ -60,6 +61,7 @@
 | **bidirectional network** | Two recurrent networks, one reading from the left and one from the right. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
 | **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
+| **bottleneck** | The narrow middle of a network that everything must go through, so that only the typical survives. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
 | **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
@@ -123,6 +125,7 @@
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **demographic parity** | A fairness rule: every group gets a yes equally often. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **dendrogram** | A tree that shows which clusters merge, and at which distance. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **denoising autoencoder** | An autoencoder that gets a noisy input and must return the clean one. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **depthwise convolution** | Each channel gets its own kernel; the channels are mixed afterwards by a 1 x 1 convolution. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **derivative** | The slope of a function at one point: how fast the output changes with the input. | [M03-02](../01-math/03-calculus/02-derivatives/) |
 | **determinant** | The factor by which a matrix stretches areas or volumes. Zero means it flattens space. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
@@ -253,6 +256,7 @@
 | **lag feature** | A past value of a series used as a column of the feature table; it must be at least as old as the horizon. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **language model** | A model that gives a chance to every token that could come next in a text. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
+| **latent space** | The hidden space of all codes: a map on which similar things lie close together. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **law of large numbers** | The average of more and more independent values settles on the true mean. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **layer norm** | Bringing the numbers of each place to mean 0 and spread 1. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **learning rate** | The step size of gradient descent. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |

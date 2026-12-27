@@ -95,8 +95,6 @@ The loss on new text, a tenth of the plays that no method has seen (smaller is b
 | tiny GPT, 3,000 steps | 0.8 million | 1.55 |
 | larger GPT, 2,500 steps (3 minutes on a graphics card) | 4.8 million | **1.45** |
 
-![Line chart: the loss falls from 4.2 to about 1.6 on the training text and 1.8 on new text within 1,000 steps. It passes the line for counting one sign back after about 200 steps, and stays just above the line for counting four signs back.](images/learning-to-guess.png)
-
 Simple counting beats our short training! But it can't get better: with longer pasts, it gets worse, because most of them occur only once. The transformer goes on learning. What the larger one writes:
 
 > BENVOLIO:<br>

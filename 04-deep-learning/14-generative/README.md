@@ -10,7 +10,7 @@ Networks that create: autoencoders, GANs and diffusion models.
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Autoencoders](01-autoencoders/) | planned |
+| 01 | [Autoencoders](01-autoencoders/) | ready |
 | 02 | [Variational autoencoders](02-variational-autoencoders/) | planned |
 | 03 | [Generative adversarial networks](03-generative-adversarial-networks/) | planned |
 | 04 | [Diffusion models (intuition and demo)](04-diffusion-models/) | planned |
