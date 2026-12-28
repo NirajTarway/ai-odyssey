@@ -1,6 +1,6 @@
 # Glossary
 
-385 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+391 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -70,6 +70,7 @@
 | **bottleneck** | The narrow middle of a network that everything must go through, so that only the typical survives. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **BPE** | Byte-pair encoding: start with letters or bytes, and glue the most frequent pair of neighbours together, again and again. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **branch** | In Git, a label on a commit that moves along with your work, so that you can try ideas beside the main line. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
 
@@ -440,6 +441,7 @@
 | **SMOTE** | Inventing new rare cases on the lines between a rare case and its nearest rare neighbours. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **soft clustering** | Clustering that gives each point a probability for every group instead of one label. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **special token** | A signal for a language model instead of a piece of text: end of a text, padding, a new message. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **stacking** | Training a small model on the out-of-fold predictions of several others to combine them. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **staging area** | Git's waiting room: the changes chosen for the next commit. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
@@ -451,6 +453,7 @@
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **subword** | A piece of a word, such as "un" or "able", used as a token, so that no word is unknown. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **summary token** | An extra vector that collects from all others and gives the answer; also called class token. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **support (of a set)** | The share of baskets that contain all products of the set. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
@@ -472,6 +475,7 @@
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **token** | The piece of text that a model reads: a letter, a piece of a word, or a word. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **tokenizer** | The program that cuts a text into tokens and gives each one its number; every language model has its own. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **top-k sampling** | Drawing the next token only from the k most likely ones. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **top-p sampling** | Drawing the next token only from the best ones that together have the chance p. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
@@ -489,6 +493,7 @@
 | **undersampling** | Dropping most cases of the common class from the training data. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **universal approximation theorem** | A network with one hidden layer can come as close as you like to any continuous function on a limited range, if it has enough neurons. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **unsupervised learning** | Finding structure in data that has no labels. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
+| **UTF-8** | The code that stores each character as one to four bytes. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 
 ## V
 
@@ -510,6 +515,7 @@
 | **window function** | SQL that ranks, accumulates or looks back over rows without collapsing them. | [M04-03](../02-data-science/04-data-wrangling/03-sql-data-science/) |
 | **word embedding** | A learned vector for each word; words used in similar ways get similar vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **word2vec** | The program (Google, 2013) that made skip-gram word vectors famous. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
+| **WordPiece** | The tokenizer method of BERT: pieces inside a word start with ##, and a new word is cut by taking the longest piece first. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 
 ## X
 
