@@ -8,6 +8,6 @@ Neural networks, from a single neuron to transformers and image generators, in P
 | [M12 Computer Vision](12-cnn-vision/) | How computers see: images as numbers, convolutions, and networks that recognise objects. | 7 | ready |
 | [M13 Sequences & Transformers](13-sequence-models/) | Models for text, sound and time, from recurrent networks to attention and the transformer. | 7 | ready |
 | [M14 Generative Models](14-generative/) | Networks that create: autoencoders, GANs and diffusion models. | 4 | ready |
-| [Capstone: Image classifier with transfer learning](capstone/) | Collect or choose a small image dataset, fine-tune a pretrained CNN or ViT, analyse errors and Grad-CAM explanations. | | planned |
+| [Capstone: Image classifier with transfer learning](capstone/) | Name the breed of a pet with pretrained networks, decide when to ask a person, study the mistakes, and check where the model looks. | | ready |
 
 [Course overview](../README.md) · [Learning map](../docs/learning-map.md)
