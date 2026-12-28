@@ -1,6 +1,6 @@
 # Glossary
 
-391 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+397 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -54,6 +54,7 @@
 | **backtest** | Repeating a forecast from many past dates, each time using only what was known then. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **bag of words** | A text turned into counts of its words, ignoring their order. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **bagging** | Training many models on bootstrap samples of the rows and averaging their predictions. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
+| **base model** | A language model after pretraining only: it continues texts, but doesn't answer questions. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **baseline** | The simplest possible prediction (the mean, the most common class). A model must beat it to be useful. | [M07-02](../03-machine-learning/07-ml-foundations/02-ml-workflow-scikit-learn/) |
 | **batch** | A small group of examples that is processed in one step. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **batch normalisation** | A layer that standardises each neuron's output over the batch; makes deep networks easier to train. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
@@ -238,12 +239,14 @@
 | **imbalanced data** | Data in which one class is much rarer than the others, such as fraud among payments. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **implicit feedback** | Behaviour such as views, clicks or purchases, as opposed to explicit ratings. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **imputation** | Filling in missing values with estimates. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
+| **in-context learning** | A model picks up a task from examples in its prompt, without any change of its weights. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **independent events** | Events where knowing one tells you nothing about the other. | [M01-09](../01-math/01-statistics/09-probability-basics-sets-counting/) |
 | **inductive bias** | What is built into a model before it sees any data, such as "neighbours belong together" in a CNN. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **inertia** | In k-means, the sum of squared distances from all points to their cluster centres. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **information gain** | The drop in entropy after a question: how many bits its answer tells you about the outcome. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **inpainting** | Filling a hole in a picture with something invented that fits the surroundings. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **instance segmentation** | Finding a separate shape for each single object in a picture. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
+| **instruction tuning** | The second training of a language model, on good examples of questions and answers. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **integral** | The area under a curve: a total built from infinitely many thin pieces. | [M03-05](../01-math/03-calculus/05-integrals-area/) |
 | **intersection over union (IoU)** | The overlap of two boxes or areas: the shared area divided by the area covered by both. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
@@ -275,6 +278,7 @@
 |---|---|---|
 | **lag feature** | A past value of a series used as a column of the feature table; it must be at least as old as the horizon. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **language model** | A model that gives a chance to every token that could come next in a text. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **large language model (LLM)** | A network that gives every token in its vocabulary a chance to come next in a text. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **lasso** | Linear regression with a penalty that can set coefficients to exactly zero. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **latent diffusion** | Diffusion on the short codes of an autoencoder instead of on the pixels; the idea behind Stable Diffusion. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **latent space** | The hidden space of all codes: a map on which similar things lie close together. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
@@ -420,6 +424,7 @@
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
+| **scaling law** | A formula that predicts the loss of a language model from its number of weights and the amount of text it reads. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **scaling laws** | The observation that the loss of language models falls steadily with more weights, text and computing time. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
@@ -472,6 +477,7 @@
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TensorBoard** | A tool that stores and draws the numbers logged during trainings. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **test-time augmentation** | Averaging a model's answers for several versions of the same picture. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
+| **test-time compute** | Computing time that a model spends on thinking steps while it answers. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **token** | The piece of text that a model reads: a letter, a piece of a word, or a word. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |

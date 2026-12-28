@@ -14,7 +14,7 @@ How language models read, represent and write text.
 |---|---|---|
 | 01 | [Classic NLP pipeline](01-classic-nlp-pipeline/) | ready |
 | 02 | [Subword tokenizers: BPE and WordPiece](02-subword-tokenizers-bpe-wordpiece/) | ready |
-| 03 | [How large language models work](03-how-llms-work/) | planned |
+| 03 | [How large language models work](03-how-llms-work/) | ready |
 | 04 | [Decoding: temperature, top-k and top-p](04-temperature-top-k-top-p/) | planned |
 | 05 | [Running LLMs locally](05-running-llms-locally/) | planned |
 | 06 | [Using hosted LLM APIs (optional)](06-using-hosted-llm-apis/) | planned |

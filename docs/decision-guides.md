@@ -146,6 +146,7 @@ flowchart TD
 | Text, but few labelled examples | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/): start with pretrained word vectors; with thousands of examples, compare with counting words |
 | Sort texts by topic or opinion | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/): first TF-IDF with logistic regression. It's the ruler for everything larger |
 | Know what a text costs, or whether it fits into a model | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/): count tokens with the model's own tokenizer. Other languages can need several times as many |
+| Choose between a base model and an assistant | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/): assistants answer, base models continue. Use an assistant only with its own chat form |
 | Text to text (translate, normalise) | [M13-04](../04-deep-learning/13-sequence-models/04-attention/): never without attention; for real languages, a pretrained transformer |
 | Understanding or writing? | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/): encoder for understanding (classify, search), decoder for writing, both together for translating |
 | Which temperature for writing? | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/): low (0 to 0.3) for facts and code, about 0.7 to 1 for ideas and stories; add top-k or top-p against rare slips |
