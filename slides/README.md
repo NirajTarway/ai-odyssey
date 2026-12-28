@@ -17,6 +17,8 @@ One deck per module: for every lesson, one figure from its notebook and the poin
 | M10 Applied ML & Ethics | [PDF](M10-applied-ml.pdf) |
 | M11 Neural Network Foundations | [PDF](M11-nn-foundations.pdf) |
 | M12 Computer Vision | [PDF](M12-cnn-vision.pdf) |
-| M13 Sequences & Transformers | [PDF](M13-sequence-models.pdf) (the lessons so far) |
+| M13 Sequences & Transformers | [PDF](M13-sequence-models.pdf) |
+| M14 Generative Models | [PDF](M14-generative.pdf) |
+| M15 NLP & LLM Basics | [PDF](M15-nlp-llm.pdf) (the lessons so far) |
 
 The slides are generated from the lessons. Like all written content here, they're licensed under [CC BY 4.0](../LICENSE-CONTENT.md): use and adapt them, with credit.

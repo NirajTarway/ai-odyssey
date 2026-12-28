@@ -1,6 +1,6 @@
 # Glossary
 
-374 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+379 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -139,6 +139,7 @@
 | **diffusion model** | A network that learns to see the noise in a spoiled example, and invents new ones by walking back from pure noise. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **dimensionality reduction** | Replacing many columns by a few that keep what matters. | [M09-04](../03-machine-learning/09-unsupervised/04-pca-t-sne-umap/) |
 | **discriminator** | The judge of a GAN: a network that scores an example as real or forged, and whose slopes teach the generator. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
+| **domain shift** | The same task, but with another kind of data than in the training; most models get worse. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **dot product** | Multiply matching entries of two vectors and add up. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **dropout** | Switching off random neurons in each training step, so that no neuron relies on a single partner. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 
@@ -274,6 +275,7 @@
 | **learning-rate finder** | A short training run in which the learning rate grows after every step; the loss curve shows the useful range. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **learning-rate schedule** | A plan that changes the learning rate during the training, usually from large to small. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
 | **least squares** | Choosing the line (or plane) with the smallest sum of squared errors. | [M02-06](../01-math/02-linear-algebra/06-linear-systems-least-squares/) |
+| **lemmatization** | Looking up the basic form of a word in a dictionary: "feet" becomes "foot". | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **lift** | How many times as often as usual B is bought when A is in the basket; mixed basket sizes push it above 1 by chance. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **linearly separable** | Two classes that a straight line (or a flat surface) can separate without a mistake. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
@@ -318,6 +320,7 @@
 |---|---|---|
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **negative sample** | A random word shown as a wrong neighbour while training word vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
+| **NLP** | Natural language processing: computers that work with human language. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **non-maximum suppression (NMS)** | Keeping the best of many overlapping boxes and removing its duplicates. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
 | **normal distribution** | The symmetric bell curve, set by a mean and a standard deviation. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
@@ -433,6 +436,7 @@
 | **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |
 | **state_dict** | A dictionary with all weights of a PyTorch network, used for saving and loading. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **stationary** | Said of a series whose mean, spread and memory don't change over time. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
+| **stemming** | Cutting off the endings of words by simple rules, so that "bored" and "boring" become the same; the result may be no real word. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
@@ -507,3 +511,4 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **z-score** | How many standard deviations a value is from the mean. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **Zipf's law** | In most texts, the word in place 100 of the ranking is about 10 times rarer than the one in place 10. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |

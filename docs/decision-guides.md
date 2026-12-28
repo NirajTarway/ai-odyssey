@@ -144,6 +144,7 @@ flowchart TD
 | Text or measurements in order | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/): start with counting or lags, then a recurrent network |
 | Long sequences with a recurrent network | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/): LSTM or GRU, never a plain RNN; forget gate near "keep" |
 | Text, but few labelled examples | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/): start with pretrained word vectors; with thousands of examples, compare with counting words |
+| Sort texts by topic or opinion | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/): first TF-IDF with logistic regression. It's the ruler for everything larger |
 | Text to text (translate, normalise) | [M13-04](../04-deep-learning/13-sequence-models/04-attention/): never without attention; for real languages, a pretrained transformer |
 | Understanding or writing? | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/): encoder for understanding (classify, search), decoder for writing, both together for translating |
 | Which temperature for writing? | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/): low (0 to 0.3) for facts and code, about 0.7 to 1 for ideas and stories; add top-k or top-p against rare slips |
