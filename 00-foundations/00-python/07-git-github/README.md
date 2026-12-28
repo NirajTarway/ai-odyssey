@@ -159,8 +159,9 @@ That's the whole everyday loop: **edit → `git status` → `git add` → `git c
 
 | You want to... | Command |
 |---|---|
-| throw away unsaved edits to a file (back to the last commit) | `git restore notes.md` |
+| throw away edits that you haven't staged yet | `git restore notes.md` |
 | unstage a file (keep the edits, take it out of the next commit) | `git restore --staged notes.md` |
+| throw away edits that you've already staged with `git add` | `git restore --staged notes.md`, then `git restore notes.md` |
 | see an old version of a file | `git show 7308587:notes.md` |
 | undo a commit that was already pushed, safely | `git revert <hash>`: a new commit that reverses it |
 
@@ -178,7 +179,7 @@ __pycache__/
 .env
 ```
 
-After creating it, `git status` no longer lists those files. Commit the `.gitignore` itself. This tutorial's own [`.gitignore`](../../../.gitignore) is a fuller example.
+After creating it, `git status` no longer lists those files. Commit the `.gitignore` itself. It only works for files that Git doesn't track yet. If you've already committed one, stop tracking it with `git rm --cached <file>` (for a folder: `git rm -r --cached <folder>`) and commit. The file stays on your disk, and the old versions stay in the history. This tutorial's own [`.gitignore`](../../../.gitignore) is a fuller example.
 
 > **Never commit a password or API key**, not even for a minute. Deleting it in a later commit doesn't help: it stays in the history, and public repositories are scanned by bots within minutes. If it happens, cancel the key (create a new one) right away. Later modules keep keys in a `.env` file, which is ignored.
 
@@ -200,9 +201,10 @@ From now on: **commit locally, `git push` to back up.** On another computer, `gi
 
 ## 5. Clone this tutorial and keep it up to date
 
-To get every lesson on your computer (M00-01 used this command; now you know what it does):
+To get every lesson on your computer (M00-01 used this command; now you know what it does). If you already have the `ai-odyssey` folder from M00-01, skip the clone and just `cd` into it. Otherwise, first **leave your notes folder**: a repository inside another repository confuses Git.
 
 ```bash
+cd ..                # out of my-ds-notes
 git clone https://github.com/NirajTarway/ai-odyssey.git
 cd ai-odyssey
 ```
@@ -222,7 +224,18 @@ The cleanest set-up uses **your own fork** (so you can push your work to GitHub)
 **Once:**
 
 1. On the [tutorial's GitHub page](https://github.com/NirajTarway/ai-odyssey), click **Fork**. You now have `github.com/<your-username>/ai-odyssey`.
-2. Clone **your fork**, and add the original as a second remote called `upstream`:
+2. Connect your computer to the fork. Which way depends on whether you already have the tutorial.
+
+   **You have it already** (from Part 5 or M00-01). Go into its folder, give the original the name `upstream`, and make your fork the new `origin`:
+
+```bash
+cd ai-odyssey        # skip this if you're already in it
+git remote rename origin upstream
+git remote add origin https://github.com/<your-username>/ai-odyssey.git
+git remote -v        # origin = your fork, upstream = the original
+```
+
+   **You don't have it yet.** Clone **your fork**, and add the original as a second remote called `upstream`:
 
 ```bash
 git clone https://github.com/<your-username>/ai-odyssey.git
@@ -299,7 +312,9 @@ Colab can save a notebook straight to GitHub, no terminal needed: **File → Sav
 | `You have divergent branches and need to specify how to reconcile them` | run `git config --global pull.rebase false` once, then `git pull` again |
 | `warning: ... LF will be replaced by CRLF` (Windows) | harmless: Git converts line endings between Windows and other systems |
 | `CONFLICT (content): Merge conflict in ...` | both sides changed the same lines. Open the file, keep the right version between the `<<<<<<<` / `=======` / `>>>>>>>` markers, delete the markers, then `git add` the file and `git commit`. For a notebook, it's simpler to keep one side whole: `git checkout --theirs <file>` (or `--ours`), then `git add` |
-| the `.venv` folder or a data file appears in `git status` | add it to `.gitignore` |
+| the `.venv` folder or a data file appears in `git status` | add it to `.gitignore`; if it was already committed, also `git rm -r --cached <name>` |
+| `warning: adding embedded git repository` | you cloned one repository inside another. Take it out again with `git rm --cached -f <folder>`, and move the folder somewhere else |
+| `fatal: destination path 'ai-odyssey' already exists` | you've cloned the tutorial before: use the first way in Part 6 |
 | a password or key was committed | treat it as public: cancel it and make a new one; deleting the line isn't enough |
 
 ## Summary
@@ -314,7 +329,7 @@ Colab can save a notebook straight to GitHub, no terminal needed: **File → Sav
 
 Do them in a terminal; check with the solutions below each one.
 
-**1. A repository from scratch.** Create a folder `git-practice`, make it a repository, add a file `plan.md` with three lines, and commit it. Change the second line, look at the change with `git diff`, and commit again. How many commits does `git log --oneline` show?
+**1. A repository from scratch.** Leave the other repositories first (`cd ..`). Create a folder `git-practice`, make it a repository, add a file `plan.md` with three lines, and commit it. Change the second line, look at the change with `git diff`, and commit again. How many commits does `git log --oneline` show?
 
 <details>
 <summary>Solution</summary>
