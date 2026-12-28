@@ -2,19 +2,32 @@
 
 *M00 Python for Data Science · Part 0: Foundations · Lesson 7 of 8*
 
-This lesson has no notebooks: Git runs in a **terminal**, not in Python. Read it with a terminal open beside it and type the commands as you go. Optional exercises, with solutions, are at the end.
+| Notebook | Open |
+|---|---|
+| Lesson walkthrough | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/00-foundations/00-python/07-git-github/lesson.ipynb) |
+| Interactive playground | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/00-foundations/00-python/07-git-github/interactive.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/00-foundations/00-python/07-git-github/exercises.ipynb) |
+| Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NirajTarway/ai-odyssey/blob/main/00-foundations/00-python/07-git-github/solutions.ipynb) |
+
+The notebooks run **real Git** in a throwaway practice folder, with a stand-in for GitHub: no account, no installation in Colab, and nothing can break. This README is the companion for **your own terminal**: installing Git, signing in to the real GitHub, and saving your course work there.
 
 ## At a glance
 
 | | |
 |---|---|
-| **You will learn to** | • explain what version control is and why every data project uses it<br>• create a repository and save snapshots with **`init`, `add`, `commit`**<br>• see what changed with **`status`, `diff` and `log`**, and undo a mistake<br>• put a project on **GitHub** with **`push`**<br>• **clone** this tutorial, keep it up to date, and save your exercise work on your own **branch** |
-| **Before you start** | [M00-01 Setting up your environment](../01-setup/) (a terminal; Python isn't needed here). Optional: a free [GitHub](https://github.com/) account for Parts 4 and 6. |
-| **Time** | about 60 minutes, plus 30 for the exercises |
-| **Compute** | any computer with Git installed. Using only Colab? Read Parts 1-2, then jump to [Colab and GitHub](#7-colab-and-github). |
-| **Data** | none |
+| **You will learn to** | • explain what version control is and why every data project uses it<br>• create a repository and save snapshots with **`init`, `add`, `commit`**<br>• see what changed with **`status`, `diff` and `log`**, and undo a mistake<br>• keep data and passwords out with **`.gitignore`**<br>• try ideas on a **branch**, merge them, and solve a **conflict**<br>• put a project on **GitHub** with **`push`**, and fix a rejected push<br>• **clone** this tutorial, keep it up to date, and save your exercise work on your own **branch** |
+| **Before you start** | [M00-01 Setting up your environment](../01-setup/) (notebooks, or a terminal). Optional: a free [GitHub](https://github.com/) account for Parts 4 and 6. |
+| **Time** | about 60 minutes for the lesson, 60 for the exercises, 30 for setting up your own computer with this README |
+| **Compute** | any computer with Git installed, or Colab, where Git is ready. Using only Colab? Do the notebooks, then read [Colab and GitHub](#7-colab-and-github). |
+| **Data** | none: the notebooks make their own small files |
 
 ## The picture
+
+![A project's history as ten dots in a row, one per commit. One orange dot, "Try an idea", leaves the line on a branch and joins it again at the last dot, a merge.](images/history-with-a-branch.png)
+
+*Every dot is a saved state of the whole project. A branch leaves the line, and a merge brings it back.*
+
+## The four places
 
 ```mermaid
 flowchart LR
@@ -24,7 +37,7 @@ flowchart LR
     G -- "git pull" --> W
 ```
 
-*Git in one picture: choose changes, save them with a note, and copy them online. The rest of this lesson walks along these four arrows.*
+*Git in one picture: choose changes, save them with a note, and copy them online. Section 1 of the playground lets you watch a file travel along these arrows.*
 
 ## Why it matters
 
@@ -47,6 +60,30 @@ Think of a video game's **save points**. You play (edit files); when you reach a
 | push / pull | upload your commits to a remote / download and merge new ones | `git push`, `git pull` |
 | clone | download a whole repository, with its history | `git clone <url>` |
 | fork | your own copy of someone else's repository on GitHub | the **Fork** button |
+
+## Notebooks in this lesson
+
+| Playground section | What you do |
+|---|---|
+| **The four places** | ▶ watch one file travel from your folder to GitHub (works without a kernel) |
+| **Time machine** | slide through the versions of a file (works without a kernel) |
+| **A history grows** | ▶ branches split and join, command by command (works without a kernel) |
+| A project in 3D | rotate files, commits and sizes (works without a kernel) |
+| Which undo? | try every undo command on every kind of mistake |
+| `.gitignore` lab | write patterns, and Git says which line was responsible |
+| **Git sandbox** | press buttons or type commands, make a conflict and solve it |
+| Quiz | seven questions |
+
+**Exercises** (each with a check that looks into your repository):
+
+1. A repository from scratch.
+2. Three accidents, three kinds of undo.
+3. Keep the junk out.
+4. An idea on a branch.
+5. Solve a conflict.
+6. Challenge: your course work, with updates from the original.
+
+The rest of this page is for **your own terminal**. It walks through the same steps with the real GitHub.
 
 ## 1. Install and introduce yourself
 
@@ -325,82 +362,11 @@ Colab can save a notebook straight to GitHub, no terminal needed: **File → Sav
 - `.gitignore` keeps environments, data, outputs and secrets out of the repository.
 - Clone the tutorial and `git pull` for updates; to keep your own work, **fork**, work on **copies** in a **branch**, and `git merge main` after updating from `upstream`.
 
-## Optional exercises
+## In your own terminal
 
-Do them in a terminal; check with the solutions below each one.
+Do exercises 1 to 5 of the [exercise notebook](exercises.ipynb) once more in a real terminal: leave the other repositories first (`cd ..`), and use an editor in place of `write`. Then the real thing:
 
-**1. A repository from scratch.** Leave the other repositories first (`cd ..`). Create a folder `git-practice`, make it a repository, add a file `plan.md` with three lines, and commit it. Change the second line, look at the change with `git diff`, and commit again. How many commits does `git log --oneline` show?
-
-<details>
-<summary>Solution</summary>
-
-```bash
-mkdir git-practice
-cd git-practice
-git init
-# create plan.md with three lines in your editor
-git add plan.md
-git commit -m "Add a three-line plan"
-# edit the second line
-git diff                 # one line with -, one with +
-git add plan.md
-git commit -m "Reword step 2"
-git log --oneline        # 2 commits
-```
-
-Changing a line shows up in `git diff` as one removed line (`-`) and one added line (`+`).
-
-</details>
-
-**2. Undo.** In `git-practice`, delete all the text in `plan.md` and save. Get it back without retyping it.
-
-<details>
-<summary>Solution</summary>
-
-```bash
-git status               # modified: plan.md
-git restore plan.md      # back to the last commit
-```
-
-This works because the text was committed. Uncommitted text can't be recovered this way.
-
-</details>
-
-**3. Ignore.** In `git-practice`, create a folder `data` with a file `big.csv`, and a file `.env` containing `API_KEY=123`. Make `git status` stop listing both.
-
-<details>
-<summary>Solution</summary>
-
-Create `.gitignore` containing:
-
-```text
-data/
-.env
-```
-
-Then `git status` lists only `.gitignore` itself; commit it with `git add .gitignore` and `git commit -m "Ignore data and secrets"`.
-
-</details>
-
-**4. A branch.** In `git-practice`, create a branch `idea`, add a file `idea.md` and commit it. Switch back to `main`: is `idea.md` still in the folder? Then merge the branch into `main`.
-
-<details>
-<summary>Solution</summary>
-
-```bash
-git switch -c idea
-# create idea.md
-git add idea.md
-git commit -m "Try an idea"
-git switch main          # idea.md disappears from the folder: it exists only on the branch
-git merge idea           # now main has it too
-```
-
-Switching branches changes the files on disk to match that branch: Git keeps the other version safely in the repository.
-
-</details>
-
-**5. Your course work on GitHub** (needs a GitHub account). Fork this tutorial, clone your fork, add `upstream`, create the `my-work` branch, copy this module's [M00-05 exercises](../05-pandas-essentials/exercises.ipynb) into `my-work/`, commit and push. Check on GitHub that the branch is there (the branch menu above the file list).
+**Your course work on GitHub** (needs a GitHub account). Fork this tutorial, clone your fork, add `upstream`, create the `my-work` branch, copy this module's [M00-05 exercises](../05-pandas-essentials/exercises.ipynb) into `my-work/`, commit and push. Check on GitHub that the branch is there (the branch menu above the file list).
 
 <details>
 <summary>Solution</summary>

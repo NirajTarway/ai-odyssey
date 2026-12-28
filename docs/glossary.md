@@ -1,8 +1,14 @@
 # Glossary
 
-379 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+385 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
-[1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
+[.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
+
+## .
+
+| Term | Meaning | Lesson |
+|---|---|---|
+| **.gitignore** | The list of files that Git should leave out, such as data and passwords. | [M00-07](../00-foundations/00-python/07-git-github/) |
 
 ## 1
 
@@ -64,6 +70,7 @@
 | **bottleneck** | The narrow middle of a network that everything must go through, so that only the typical survives. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **branch** | In Git, a label on a commit that moves along with your work, so that you can try ideas beside the main line. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
 
 ## C
@@ -86,6 +93,7 @@
 | **cold start** | The problem that a recommender knows nothing yet about a new person or a new item. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collaborative filtering** | Recommending what people with similar behaviour liked, without knowing anything about the items. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
+| **commit** | A saved snapshot of a project, with a note, an author and an ID. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **computational graph** | A calculation drawn as a network of simple steps. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
 | **conditional generator** | A generator that is also told what it should draw, for example a kind or a sentence. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **conditional probability** | The probability of A among only the cases where B happened, written P(A given B). | [M01-10](../01-math/01-statistics/10-conditional-probability-bayes/) |
@@ -302,6 +310,7 @@
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **mean average precision (mAP)** | The grade of a detector: the area under the precision-recall curve, averaged over all kinds (and often over several IoU levels). | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
+| **merge conflict** | Two sides changed the same line, and Git asks a person to choose. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **mixture of experts** | Many feed-forward parts per block, and a switch that sends each word to only a few of them. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **MixUp** | Laying two pictures over each other and mixing their labels in the same proportion. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
@@ -391,6 +400,7 @@
 | **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **reparameterization trick** | Writing a random number as middle + width times luck, so that slopes can flow through it. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
+| **repository** | A project folder whose whole history Git keeps. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
@@ -431,6 +441,7 @@
 | **soft clustering** | Clustering that gives each point a probability for every group instead of one label. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **softmax** | Turns a list of scores into probabilities that add up to 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **stacking** | Training a small model on the out-of-fold predictions of several others to combine them. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
+| **staging area** | Git's waiting room: the changes chosen for the next commit. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **standard deviation** | The typical distance of values from their mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **standard error** | The standard deviation of an estimate across repeated samples. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **standardization** | Subtracting the mean and dividing by the standard deviation. | [M04-07](../02-data-science/04-data-wrangling/07-scaling-normalization-transforms/) |

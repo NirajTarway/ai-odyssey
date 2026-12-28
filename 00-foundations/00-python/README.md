@@ -21,4 +21,4 @@ Everything you need of Python to follow the rest of the course, taught on real d
 | 07 | [Git and GitHub for learners](07-git-github/) | ready |
 | 08 | [Self-check quiz](08-self-check-quiz/) | ready |
 
-Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab. Lesson 07 (Git) is the exception: a README to follow in your terminal.
+Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

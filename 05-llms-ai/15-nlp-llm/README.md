@@ -6,6 +6,8 @@ How language models read, represent and write text.
 
 **Before you start:** M13.
 
+**Slides:** [the module in pictures](../../slides/M15-nlp-llm.pdf) (PDF): one figure and the key points for every lesson so far.
+
 ## Lessons
 
 | # | Lesson | Status |
