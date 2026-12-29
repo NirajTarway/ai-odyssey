@@ -39,7 +39,7 @@ flowchart LR
 ```
 
 <!-- progress -->
-**137 of 172 lessons are ready.** Modules without a note are complete.
+**138 of 172 lessons are ready.** Modules without a note are complete.
 
 | Part | Modules |
 |---|---|
@@ -48,7 +48,7 @@ flowchart LR
 | [2 · Data Science](02-data-science/) | [M04 Data Wrangling & SQL](02-data-science/04-data-wrangling/) · [M05 EDA & Visualization](02-data-science/05-eda-viz/) · [M06 Feature Engineering](02-data-science/06-feature-engineering/) · [*capstone*](02-data-science/capstone/) |
 | [3 · Machine Learning](03-machine-learning/) | [M07 ML Foundations](03-machine-learning/07-ml-foundations/) · [M08 Supervised Learning](03-machine-learning/08-supervised/) · [M09 Unsupervised Learning](03-machine-learning/09-unsupervised/) · [M10 Applied ML & Ethics](03-machine-learning/10-applied-ml/) · [*capstone*](03-machine-learning/capstone/) |
 | [4 · Deep Learning](04-deep-learning/) | [M11 Neural Network Foundations](04-deep-learning/11-nn-foundations/) · [M12 Computer Vision](04-deep-learning/12-cnn-vision/) · [M13 Sequences & Transformers](04-deep-learning/13-sequence-models/) · [M14 Generative Models](04-deep-learning/14-generative/) · [*capstone*](04-deep-learning/capstone/) |
-| [5 · LLMs & AI](05-llms-ai/) | [M15 NLP & LLM Basics](05-llms-ai/15-nlp-llm/) *(3 of 7 ready)* · [M16 Prompting & RAG](05-llms-ai/16-prompt-rag/) *(planned)* · [M17 Reinforcement Learning](05-llms-ai/17-rl/) *(planned)* · [M18 Fine-tuning & Alignment](05-llms-ai/18-fine-tuning/) *(planned)* · [M19 Agentic AI](05-llms-ai/19-agents/) *(planned)* · [*capstone*](05-llms-ai/capstone/) *(planned)* |
+| [5 · LLMs & AI](05-llms-ai/) | [M15 NLP & LLM Basics](05-llms-ai/15-nlp-llm/) *(4 of 7 ready)* · [M16 Prompting & RAG](05-llms-ai/16-prompt-rag/) *(planned)* · [M17 Reinforcement Learning](05-llms-ai/17-rl/) *(planned)* · [M18 Fine-tuning & Alignment](05-llms-ai/18-fine-tuning/) *(planned)* · [M19 Agentic AI](05-llms-ai/19-agents/) *(planned)* · [*capstone*](05-llms-ai/capstone/) *(planned)* |
 | [6 · Production](06-production/) | [M20 MLOps & Deployment](06-production/20-mlops/) *(planned)* · [*capstone*](06-production/capstone/) *(planned)* |
 <!-- /progress -->
 

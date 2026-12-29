@@ -1,6 +1,6 @@
 # Glossary
 
-397 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+403 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -135,6 +135,7 @@
 | **decision boundary** | The line or surface where a classifier switches from one class to another. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
 | **decision tree** | A model that asks yes/no questions about one feature at a time and answers with the majority or mean of the group a case ends up in. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **decoder** | The part of a network that writes the output, step by step. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
+| **decoding** | Turning the chances of a language model into text, one token at a time. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **decomposition** | Splitting a time series into trend, season and rest. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **deepfake** | A generated picture or video that shows real people in things that never happened. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **demographic parity** | A fairness rule: every group gets a yes equally often. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
@@ -211,6 +212,7 @@
 | **gradient clipping** | Shortening all slopes by the same factor if their norm is above a limit. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
+| **greedy decoding** | Always taking the most likely token. The same as temperature 0. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **GRU** | Gated recurrent unit: a simpler relative of the LSTM with two gates and no separate cell. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## H
@@ -405,6 +407,7 @@
 | **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **reparameterization trick** | Writing a random number as middle + width times luck, so that slopes can flow through it. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
+| **repetition penalty** | Tokens that already stand in the text get a lower score. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **repository** | A project folder whose whole history Git keeps. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
@@ -421,6 +424,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **saliency map** | A picture that shows how much each place counts for the answer of a model. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
+| **sampling (of tokens)** | Drawing the next token by lot, with the chances that the model gives. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **sampling bias** | Error from a sample that doesn't represent the population. More data doesn't fix it. | [M01-20](../01-math/01-statistics/20-sampling-sampling-distributions/) |
 | **SARIMA** | A forecasting model built from past values, differences and past surprises, also for the season. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
@@ -482,7 +486,9 @@
 | **tidy data** | One variable per column, one observation per row. | [M04-08](../02-data-science/04-data-wrangling/08-tidy-data-reshaping/) |
 | **token** | The piece of text that a model reads: a letter, a piece of a word, or a word. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **tokenizer** | The program that cuts a text into tokens and gives each one its number; every language model has its own. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
+| **top-k** | Only the k most likely tokens may take part in the draw. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **top-k sampling** | Drawing the next token only from the k most likely ones. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **top-p (nucleus sampling)** | Only the smallest group of top tokens that together reach the chance p may take part in the draw. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **top-p sampling** | Drawing the next token only from the best ones that together have the chance p. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **train mode and eval mode** | The two states of a PyTorch network; dropout and batch norm behave differently in them. | [M11-07](../04-deep-learning/11-nn-foundations/07-regularization/) |
 | **transfer learning** | Using a model trained on one task as the starting point for another one. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
