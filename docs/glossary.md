@@ -1,6 +1,6 @@
 # Glossary
 
-420 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+424 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -190,6 +190,7 @@
 | **feature extraction (deep learning)** | Using a frozen pretrained network to describe the data, and training only a new head. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **feature map** | The result of one kernel: how strongly its pattern is present at each place. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **feedback loop** | A model that learns from data it has influenced itself, so that its habits get stronger. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
+| **few-shot prompting** | Putting a few solved examples in front of the question. No weight of the model changes. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
 | **fine-tuning** | Training a pretrained network further on your own data, with small steps. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **forward pass** | Computing the output of a network from its input, layer by layer. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
 | **foundation model** | A large model that was trained once, at great cost, and is then used for many tasks. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
@@ -391,7 +392,9 @@
 | **precision@k** | The share of the first k suggestions that were hits. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **pretrained network** | A network whose weights were already trained, usually on a large public dataset. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
+| **prompt** | The text that a language model gets before it answers. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
 | **prompt caching** | The provider keeps a text it has already read, and reads it again for a small part of the price. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
+| **prompt engineering** | Improving a prompt step by step, and measuring each step with a test. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
 | **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
@@ -557,4 +560,5 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **z-score** | How many standard deviations a value is from the mean. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
+| **zero-shot prompting** | Asking a model without any solved example. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
 | **Zipf's law** | In most texts, the word in place 100 of the ranking is about 10 times rarer than the one in place 10. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |

@@ -10,7 +10,7 @@ Getting reliable work out of a language model: good prompts, and answers grounde
 
 | # | Lesson | Status |
 |---|---|---|
-| 01 | [Prompt engineering basics](01-prompt-engineering-basics/) | planned |
+| 01 | [Prompt engineering basics](01-prompt-engineering-basics/) | ready |
 | 02 | [Advanced prompting techniques](02-advanced-prompting-techniques/) | planned |
 | 03 | [Embeddings and semantic search](03-embeddings-semantic-search/) | planned |
 | 04 | [Vector databases](04-vector-databases/) | planned |
