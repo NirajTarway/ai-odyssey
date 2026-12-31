@@ -6,7 +6,7 @@ How language models read, represent and write text.
 
 **Before you start:** M13.
 
-**Slides:** [the module in pictures](../../slides/M15-nlp-llm.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M15-nlp-llm.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -18,6 +18,6 @@ How language models read, represent and write text.
 | 04 | [Decoding: temperature, top-k and top-p](04-temperature-top-k-top-p/) | ready |
 | 05 | [Running LLMs locally](05-running-llms-locally/) | ready |
 | 06 | [Using hosted LLM APIs (optional)](06-using-hosted-llm-apis/) | ready |
-| 07 | [LLM limitations](07-llm-limitations/) | planned |
+| 07 | [LLM limitations](07-llm-limitations/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

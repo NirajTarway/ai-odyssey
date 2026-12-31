@@ -1,6 +1,6 @@
 # Glossary
 
-414 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+420 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -217,12 +217,14 @@
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **greedy decoding** | Always taking the most likely token. The same as temperature 0. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
+| **ground truth** | The known right answers that the answers of a model are compared with. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **GRU** | Gated recurrent unit: a simpler relative of the LSTM with two gates and no separate cell. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## H
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **hallucination** | A text from a language model that sounds right but is made up. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **HDBSCAN** | A form of DBSCAN that copes with groups of different density. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **He initialisation** | Random starting weights with the variance 2 / number of inputs, made for ReLU. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **Hessian** | The matrix of second derivatives: the curvature of a function. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
@@ -275,6 +277,7 @@
 | **kernel** | A function that gives the dot product of two points in a lifted space without lifting them; it acts as a measure of similarity. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **kernel (filter)** | The small table of weights that a convolution slides over a picture. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **KL divergence** | The extra surprise from using the wrong distribution. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
+| **knowledge cutoff** | The day when the training data of a model ends. It can't know what happened later. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **kurtosis** | How heavy the tails are: how prone the data is to extreme values. | [M01-05](../01-math/01-statistics/05-kurtosis/) |
 | **KV cache** | Keeping the keys and values of the earlier tokens, so that only the new one must be calculated. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 
@@ -302,6 +305,7 @@
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **lost in the middle** | A language model uses the start and the end of a long text better than the middle. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **LSTM** | Long short-term memory: a recurrent network with a second memory (the cell) and three gates. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## M
@@ -403,6 +407,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **RAG** | Retrieval-augmented generation: a search finds the right text, and the language model reads it before it answers. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **random forest** | Many decision trees, each grown on a bootstrap sample and with a random choice of features at every question, that vote. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **random variable** | A number decided by chance. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
@@ -441,6 +446,7 @@
 | **scaling laws** | The observation that the loss of language models falls steadily with more weights, text and computing time. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
+| **self-consistency** | Asking the same question several times and taking the most frequent answer. If the answers differ a lot, be careful. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **self-supervised learning** | Learning without labels: the task is made from the data itself, for example guessing a hidden part. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **sentiment analysis** | Deciding whether a text is positive or negative. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
