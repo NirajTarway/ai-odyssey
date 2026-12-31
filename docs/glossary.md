@@ -1,6 +1,6 @@
 # Glossary
 
-408 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+414 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -31,6 +31,7 @@
 | **analogy (word vectors)** | a is to b as c is to ...?, answered with b − a + c. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **API key** | A secret text that tells a provider who is asking and who pays. It never belongs in the code. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **architecture** | The plan of a network: which layers, how wide, and how they're connected. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **artificial neuron** | A weighted sum of the inputs plus a bias, followed by an activation function. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
@@ -175,6 +176,7 @@
 | **estimator** | A recipe for guessing an unknown value from data. In scikit-learn, any object with `fit`. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **expected value** | The long-run average of a random variable. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **exploding gradient** | The blame grows from layer to layer until the numbers overflow. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
+| **exponential backoff** | Waiting before each new try, and doubling the waiting time after each failure, with a bit of randomness. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **exponential distribution** | The waiting time between events that happen at a constant random rate. | [M01-14](../01-math/01-statistics/14-continuous-distributions/) |
 | **exponential smoothing** | Forecasting with running averages in which old values fade away. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 
@@ -385,6 +387,7 @@
 | **precision@k** | The share of the first k suggestions that were hits. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **pretrained network** | A network whose weights were already trained, usually on a large public dataset. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
+| **prompt caching** | The provider keeps a text it has already read, and reads it again for a small part of the price. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
@@ -403,6 +406,7 @@
 | **random forest** | Many decision trees, each grown on a bootstrap sample and with a random choice of features at every question, that vote. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **random variable** | A number decided by chance. | [M01-11](../01-math/01-statistics/11-random-variables-expectation-variance/) |
 | **rank** | The number of independent directions in a matrix. | [M02-05](../01-math/02-linear-algebra/05-determinant-inverse-rank/) |
+| **rate limit** | The largest number of requests or tokens that a customer may send per minute. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
@@ -466,6 +470,7 @@
 | **stemming** | Cutting off the endings of words by simple rules, so that "bored" and "boring" become the same; the result may be no real word. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **stochastic gradient descent (SGD)** | Gradient descent that uses a small random batch for each step. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
+| **streaming (of an answer)** | Sending each piece of an answer as soon as it is written. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **subword** | A piece of a word, such as "un" or "able", used as a token, so that no word is unknown. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **summary token** | An extra vector that collects from all others and gives the answer; also called class token. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
@@ -474,6 +479,7 @@
 | **support vector** | A training point that touches the margin or stands in it. Only these points decide where an SVM's boundary runs. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **surrogate model** | A simple model that imitates the predictions of a complex one, to explain it. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |
 | **symmetry problem** | Neurons that start with equal weights stay equal; random starting weights prevent it. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
+| **system prompt** | Rules from the developer that stand above the conversation with a language model. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 
 ## T
 

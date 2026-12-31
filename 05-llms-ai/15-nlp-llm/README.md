@@ -17,7 +17,7 @@ How language models read, represent and write text.
 | 03 | [How large language models work](03-how-llms-work/) | ready |
 | 04 | [Decoding: temperature, top-k and top-p](04-temperature-top-k-top-p/) | ready |
 | 05 | [Running LLMs locally](05-running-llms-locally/) | ready |
-| 06 | [Using hosted LLM APIs (optional)](06-using-hosted-llm-apis/) | planned |
+| 06 | [Using hosted LLM APIs (optional)](06-using-hosted-llm-apis/) | ready |
 | 07 | [LLM limitations](07-llm-limitations/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.
