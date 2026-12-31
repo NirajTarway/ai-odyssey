@@ -1,6 +1,6 @@
 # Glossary
 
-403 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+408 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -87,6 +87,7 @@
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
 | **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
 | **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
+| **chat template** | The rule that turns a list of chat messages into the one text that the model reads. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **classifier-free guidance** | Exaggerating the difference between the guess with and without an order: the order counts more, and the variety falls. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
@@ -202,6 +203,7 @@
 | **generative adversarial network (GAN)** | A generator and a discriminator that train against each other. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
 | **generative model** | A model of the data itself, which can create new examples. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **generator** | The forger of a GAN: a network that turns random numbers into an example, and never sees a real one. | [M14-03](../04-deep-learning/14-generative/03-generative-adversarial-networks/) |
+| **GGUF** | A common file format for quantized language models, used by Ollama and llama.cpp. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **Gini impurity** | How mixed a group is: the chance that two random members belong to different classes. Zero for a pure group. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 | **global average pooling** | Replacing each feature map by its average, before the last layer. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **GloVe** | Word vectors learned from how often words occur together (Stanford, 2014). | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
@@ -349,6 +351,7 @@
 |---|---|---|
 | **object detection** | Finding the objects in a picture: a box and a kind for each of them. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **occlusion test** | Covering one part of the input after the other to see which one matters for the answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
+| **Ollama** | A free program that runs language models on your own computer and answers other programs. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **one-hot vector** | Zeros with a single 1; every category gets its own axis. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
@@ -389,6 +392,8 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **quantization** | Storing the weights of a model with fewer bits, as whole numbers on a coarse ruler. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
+| **quantization-aware training (QAT)** | Training in which the model already calculates with rounded weights, so that it gets used to them. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **query, key, value** | The three roles in attention: what do I need, what is found here, what do you get here. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 
 ## R

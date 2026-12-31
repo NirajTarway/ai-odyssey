@@ -151,6 +151,7 @@ flowchart TD
 | Understanding or writing? | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/): encoder for understanding (classify, search), decoder for writing, both together for translating |
 | Which temperature for writing? | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/): low (0 to 0.3) for facts and code, about 0.7 to 1 for ideas and stories; add top-k or top-p against rare slips |
 | Set temperature, top-k and top-p | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/): 0 to 0.2 for facts and extraction; 0.6 to 0.8 with top-p 0.9 to 0.95 for chats; 0.8 to 1 for stories. Turn one knob at a time |
+| Choose a local model | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/): file at most two thirds of your memory; Q4_K_M; rather a larger model than more bits; set `num_ctx` for long texts |
 | Photos: CNN or transformer? | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/): few photos: a frozen pretrained model plus a simple classifier; training from zero: a CNN, unless you have millions |
 | Short codes for pictures, a map, or an alarm for the unusual | [M14-01](../04-deep-learning/14-generative/01-autoencoders/): PCA first; an autoencoder for very short codes and for pictures |
 | Inventing pictures | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/): a VAE is quick and easy to train, but blurry; for sharp pictures, use a pretrained diffusion model |
