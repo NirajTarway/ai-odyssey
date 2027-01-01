@@ -17,7 +17,7 @@ Getting reliable work out of a language model: good prompts, and answers grounde
 | 03 | [Embeddings and semantic search](03-embeddings-semantic-search/) | ready |
 | 04 | [Vector databases](04-vector-databases/) | ready |
 | 05 | [Building a RAG pipeline](05-rag-pipeline/) | ready |
-| 06 | [Advanced RAG](06-advanced-rag/) | planned |
+| 06 | [Advanced RAG](06-advanced-rag/) | ready |
 | 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | planned |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

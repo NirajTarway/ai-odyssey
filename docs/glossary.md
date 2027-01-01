@@ -1,6 +1,6 @@
 # Glossary
 
-448 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+455 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -83,6 +83,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **calibration** | Adjusting a model so that its probabilities match real frequencies: of the cases it calls 70% likely, about 70% happen. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **candidate pool** | The passages that a fast search hands to the reranker. What isn't in the pool stays lost. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **catastrophic forgetting** | A network learns something new and loses what it could do before. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **categorical data** | Data that says which group something belongs to. | [M01-01](../01-math/01-statistics/01-types-of-data/) |
 | **causal mask** | A table that hides the future: each place sees only itself and the past. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
@@ -246,6 +247,8 @@
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **Huber loss** | Squared error for small errors, a straight line for large ones; robust against outliers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **human oversight** | A person with the time, the knowledge and the right to overrule a model. | [M10-05](../03-machine-learning/10-applied-ml/05-ethics-case-studies/) |
+| **hybrid search** | A search by words and a search by meaning, combined into one list. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
+| **HyDE** | Searching with an answer that a model has invented, because it sounds more like the documents than the question does. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **hyperparameter** | A setting you choose before training, such as k in kNN. | [M07-08](../03-machine-learning/07-ml-foundations/08-hyperparameter-tuning/) |
 
 ## I
@@ -357,6 +360,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
+| **near miss (in RAG)** | A question whose subject is in the documents, but not its answer. Harder to refuse than a question about something else. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **negative sample** | A random word shown as a wrong neighbour while training word vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **NLP** | Natural language processing: computers that work with human language. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **non-maximum suppression (NMS)** | Keeping the best of many overlapping boxes and removing its duplicates. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -421,6 +425,7 @@
 |---|---|---|
 | **quantization** | Storing the weights of a model with fewer bits, as whole numbers on a coarse ruler. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **quantization-aware training (QAT)** | Training in which the model already calculates with rounded weights, so that it gets used to them. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
+| **query rewriting** | Turning a question into a better one before the search, for example a follow-up question into a complete one. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **query, key, value** | The three roles in attention: what do I need, what is found here, what do you get here. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 
 ## R
@@ -437,6 +442,7 @@
 | **recall of an index** | The share of the true nearest neighbours that an approximate search finds. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **reciprocal rank fusion (RRF)** | A way to combine several rankings by place, not by score: each list gives 1 / (60 + place) points. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **recurrent neural network (RNN)** | A network that reads a sequence step by step and carries a memory from one step to the next. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
@@ -444,6 +450,7 @@
 | **reparameterization trick** | Writing a random number as middle + width times luck, so that slopes can flow through it. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **repetition penalty** | Tokens that already stand in the text get a lower score. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **repository** | A project folder whose whole history Git keeps. | [M00-07](../00-foundations/00-python/07-git-github/) |
+| **reranker (cross-encoder)** | A model that reads a question and a passage together and scores how well they fit. Precise but slow, so it only sorts the candidates of a faster search. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
