@@ -1,6 +1,6 @@
 # Glossary
 
-435 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+441 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -32,6 +32,7 @@
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
 | **API key** | A secret text that tells a provider who is asking and who pays. It never belongs in the code. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
+| **approximate nearest neighbours (ANN)** | A search that looks only at a part of all vectors. It's fast, but it may miss some neighbours. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
 | **architecture** | The plan of a network: which layers, how wide, and how they're connected. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **artificial neuron** | A weighted sum of the inputs plus a bias, followed by an activation function. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
@@ -237,6 +238,7 @@
 | **hidden state** | The numbers that a recurrent network carries from step to step: its memory. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
 | **hierarchical clustering** | Building a tree of clusters by merging the two closest groups again and again. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
 | **hinge loss** | The loss of an SVM: zero for a point safely on the right side, and growing steadily once it enters the margin. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
+| **HNSW** | An index with a network of neighbours in several layers. A search walks from coarse to fine. Short for hierarchical navigable small world. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **hook** | A function that PyTorch calls whenever a layer has finished its calculation. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **horizon** | How far ahead a forecast looks. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **Huber loss** | Squared error for small errors, a straight line for large ones; robust against outliers. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
@@ -264,6 +266,7 @@
 | **intersection over union (IoU)** | The overlap of two boxes or areas: the shared area divided by the area covered by both. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **IQR** | Interquartile range: the width of the middle half of the data. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **Isolation Forest** | Anomaly detection by random cuts: strange points are alone after few cuts. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
+| **IVF (inverted file index)** | An index that sorts vectors into drawers with k-means and opens only the best drawers for a question. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 
 ## J
 
@@ -333,6 +336,7 @@
 | **mean pooling** | Taking the average of all token vectors, to get one vector for the whole text. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **merge conflict** | Two sides changed the same line, and Git asks a person to choose. | [M00-07](../00-foundations/00-python/07-git-github/) |
+| **metadata filter** | A condition on facts about a text, such as its topic or date, that the database checks exactly during the search. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **mixture of experts** | Many feed-forward parts per block, and a switch that sends each word to only a few of them. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **MixUp** | Laying two pictures over each other and mixing their labels in the same proportion. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
@@ -425,6 +429,7 @@
 | **rate limit** | The largest number of requests or tokens that a customer may send per minute. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **RBF kernel** | A similarity that is 1 for identical points and fades with distance; gamma sets how fast. | [M08-06](../03-machine-learning/08-supervised/06-support-vector-machines/) |
 | **recall** | Of the real positives, the share the model finds. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **recall of an index** | The share of the true nearest neighbours that an approximate search finds. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **recall@k** | The share of all relevant items that appear among the first k suggestions. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **recurrent neural network (RNN)** | A network that reads a sequence step by step and carries a memory from one step to the next. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
@@ -547,6 +552,7 @@
 | **variance** | The average squared distance from the mean. | [M01-03](../01-math/01-statistics/03-spread-variance-std-iqr/) |
 | **variational autoencoder (VAE)** | An autoencoder that gives every picture a small cloud instead of a point, so that random codes can be decoded, too. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **vector** | An ordered list of numbers, which is also an arrow in space. | [M02-01](../01-math/02-linear-algebra/01-vectors/) |
+| **vector database** | A database that stores vectors with ids, texts and metadata. It searches by similarity, filters, and can change and save its entries. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **vision transformer (ViT)** | A transformer that reads the patches of a picture like the words of a sentence. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 
 ## W
