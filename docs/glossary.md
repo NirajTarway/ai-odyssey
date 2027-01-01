@@ -1,6 +1,6 @@
 # Glossary
 
-424 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+429 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -86,6 +86,7 @@
 | **causal mask** | A table that hides the future: each place sees only itself and the past. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **cell (LSTM)** | The second memory of an LSTM; what is written there stays until a gate erases it. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **central limit theorem** | Averages of many independent values are approximately normal, whatever the data's shape, if the variance is finite. | [M01-16](../01-math/01-statistics/16-lln-and-clt/) |
+| **chain of thought** | Letting a language model write down its steps before the answer. The text is its scratch paper. | [M16-02](../05-llms-ai/16-prompt-rag/02-advanced-prompting-techniques/) |
 | **chain rule** | The slope of a function inside a function is the product of the slopes. The basis of backpropagation. | [M03-03](../01-math/03-calculus/03-differentiation-rules-chain-rule/) |
 | **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **chat template** | The rule that turns a list of chat messages into the one text that the model reads. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
@@ -267,6 +268,7 @@
 |---|---|---|
 | **Jacobian** | The matrix of first derivatives of a function with several outputs. | [M03-09](../01-math/03-calculus/09-jacobian-hessian-taylor/) |
 | **joint distribution** | The probabilities of every combination of two or more variables. | [M01-12](../01-math/01-statistics/12-joint-marginal-conditional/) |
+| **JSON** | A simple text format for data with named fields. Nearly every programming language can read it. | [M16-02](../05-llms-ai/16-prompt-rag/02-advanced-prompting-techniques/) |
 
 ## K
 
@@ -394,7 +396,9 @@
 | **prior and posterior** | What you believe before and after seeing the data. | [M01-29](../01-math/01-statistics/29-intro-bayesian-inference/) |
 | **prompt** | The text that a language model gets before it answers. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
 | **prompt caching** | The provider keeps a text it has already read, and reads it again for a small part of the price. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
+| **prompt chaining** | Splitting a job into small steps. The output of one step is the input of the next one, and code checks in between. | [M16-02](../05-llms-ai/16-prompt-rag/02-advanced-prompting-techniques/) |
 | **prompt engineering** | Improving a prompt step by step, and measuring each step with a test. | [M16-01](../05-llms-ai/16-prompt-rag/01-prompt-engineering-basics/) |
+| **prompt injection** | An attack: a text from outside contains orders for the language model that reads it. | [M16-02](../05-llms-ai/16-prompt-rag/02-advanced-prompting-techniques/) |
 | **proxy** | A column that stands in for another one, so that leaving out the second doesn't help. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **pruning** | Cutting back the branches of a decision tree that aren't worth their extra size. | [M08-07](../03-machine-learning/08-supervised/07-decision-trees/) |
 
@@ -481,6 +485,7 @@
 | **stratified split** | A split that keeps the class shares the same in every part. | [M07-03](../03-machine-learning/07-ml-foundations/03-train-validation-test-splits/) |
 | **streaming (of an answer)** | Sending each piece of an answer as soon as it is written. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **stride** | How many pixels the window of a convolution moves in each step. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
+| **structured output** | An answer of a language model in a fixed form, for example JSON, that a program can read and check. | [M16-02](../05-llms-ai/16-prompt-rag/02-advanced-prompting-techniques/) |
 | **subword** | A piece of a word, such as "un" or "able", used as a token, so that no word is unknown. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **summary token** | An extra vector that collects from all others and gives the answer; also called class token. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
 | **supervised learning** | Learning from examples that come with the right answer. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
