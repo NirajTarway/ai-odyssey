@@ -16,7 +16,7 @@ Getting reliable work out of a language model: good prompts, and answers grounde
 | 02 | [Advanced prompting techniques](02-advanced-prompting-techniques/) | ready |
 | 03 | [Embeddings and semantic search](03-embeddings-semantic-search/) | ready |
 | 04 | [Vector databases](04-vector-databases/) | ready |
-| 05 | [Building a RAG pipeline](05-rag-pipeline/) | planned |
+| 05 | [Building a RAG pipeline](05-rag-pipeline/) | ready |
 | 06 | [Advanced RAG](06-advanced-rag/) | planned |
 | 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | planned |
 

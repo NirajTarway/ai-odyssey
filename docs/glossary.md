@@ -1,6 +1,6 @@
 # Glossary
 
-441 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+448 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -93,6 +93,8 @@
 | **channel** | One layer of a picture, for example the amount of red in each pixel. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **chat template** | The rule that turns a list of chat messages into the one text that the model reads. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **chi-square test** | Compares observed counts with the counts you would expect. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **chunk** | A small piece of a document, often 50 to 300 words, that a search treats as one unit. It should remember its document and page. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
+| **citation (of an answer)** | The place in the sources that proves an answer. It's safer if the program finds it, not the model. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **class weights** | Counting mistakes on some classes more heavily during training, usually on the rare one. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 | **classifier-free guidance** | Exaggerating the difference between the guess with and without an order: the order counts more, and the variety falls. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **clustering** | Finding groups of similar cases in data without labels. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
@@ -224,6 +226,7 @@
 | **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **greedy decoding** | Always taking the most likely token. The same as temperature 0. | [M15-04](../05-llms-ai/15-nlp-llm/04-temperature-top-k-top-p/) |
 | **ground truth** | The known right answers that the answers of a model are compared with. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
+| **grounding** | Tying an answer to given sources, instead of the memory of the model. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **GRU** | Gated recurrent unit: a simpler relative of the LSTM with two gates and no separate cell. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
 ## H
@@ -368,12 +371,14 @@
 |---|---|---|
 | **object detection** | Finding the objects in a picture: a box and a kind for each of them. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **occlusion test** | Covering one part of the input after the other to see which one matters for the answer. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
+| **OCR** | Optical character recognition: turning the picture of a text, such as a scanned page, into text. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **Ollama** | A free program that runs language models on your own computer and answers other programs. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **one-hot encoding** | One 0/1 column for each category. | [M06-01](../02-data-science/06-feature-engineering/01-encoding-categorical-variables/) |
 | **one-hot vector** | Zeros with a single 1; every category gets its own axis. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **out-of-bag score** | A validation score for free: each row is judged only by the trees whose bootstrap sample missed it. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **outlier** | A value far from the rest. It may be an error, or the most interesting row. | [M04-05](../02-data-science/04-data-wrangling/05-detecting-handling-outliers/) |
 | **overfitting** | Learning the noise in the training data, so new data is predicted badly. | [M07-04](../03-machine-learning/07-ml-foundations/04-overfitting-underfitting-bias-variance/) |
+| **overlap (of chunks)** | The words that two neighbouring chunks share, so that sentences that belong together aren't torn apart. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **oversampling** | Repeating (or inventing) rare cases in the training data to balance the classes. | [M08-10](../03-machine-learning/08-supervised/10-handling-imbalanced-data/) |
 
 ## P
@@ -442,6 +447,7 @@
 | **residual** | Actual value minus predicted value. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
 | **residual block** | A block that adds its input to its result: out = f(x) + x. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **responsibility** | The probability that a point came from a given component of a mixture. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **retrieval** | The search step of RAG: finding the chunks that fit the question. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **reweighing** | Training weights that remove the connection between a group and the label. | [M10-04](../03-machine-learning/10-applied-ml/04-bias-fairness-privacy/) |
 | **ridge** | Linear regression with a penalty that shrinks every coefficient. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **RMSE** | Root mean squared error: like MAE, but big errors count for more. | [M07-05](../03-machine-learning/07-ml-foundations/05-regression-metrics/) |
@@ -460,6 +466,7 @@
 | **saturation** | A neuron far out on the flat part of its activation; hardly any blame gets through. | [M11-04](../04-deep-learning/11-nn-foundations/04-activation-functions-loss-functions/) |
 | **scaling law** | A formula that predicts the loss of a language model from its number of weights and the amount of text it reads. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **scaling laws** | The observation that the loss of language models falls steadily with more weights, text and computing time. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
+| **search mistake and reading mistake** | Two ways in which RAG fails: the answer isn't in the chunks; or it is, and the model still answers wrongly. | [M16-05](../05-llms-ai/16-prompt-rag/05-rag-pipeline/) |
 | **seasonal naive** | The forecast "same as one season ago": the baseline to beat. | [M10-01](../03-machine-learning/10-applied-ml/01-time-series-analysis-forecasting/) |
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **self-consistency** | Asking the same question several times and taking the most frequent answer. If the answers differ a lot, be careful. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
