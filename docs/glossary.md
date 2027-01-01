@@ -1,6 +1,6 @@
 # Glossary
 
-429 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+435 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -68,6 +68,7 @@
 | **BIC** | Bayesian information criterion: a model's lack of fit plus a fine for each number it learned; lower is better. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
 | **bidirectional network** | Two recurrent networks, one reading from the left and one from the right. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **binomial distribution** | The number of successes in a fixed number of independent yes/no trials. | [M01-13](../01-math/01-statistics/13-discrete-distributions/) |
+| **BM25** | The standard search by words. Rare words count more, repeated words count less and less, and long texts get no advantage. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **bootstrap** | Resampling your own data with replacement to see how much a statistic would vary. | [M01-27](../01-math/01-statistics/27-bootstrapping-permutation-tests/) |
 | **bottleneck** | The narrow middle of a network that everything must go through, so that only the typical survives. | [M14-01](../04-deep-learning/14-generative/01-autoencoders/) |
 | **bounding box** | The smallest rectangle around an object, written as four numbers. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
@@ -111,6 +112,7 @@
 | **content-based filtering** | Recommending items whose description resembles what a person liked before. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **context window** | The number of tokens that a language model can see at once. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **contextual anomaly** | An ordinary value at the wrong time or place, such as empty streets at noon. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
+| **contrastive learning** | Training with pairs: the two partners of a pair move together, and all others move apart. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **convex function** | A bowl-shaped function: every local minimum is a global one. | [M03-06](../01-math/03-calculus/06-minima-maxima-convexity/) |
 | **convolution** | Sliding a small table of weights over a picture; at each place, multiply and add up. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **correlation** | How tightly two variables follow a straight line, from −1 to +1. | [M01-07](../01-math/01-statistics/07-covariance-correlation/) |
@@ -168,6 +170,7 @@
 | **elastic net** | Linear regression with both the ridge and the lasso penalty. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **ELBO** | Evidence lower bound: the lower limit of the chance of the data that a VAE pushes up. | [M14-02](../04-deep-learning/14-generative/02-variational-autoencoders/) |
 | **EM algorithm** | Fitting a model with hidden groups by alternating: guess the memberships, then update the parameters. | [M09-03](../03-machine-learning/09-unsupervised/03-gaussian-mixture-models/) |
+| **embedding model** | A model that turns a text into a vector. It doesn't write texts, it only reads them. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **encoder** | The part of a network that reads the input and turns it into memories. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ensemble** | Several models whose predictions are combined into one. | [M08-08](../03-machine-learning/08-supervised/08-bagging-random-forests/) |
 | **entropy** | The average surprise of a random variable: how unpredictable it is. | [M01-19](../01-math/01-statistics/19-entropy-cross-entropy-kl/) |
@@ -327,6 +330,7 @@
 | **max pooling** | Keeping only the largest number of each block of a feature map. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **mean average precision (mAP)** | The grade of a detector: the area under the precision-recall curve, averaged over all kinds (and often over several IoU levels). | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
+| **mean pooling** | Taking the average of all token vectors, to get one vector for the whole text. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **merge conflict** | Two sides changed the same line, and Git asks a person to choose. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
@@ -455,7 +459,9 @@
 | **self-attention** | Attention in which queries, keys and values all come from the same text. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
 | **self-consistency** | Asking the same question several times and taking the most frequent answer. If the answers differ a lot, be careful. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **self-supervised learning** | Learning without labels: the task is made from the data itself, for example guessing a hidden part. | [M13-07](../04-deep-learning/13-sequence-models/07-vision-transformers/) |
+| **semantic search** | Searching by meaning: the documents whose embeddings are nearest to the embedding of the question. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **semantic segmentation** | Giving each pixel of a picture a kind, such as road or person, without counting objects. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
+| **sentence embedding** | A vector for a whole text, also called text embedding. Texts with a similar meaning get similar directions. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
 | **sentiment analysis** | Deciding whether a text is positive or negative. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 | **seq2seq** | A network that turns one sequence into another, with an encoder that reads and a decoder that writes. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **SHAP value** | A feature's fair share of the difference between one prediction and the average prediction. | [M10-03](../03-machine-learning/10-applied-ml/03-model-interpretability/) |

@@ -70,6 +70,12 @@ Datasets keep their **original licences**, which are not covered by this reposit
 | Qwen2.5-0.5B-Instruct | [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) (1 GB), kept in the cache of Hugging Face; fallback: a tiny simulated model, trained in the notebook | M16-01, M16-02 | Apache 2.0 |
 | GSM8K word problems (Cobbe and others, 2021) | embedded in the notebooks: 24 short problems, from [OpenAI's repository](https://github.com/openai/grade-school-math); 100 were used for the recorded votes | M16-02 | MIT |
 | Invoices | made by a small factory inside the notebooks (invented sellers, goods and numbers) | M16-02 | our own |
+| Short articles: 240 first sentences from the [Simple English Wikipedia](https://simple.wikipedia.org/), 30 for each of eight topics | shortened by us and embedded in the notebooks | M16-03 | CC BY-SA 4.0 |
+| Questions for the articles (96 with an article, 24 without) | written for the course, embedded in the notebooks | M16-03 | our own |
+| Help desk of a library (12 help pages, 30 practice and 32 exam messages) | invented, embedded in the notebooks | M16-03 | our own |
+| all-MiniLM-L6-v2 (embedding model) | [Hugging Face](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (90 MB), kept in the cache of Hugging Face; fallback: a tiny simulated model | M16-03 | Apache 2.0 |
+| SQuAD (Rajpurkar and others, 2016) | only recorded search results; no data in the repository | M16-03 | CC BY-SA 4.0 |
+| NFCorpus (Boteva and others, 2016; from the BEIR collection) | only recorded search results; no data in the repository | M16-03 | free for academic use (NFCorpus terms) |
 | Pythia 14M, 31M and 70M, with photos from the training | [Hugging Face](https://huggingface.co/EleutherAI/pythia-14m) (28 to 166 MB), same cache and same fallback; measurements of the larger ones are stored in the notebook | M15-03 | Apache 2.0; loaded at run time |
 | Word vectors for 28,000 English words | `datasets/word_vectors.npz` in this repository, made from GloVe (Pennington, Socher and Manning, 2014); fallback: simulated vectors | M13-03 | public domain (PDDL) |
 | WikiText-2 (600 Wikipedia articles, 6 MB) | the copy on Hugging Face `Salesforce/wikitext`; fallback: simulated sentences | M13-03 | CC BY-SA; loaded at run time, not stored in this repository |
