@@ -6,7 +6,7 @@ Getting reliable work out of a language model: good prompts, and answers grounde
 
 **Before you start:** M15.
 
-**Slides:** [the module in pictures](../../slides/M16-prompt-rag.pdf) (PDF): one figure and the key points for every lesson so far.
+**Slides:** [the module in pictures](../../slides/M16-prompt-rag.pdf) (PDF): one figure and the key points for every lesson.
 
 ## Lessons
 
@@ -18,6 +18,6 @@ Getting reliable work out of a language model: good prompts, and answers grounde
 | 04 | [Vector databases](04-vector-databases/) | ready |
 | 05 | [Building a RAG pipeline](05-rag-pipeline/) | ready |
 | 06 | [Advanced RAG](06-advanced-rag/) | ready |
-| 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | planned |
+| 07 | [Evaluating LLM applications](07-evaluating-llm-applications/) | ready |
 
 Each lesson folder has `README.md` (the idea in short), `lesson.ipynb`, `interactive.ipynb`, `exercises.ipynb` and `solutions.ipynb`. Every notebook runs on its own, locally or in Colab.

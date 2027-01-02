@@ -1,6 +1,6 @@
 # Glossary
 
-455 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+463 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -31,6 +31,7 @@
 | **analogy (word vectors)** | a is to b as c is to ...?, answered with b − a + c. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
 | **anomaly detection** | Learning what is normal, in order to report what isn't; often without any labels. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **ANOVA** | A test of whether several group means could all be equal. | [M01-24](../01-math/01-statistics/24-t-tests-chi-square-anova/) |
+| **answer relevance** | Does the answer respond to the question that was asked? | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **API key** | A secret text that tells a provider who is asking and who pays. It never belongs in the code. | [M15-06](../05-llms-ai/15-nlp-llm/06-using-hosted-llm-apis/) |
 | **approximate nearest neighbours (ANN)** | A search that looks only at a part of all vectors. It's fast, but it may miss some neighbours. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **Apriori** | An algorithm that finds frequent sets step by step and counts a set only if all its parts are frequent. | [M09-06](../03-machine-learning/09-unsupervised/06-association-rules-market-basket/) |
@@ -100,6 +101,7 @@
 | **classifier-free guidance** | Exaggerating the difference between the guess with and without an order: the order counts more, and the variety falls. | [M14-04](../04-deep-learning/14-generative/04-diffusion-models/) |
 | **clustering** | Finding groups of similar cases in data without labels. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **coefficient** | The weight a linear model gives to one feature. | [M08-01](../03-machine-learning/08-supervised/01-linear-regression/) |
+| **Cohen's kappa** | How much two judges agree, beyond what luck would give: 1 is perfect, 0 is like throwing dice. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **cold start** | The problem that a recommender knows nothing yet about a new person or a new item. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collaborative filtering** | Recommending what people with similar behaviour liked, without knowing anything about the items. | [M10-02](../03-machine-learning/10-applied-ml/02-recommender-systems/) |
 | **collider** | A variable caused by two others. Controlling for it creates a false link between them. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
@@ -193,6 +195,7 @@
 | Term | Meaning | Lesson |
 |---|---|---|
 | **F1 score** | The harmonic mean of precision and recall. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
+| **faithfulness** | Every statement of an answer is supported by its sources. That's not the same as true. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **false discovery rate** | The expected share of false alarms among the results you call discoveries. | [M01-26](../01-math/01-statistics/26-multiple-comparisons/) |
 | **feature** | One input column of a model. | [M07-01](../03-machine-learning/07-ml-foundations/01-what-is-ml/) |
 | **feature extraction (deep learning)** | Using a frozen pretrained network to describe the data, and training only a new head. | [M12-05](../04-deep-learning/12-cnn-vision/05-transfer-learning-pretrained-models/) |
@@ -317,6 +320,7 @@
 | **likelihood** | How probable the observed data is under given parameter values. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **linearly separable** | Two classes that a straight line (or a flat surface) can separate without a mistake. | [M11-01](../04-deep-learning/11-nn-foundations/01-neuron-perceptron/) |
 | **linkage** | The rule for the distance between two groups: closest pair, farthest pair, average, or Ward. | [M09-02](../03-machine-learning/09-unsupervised/02-hierarchical-clustering-dbscan/) |
+| **LLM-as-judge** | A language model that grades the answers of another model or application. Check it against verdicts that you trust first. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
@@ -340,6 +344,7 @@
 | **maximum likelihood** | Choosing the parameter values that make the observed data most probable. | [M01-21](../01-math/01-statistics/21-estimation-mle/) |
 | **mean average precision (mAP)** | The grade of a detector: the area under the precision-recall curve, averaged over all kinds (and often over several IoU levels). | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **mean pooling** | Taking the average of all token vectors, to get one vector for the whole text. | [M16-03](../05-llms-ai/16-prompt-rag/03-embeddings-semantic-search/) |
+| **mean reciprocal rank (MRR)** | 1 divided by the place of the first relevant result, averaged over all questions. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **merge conflict** | Two sides changed the same line, and Git asks a person to choose. | [M00-07](../00-foundations/00-python/07-git-github/) |
 | **metadata filter** | A condition on facts about a text, such as its topic or date, that the database checks exactly during the search. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
@@ -444,6 +449,7 @@
 | **receptive field** | The part of the input that can influence one neuron. | [M12-02](../04-deep-learning/12-cnn-vision/02-convolutions/) |
 | **reciprocal rank fusion (RRF)** | A way to combine several rankings by place, not by score: each list gives 1 / (60 + place) points. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **recurrent neural network (RNN)** | A network that reads a sequence step by step and carries a memory from one step to the next. | [M13-01](../04-deep-learning/13-sequence-models/01-rnns/) |
+| **regression test** | A check after every change: does everything that worked before still work? | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **regularization** | A penalty for large weights that reduces overfitting. | [M08-02](../03-machine-learning/08-supervised/02-ridge-lasso-elastic-net/) |
 | **rehearsal** | Repeating old examples while learning new ones, against forgetting. | [M13-04](../04-deep-learning/13-sequence-models/04-attention/) |
 | **ReLU** | The activation max(0, z): zero, then a straight ramp. | [M11-02](../04-deep-learning/11-nn-foundations/02-multilayer-perceptron-scratch/) |
@@ -487,6 +493,7 @@
 | **shortcut (skip connection)** | The way of the input around some layers; it's added at the end. | [M12-03](../04-deep-learning/12-cnn-vision/03-cnn-architectures-lenet-resnet/) |
 | **shortcut learning** | A model uses a hint that only exists in the collected data instead of the real reason. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **sigmoid** | The S-shaped function that turns any number into a value between 0 and 1. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **sign test** | Treats every changed case as a coin toss, fixed or broken, and asks how often luck gives a result this one-sided. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **silhouette** | A score from -1 to 1 for how much closer a point is to its own cluster than to the next one. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **Simpson's paradox** | A trend that disappears or reverses when the data is split into groups. | [M01-08](../01-math/01-statistics/08-correlation-vs-causation/) |
 | **singular value decomposition (SVD)** | Writing any matrix as a rotation, a stretch and another rotation. | [M02-08](../01-math/02-linear-algebra/08-svd-and-pca/) |
@@ -530,6 +537,7 @@
 | **temperature** | A number that divides the scores before a token is drawn: below 1 careful, above 1 daring. | [M13-06](../04-deep-learning/13-sequence-models/06-tiny-transformer-pytorch/) |
 | **tensor** | An array of numbers in PyTorch that can live on a GPU and remember how it was made. | [M11-05](../04-deep-learning/11-nn-foundations/05-pytorch-basics/) |
 | **TensorBoard** | A tool that stores and draws the numbers logged during trainings. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
+| **test set (for LLM applications)** | Fixed questions with accepted answers, also some without an answer, that you run after every change. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **test-time augmentation** | Averaging a model's answers for several versions of the same picture. | [M12-04](../04-deep-learning/12-cnn-vision/04-data-augmentation/) |
 | **test-time compute** | Computing time that a model spends on thinking steps while it answers. | [M15-03](../05-llms-ai/15-nlp-llm/03-how-llms-work/) |
 | **TF-IDF** | Word counts weighted so that words found in few documents count for more. | [M06-03](../02-data-science/06-feature-engineering/03-bag-of-words-tf-idf/) |
