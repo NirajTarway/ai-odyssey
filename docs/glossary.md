@@ -1,6 +1,6 @@
 # Glossary
 
-464 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+470 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -25,6 +25,7 @@
 | **activation maximisation** | Changing a picture step by step until one channel of a network answers as strongly as possible. | [M12-07](../04-deep-learning/12-cnn-vision/07-visualizing-what-cnns-learn/) |
 | **Adam** | An optimiser that combines momentum with a separate step size for each weight. | [M03-08](../01-math/03-calculus/08-sgd-momentum-adam/) |
 | **AdamW** | Adam with a weight decay that is separate from the slopes; the usual optimizer for transformers. | [M11-06](../04-deep-learning/11-nn-foundations/06-training-loop-optimizers/) |
+| **adapter** | A small set of trained numbers that's added to a frozen model. You can take it off or swap it. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **adjusted Rand index** | A score for how well two groupings agree: 1 = identical, about 0 = no better than chance. | [M09-01](../03-machine-learning/09-unsupervised/01-k-means-clustering/) |
 | **aliasing** | Jagged lines and false patterns that appear if a picture is shrunk without averaging. | [M12-01](../04-deep-learning/12-cnn-vision/01-images-tensors/) |
 | **alternative hypothesis (H₁)** | The claim a test looks for evidence of: there is an effect. | [M01-23](../01-math/01-statistics/23-hypothesis-testing-fundamentals/) |
@@ -226,6 +227,7 @@
 | **gradient** | The list of all partial derivatives. It points straight uphill. | [M03-04](../01-math/03-calculus/04-partial-derivatives-gradients/) |
 | **gradient boosting** | Adding small trees one after the other, each fitted to what the ones before still get wrong. | [M08-09](../03-machine-learning/08-supervised/09-gradient-boosting-xgboost-lightgbm/) |
 | **gradient check** | Comparing computed slopes with the change of the loss after tiny nudges. | [M11-03](../04-deep-learning/11-nn-foundations/03-backpropagation-step-by-step/) |
+| **gradient checkpointing** | Remembering only some vectors during a training and calculating the others again: less memory, more time. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **gradient clipping** | Shortening all slopes by the same factor if their norm is above a limit. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
 | **gradient descent** | Finding a minimum by taking repeated steps downhill. | [M03-07](../01-math/03-calculus/07-gradient-descent/) |
 | **gradient norm** | The size of all slopes together: the root of the sum of their squares. | [M11-08](../04-deep-learning/11-nn-foundations/08-debugging-monitoring-training/) |
@@ -325,6 +327,7 @@
 | **Local Outlier Factor (LOF)** | Compares how crowded a point's place is with how crowded its neighbours' places are. | [M09-05](../03-machine-learning/09-unsupervised/05-anomaly-detection/) |
 | **log loss** | Cross-entropy used as a score for predicted probabilities. Lower is better. | [M07-06](../03-machine-learning/07-ml-foundations/06-classification-metrics/) |
 | **logistic regression** | A linear model whose output is squeezed into a probability. | [M08-03](../03-machine-learning/08-supervised/03-logistic-regression/) |
+| **LoRA (low-rank adaptation)** | Fine-tuning that freezes the model and trains two thin tables A and B next to each large one. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **lost in the middle** | A language model uses the start and the end of a long text better than the middle. | [M15-07](../05-llms-ai/15-nlp-llm/07-llm-limitations/) |
 | **LSTM** | Long short-term memory: a recurrent network with a second memory (the cell) and three gates. | [M13-02](../04-deep-learning/13-sequence-models/02-lstm-gru/) |
 
@@ -348,6 +351,7 @@
 | **mean reciprocal rank (MRR)** | 1 divided by the place of the first relevant result, averaged over all questions. | [M16-07](../05-llms-ai/16-prompt-rag/07-evaluating-llm-applications/) |
 | **median** | The middle value of the sorted data. | [M01-02](../01-math/01-statistics/02-mean-median-mode/) |
 | **merge conflict** | Two sides changed the same line, and Git asks a person to choose. | [M00-07](../00-foundations/00-python/07-git-github/) |
+| **merging (an adapter)** | Adding the change of an adapter to the weights of the model for good. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **metadata filter** | A condition on facts about a text, such as its topic or date, that the database checks exactly during the search. | [M16-04](../05-llms-ai/16-prompt-rag/04-vector-databases/) |
 | **missing at random (MAR)** | Missingness that other observed columns can explain. | [M04-04](../02-data-science/04-data-wrangling/04-handling-missing-values/) |
 | **mixture of experts** | Many feed-forward parts per block, and a switch that sends each word to only a few of them. | [M13-05](../04-deep-learning/13-sequence-models/05-transformer-architecture/) |
@@ -368,6 +372,7 @@
 | **Naive Bayes** | A classifier that adds up the evidence of each feature as if the features were unrelated within each class. | [M08-05](../03-machine-learning/08-supervised/05-naive-bayes/) |
 | **near miss (in RAG)** | A question whose subject is in the documents, but not its answer. Harder to refuse than a question about something else. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
 | **negative sample** | A random word shown as a wrong neighbour while training word vectors. | [M13-03](../04-deep-learning/13-sequence-models/03-word-embeddings/) |
+| **NF4** | A ruler for 4-bit weights with its 16 marks close together in the middle, where most weights are. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **NLP** | Natural language processing: computers that work with human language. | [M15-01](../05-llms-ai/15-nlp-llm/01-classic-nlp-pipeline/) |
 | **non-maximum suppression (NMS)** | Keeping the best of many overlapping boxes and removing its duplicates. | [M12-06](../04-deep-learning/12-cnn-vision/06-object-detection-segmentation/) |
 | **norm** | The length of a vector. | [M02-02](../01-math/02-linear-algebra/02-dot-product-norms-angles/) |
@@ -429,6 +434,7 @@
 
 | Term | Meaning | Lesson |
 |---|---|---|
+| **QLoRA** | LoRA on top of a frozen model whose weights are rounded to 4 bits. | [M18-02](../05-llms-ai/18-fine-tuning/02-lora-and-qlora/) |
 | **quantization** | Storing the weights of a model with fewer bits, as whole numbers on a coarse ruler. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **quantization-aware training (QAT)** | Training in which the model already calculates with rounded weights, so that it gets used to them. | [M15-05](../05-llms-ai/15-nlp-llm/05-running-llms-locally/) |
 | **query rewriting** | Turning a question into a better one before the search, for example a follow-up question into a complete one. | [M16-06](../05-llms-ai/16-prompt-rag/06-advanced-rag/) |
