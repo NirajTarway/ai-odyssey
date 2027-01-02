@@ -1,6 +1,6 @@
 # Glossary
 
-463 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
+464 terms in plain words, each with the lesson that explains it properly. Terms are added as new lessons are published.
 
 [.](#.) · [1](#1) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
@@ -77,6 +77,7 @@
 | **box plot** | A chart of the median, the middle half and the possible outliers. | [M01-06](../01-math/01-statistics/06-percentiles-box-plots-z-scores/) |
 | **BPE** | Byte-pair encoding: start with letters or bytes, and glue the most frequent pair of neighbours together, again and again. | [M15-02](../05-llms-ai/15-nlp-llm/02-subword-tokenizers-bpe-wordpiece/) |
 | **branch** | In Git, a label on a commit that moves along with your work, so that you can try ideas beside the main line. | [M00-07](../00-foundations/00-python/07-git-github/) |
+| **break-even point** | The number from which one choice becomes cheaper than another, for example an own model instead of a hosted one. | [M18-01](../05-llms-ai/18-fine-tuning/01-prompt-vs-rag-vs-fine-tune/) |
 | **broadcasting** | NumPy's rule for combining arrays of different shapes. | [M00-04](../00-foundations/00-python/04-numpy-essentials/) |
 
 ## C

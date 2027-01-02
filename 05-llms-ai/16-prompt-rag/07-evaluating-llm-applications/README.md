@@ -131,4 +131,4 @@ $$\kappa = \frac{p_o - p_e}{1 - p_e}$$
 
 ## Navigation
 
-← Previous: [M16-06 Advanced RAG](../06-advanced-rag/) · ↑ [M16 Prompting & RAG](../) · Next: [M17-01 Reinforcement learning concepts](../../17-rl/01-reinforcement-learning-concepts/) →
+← Previous: [M16-06 Advanced RAG](../06-advanced-rag/) · ↑ [M16 Prompting & RAG](../) · Next: [M18-01 When to prompt, use RAG, or fine-tune](../../18-fine-tuning/01-prompt-vs-rag-vs-fine-tune/) →

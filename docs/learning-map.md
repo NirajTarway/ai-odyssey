@@ -28,11 +28,10 @@ flowchart TD
     M15 --> M16["M16 Prompting and RAG"]
     M11 --> M17["M17 Reinforcement learning"]
     M16 --> M18["M18 Fine-tuning, alignment"]
-    M17 --> M18
     M16 --> M19["M19 Agentic AI"]
     M08 --> M20["M20 MLOps, deployment"]
     classDef soon stroke-dasharray: 5 5
-    class M14,M15,M16,M17,M18,M19,M20 soon
+    class M17,M18,M19,M20 soon
 ```
 
 ## Pick a route
